@@ -45,5 +45,6 @@
 Hasbara botnet bukan sekadar "pendukung opini". Ini adalah **senjata informasi** yang terintegrasi dengan sistem militer AI (Lavender, Gospel, dll). Tujuannya bukan hanya membela Israel, tapi juga **menutupi** genosida algoritmik dan pencaplokan di Tepi Barat dengan membanjiri ruang publik digital.
 
 ---
+## [[Unit 8200 dalam Hasbara]]
 
 next **tabel red flags** untuk mendeteksi Hasbara bot di socmed, atau fokus ke contoh kasus spesifik (misalnya FactFinderAI)?  
