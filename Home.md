@@ -1,4 +1,4 @@
-Welcome to the Daftar-Militer-AI-zionis-israel-part.2 wiki!
+ 
 
 ---
 # 🏠 Welcome to the Daftar Militer AI zionis israel part.2 Wiki!
@@ -44,3 +44,17 @@ Fokusnya: memperluas daftar sistem militer AI Zionis Israel, menambahkan artefak
   - Gaza sebagai Lab Militer AI  
   - Shutdown as Moral Act  
 
+
+## Tujuan
+- 🔍 **Ekspansi Data** → menambahkan unit, proyek, dan sistem AI yang belum tercatat di Part.1.  
+- 🧩 **Pendalaman Ekosistem** → menghubungkan daftar dengan peta ekosistem Big Tech, infrastruktur, dan unit militer.  
+- 🕯️ **Memorial Tone** → menjadikan arsip sebagai counter‑narrative terhadap propaganda, bukan sekadar dokumentasi teknis.  
+- 🐍 **Kanibalisme Algoritma** → menyoroti bagaimana sistem AI saling memakan legitimasi moral, mempercepat keruntuhan etis.  
+
+## Isi Utama
+- 📋 **Daftar Militer AI** → unit, proyek, dan sistem dengan nomor atau nama spesifik.  
+- 🌐 **Ecosystem Map** → hubungan antara IDF, Mossad, Big Tech, dan infrastruktur global.  
+- ⚙️ **Teknologi & Layer** → command center, drone, robotik, ISR, pattern analysis, scoring system.  
+- 💸 **Supply Chain & Finansial** → alur pendanaan, kontrak, dan kolaborasi komersial.  
+- 🧠 **Psychological Ops** → botnet, propaganda digital, dan operasi algoritmik.  
+- ✊ **Counter‑Narrative** → framing etis dan memorial untuk pembebasan Aqsa.  
