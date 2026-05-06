@@ -48,4 +48,4 @@ Ini adalah salah satu wajah paling mengerikan dari perang AI Zionis:
 **Mereka membunuh, memetakan kematian, lalu menggunakan peta kematian itu untuk membunuh lagi.**
 
 ---
- 
+## [9900](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/9900)
