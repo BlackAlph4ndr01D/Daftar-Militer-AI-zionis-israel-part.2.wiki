@@ -5,7 +5,7 @@
 
 Israel telah menciptakan militer paling canggih di Timur Tengah, tetapi **nyawanya kini tergantung pada keputusan eksekutif perusahaan swasta di California**.
 
->> Jika tekanan publik, boikot, dan tuntutan hukum terhadap Big Tech terus meningkat, "ketergantungan fatal" ini bisa [menjadi **Achilles Heel** terbesar militer Zionis]() di masa depan.
+>> Jika tekanan publik, boikot, dan tuntutan hukum terhadap Big Tech terus meningkat, "ketergantungan fatal" ini bisa [menjadi **Achilles Heel** terbesar militer Zionis](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Achilles-Heel-terbesar-militer-Zionis) di masa depan.
 
 ---
 | Perusahaan       | Tingkat Ketergantungan Israel | Risiko bagi Israel jika Akses Diputus                          | Risiko bagi Perusahaan (Reputasi, Hukum, Bisnis)                  | Tingkat Risiko Keseluruhan | Catatan Kritis |
