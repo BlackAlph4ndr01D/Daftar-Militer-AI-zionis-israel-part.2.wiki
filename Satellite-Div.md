@@ -41,4 +41,4 @@ Setiap kali satelit ini melewati langit Gaza dan Tepi Barat, ia tidak hanya meng
 Ini adalah salah satu bukti konkret bagaimana infrastruktur luar angkasa Israel terlibat langsung dalam genosida di Gaza dan kekerasan sistematis di Tepi Barat.
 
 ---
- ## [[DRONE FUSION]]
+ ## [[DRONE FUSION]] [9900](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/9900)
