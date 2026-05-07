@@ -1,0 +1,1 @@
+waiittt... lagi ngerjain ADAM PROJECT
