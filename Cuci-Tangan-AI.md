@@ -32,7 +32,7 @@ Ini memang strategi yang terdokumentasi — disebut **"algorithmic accountabilit
 
 Semua orang menunjuk ke arah lain. Tidak ada yang merasa bertanggung jawab penuh.
 
-# BlackRock → Google → Nimbus → Lavender → pembantaian
+### [[BlackRock → Google → Nimbus → Lavender → pembantaian]]
 
 
 ---
