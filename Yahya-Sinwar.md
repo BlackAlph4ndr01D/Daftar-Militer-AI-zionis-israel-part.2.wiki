@@ -16,11 +16,10 @@
 | **Anas Muhammad Hamed** | Komandan Nukhba (Nova massacre) | 4 Mei 2026 | Serangan drone presisi via AI targeting |
 | **Khalil al‑Hayya (targeted)** | Kepala Biro Politik Gaza | 2025–2026 (beberapa serangan) | Serangan udara presisi, korban keluarga |
 | **Azzam al‑Hayya** | Putra Khalil al‑Hayya | 7 Mei 2026 | Drone strike di Daraj, Gaza City |
-```
+ 
 
----
-
-## 🔗 Catatan Audit
+ 
+## 🔗 Catatan memorial
 - **Era Pra‑AI (2004)** → Syekh Yasin & Rantisi, eksekusi manual berbasis SIGINT/HUMINT klasik.  
 - **Era AI Targeting (2024–2026)** → Arouri, Haniyeh, Deif, Sinwar bersaudara, Anas Hamed, keluarga al‑Hayya → eksekusi berbasis **Lavender, Gospel, Fire Factory**.  
 - **Red Flag** → AI scoring massal menandai tokoh politik/militer, risiko bias dan korban sipil tinggi.  
