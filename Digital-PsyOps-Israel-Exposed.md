@@ -1,3 +1,17 @@
+## 📑 **Arsip: Analisis Forensik Poster Cybersecurity Awareness Israel**
+
+ 
+**Judul**: Analisis Forensik Artefak Psyops Militer AI Israel  
+**Objek Analisis**: Poster cybersecurity awareness propaganda  
+**Metodologi**: Forensik visual + analisis operasional + teknik AI  
+**Kategori**: Cyber Psychological Operations (PsyOps)
+
+<img width="210" height="250" alt="WhatsApp Image 2026-05-07 at 17 04 50 (1)" src="https://github.com/user-attachments/assets/c8b368e7-b954-4d86-9e0a-0835864f0493" />  
+
+<img width="210" height="250" alt="Copilot_20260509_071526" src="https://github.com/user-attachments/assets/89c398f2-d341-4fff-a49e-39052729b3be" />
+
+
+
  
 ## 📑 Analisa Forensik
 
@@ -23,8 +37,8 @@
 
 ---
 
-## ✊ Filosofi Audit
-Poster ini bukan sekadar “peringatan keamanan,” tapi **artefak psyops** dari ekosistem militer AI Israel:  
+## Poster ini bukan sekadar “peringatan keamanan,” tapi **artefak psyops** dari ekosistem militer AI Israel:  
+
 > “AI tidak hanya menargetkan tubuh, tapi juga pikiran.  
 > Poster adalah wajah propaganda, algoritma adalah lilitan di kedalaman.”
 
@@ -32,6 +46,5 @@ Poster ini bukan sekadar “peringatan keamanan,” tapi **artefak psyops** dari
 
 🌱 Jadi, kategori militer AI yang relevan: **Cyber Psychological Operations (PsyOps)** → bagian dari Unit 8200/ISNU, dengan integrasi SIGINT + AI scoring + propaganda visual.  
 
-<img width="210" height="225" alt="WhatsApp Image 2026-05-07 at 17 04 50 (1)" src="https://github.com/user-attachments/assets/c8b368e7-b954-4d86-9e0a-0835864f0493" />
-
-<img width="210" height="225" alt="Copilot_20260509_071526" src="https://github.com/user-attachments/assets/89c398f2-d341-4fff-a49e-39052729b3be" />
+ 
+---
