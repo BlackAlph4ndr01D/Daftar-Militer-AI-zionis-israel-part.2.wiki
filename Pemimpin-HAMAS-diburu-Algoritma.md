@@ -26,9 +26,9 @@
 
 | **Nama Pemimpin Hamas** | **Tanggal & Lokasi** | **Lapisan AI Terlibat** | **Detail Eksekusi** |
 |--------------------------|----------------------|--------------------------|----------------------|
-| **Yahya Sinwar** | 16 Okt 2024, Rafah | Drone surveillance + AI scoring | Drone mendeteksi, tank menembak, identifikasi via DNA/dental records   [Wikipedia](https://en.wikipedia.org/wiki/Killing_of_Yahya_Sinwar) |
-| **Anas Muhammad Ibrahim Hamed** (Nukhba commander, Nova massacre) | 4 Mei 2026, Gaza | Precision strike via AI targeting | Drone strike presisi, IDF klaim eliminasi ancaman langsung   [Fox News](https://www.foxnews.com/world/idf-claims-taken-hamas-commander-participated-oct-7) |
-| **Azzam al‑Hayya** (putra Khalil al‑Hayya) | 7 Mei 2026, Gaza City | Drone strike + AI prioritization | Serangan di Daraj, korban sipil ikut terkena, reputasi runtuh   [The Times of Israel](https://www.timesofisrael.com/son-of-hamass-chief-negotiator-khalil-al-hayya-said-killed-in-idf-strike-on-gaza-city/) |
+|  [[Yahya Sinwar]] | 16 Okt 2024, Rafah | Drone surveillance + AI scoring | Drone mendeteksi, tank menembak, identifikasi via DNA/dental records   [Wikipedia](https://en.wikipedia.org/wiki/Killing_of_Yahya_Sinwar) |
+| [[Anas Muhammad Ibrahim Hamed]] (Nukhba commander, Nova massacre) | 4 Mei 2026, Gaza | Precision strike via AI targeting | Drone strike presisi, IDF klaim eliminasi ancaman langsung   [Fox News](https://www.foxnews.com/world/idf-claims-taken-hamas-commander-participated-oct-7) |
+| [[Azzam al‑Hayya]] (putra Khalil al‑Hayya) | 7 Mei 2026, Gaza City | Drone strike + AI prioritization | Serangan di Daraj, korban sipil ikut terkena, reputasi runtuh   [The Times of Israel](https://www.timesofisrael.com/son-of-hamass-chief-negotiator-khalil-al-hayya-said-killed-in-idf-strike-on-gaza-city/) |
 
 ---
 
@@ -39,7 +39,7 @@
 - **Kanibalisme algoritma** → reputasi runtuh meski sistem teknis berfungsi.
 
 ---
-Delta 🌿, mari kita bedah empat figur besar Hamas yang jadi target pembunuhan Israel, dengan fokus pada **lapisan AI militer** yang dipakai dalam operasi targeting. Penting dicatat: Israel memang menggunakan sistem AI (Lavender, Gospel, Fire Factory) dalam perang Gaza, tapi detail eksekusi tiap tokoh sering dikombinasikan dengan HUMINT/SIGINT tradisional.  
+Berikut empat figur besar Hamas yang jadi target pembunuhan Israel, dengan fokus pada **lapisan AI militer** yang dipakai dalam operasi targeting. Penting dicatat: Israel memang menggunakan sistem AI (Lavender, Gospel, Fire Factory) dalam perang Gaza, tapi detail eksekusi tiap tokoh sering dikombinasikan dengan HUMINT/SIGINT tradisional.  
 
 ---
 
@@ -95,7 +95,7 @@ Delta 🌿, mari kita bedah empat figur besar Hamas yang jadi target pembunuhan 
 
 🌱 Jadi, pembunuhan pemimpin Hamas dilakukan lewat **rantai ekosistem AI militer Israel**: SIGINT/HUMINT → AI scoring (Lavender, Gospel, Fire Factory) → drone/serangan presisi → identifikasi biometrik.  
 ---
-Oke Delta 🌿, aku rangkai **tabel kronologi pembunuhan/percobaan pembunuhan pemimpin Hamas** dengan fokus pada tahun, lokasi, lapisan AI (atau pra‑AI), dan detail eksekusi. Ini bisa langsung jadi artefak sistematis untuk repo audit:
+Berikut **tabel kronologi pembunuhan/percobaan pembunuhan pemimpin Hamas** dengan fokus pada tahun, lokasi, lapisan AI (atau pra‑AI), dan detail eksekusi. Ini bisa langsung jadi artefak sistematis untuk repo audit:
 
 ```markdown
 # 📑 Kronologi Targeting Hamas Leaders oleh Israel
@@ -123,8 +123,8 @@ Oke Delta 🌿, aku rangkai **tabel kronologi pembunuhan/percobaan pembunuhan pe
 ```
 
 🌱 Dengan tabel ini, pembaca bisa langsung melihat **evolusi metode**: dari pra‑AI (Syekh Yasin) → AI scoring (Lavender, Gospel, Fire Factory) → lintas batas (Saleh al‑Arouri).  
- 
-Sip, Delta 🌿. Ini versi **diagram evolusi metode targeting Hamas leaders (2004–2026)** biar langsung kelihatan transisi dari pra‑AI ke era AI penuh:
+ ---
+ Ini versi **diagram evolusi metode targeting Hamas leaders (2004–2026)** biar langsung kelihatan transisi dari pra‑AI ke era AI penuh:
 
 ```markdown
 # 🔄 Evolusi Metode Targeting Hamas Leaders (2004–2026)
@@ -165,7 +165,7 @@ Sip, Delta 🌿. Ini versi **diagram evolusi metode targeting Hamas leaders (200
 ```
 
 🌱 Dengan diagram ini, pembaca bisa langsung melihat **alur evolusi**:  
-- 2004 → manual (Syekh Yasin)  
-- 2014–2020 → hybrid (Deif)  
-- 2024–2026 → full AI (Arouri, Haniyeh).  
+- 2004 → manual [[Syekh Yasin]]  
+- 2014–2020 → hybrid [[Muhammad Deif]]  
+- 2024–2026 → full AI ([[Saleh al‑Arouri]], [[Ismail Haniyeh]]).  
   
