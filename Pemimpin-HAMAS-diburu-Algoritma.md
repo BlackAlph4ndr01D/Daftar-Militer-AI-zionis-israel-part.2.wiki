@@ -30,8 +30,7 @@
 | [[Anas Muhammad Ibrahim Hamed]] (Nukhba commander, Nova massacre) | 4 Mei 2026, Gaza | Precision strike via AI targeting | Drone strike presisi, IDF klaim eliminasi ancaman langsung   [Fox News](https://www.foxnews.com/world/idf-claims-taken-hamas-commander-participated-oct-7) |
 | [[Azzam al‑Hayya]] (putra Khalil al‑Hayya) | 7 Mei 2026, Gaza City | Drone strike + AI prioritization | Serangan di Daraj, korban sipil ikut terkena, reputasi runtuh   [The Times of Israel](https://www.timesofisrael.com/son-of-hamass-chief-negotiator-khalil-al-hayya-said-killed-in-idf-strike-on-gaza-city/) |
 
----
-
+ 
 ## ⚠️ Risiko & Red Flag
 - **Bias algoritma** → warga sipil ditandai sebagai combatants.  
 - **Error propagation** → kesalahan data menyebar ke eksekusi.  
@@ -41,8 +40,7 @@
 ---
 Berikut empat figur besar Hamas yang jadi target pembunuhan Israel, dengan fokus pada **lapisan AI militer** yang dipakai dalam operasi targeting. Penting dicatat: Israel memang menggunakan sistem AI (Lavender, Gospel, Fire Factory) dalam perang Gaza, tapi detail eksekusi tiap tokoh sering dikombinasikan dengan HUMINT/SIGINT tradisional.  
 
----
-
+ 
 ## 📑 Analisa Forensik Targeting Hamas Leaders
 
 ### 1. **Syekh Ahmad Yasin**
@@ -69,8 +67,7 @@ Berikut empat figur besar Hamas yang jadi target pembunuhan Israel, dengan fokus
 - **Eksekusi**: Serangan drone di Dahiyeh, Lebanon.  
 - **Catatan**: Contoh jelas AI targeting lintas batas, Lavender dipakai untuk scoring, Gospel untuk eksekusi.
 
----
-
+ 
 ## 🔗 Lapisan AI yang Terlibat
 - **Lavender** → scoring massal individu, termasuk tokoh politik/militer Hamas.  
 - **Gospel** → integrasi intelijen dengan drone strike.  
@@ -80,25 +77,28 @@ Berikut empat figur besar Hamas yang jadi target pembunuhan Israel, dengan fokus
 
 ---
 
-## ✊ Filosofi Audit
+ 
 > “Nama besar Hamas diburu bukan hanya oleh rudal,  
-> tapi oleh algoritma yang menilai hidup manusia sebagai skor.”  
+> “Dari rudal manual ke algoritma scoring,  
 
----
-
-🌱 Jadi, Syekh Yasin dibunuh era pra‑AI (2004), sementara Saleh al‑Arouri (2024) jelas lewat drone + AI scoring. Haniyeh dan Deif masih hidup, tapi jadi target utama Lavender/Gospel.  
-## ✊ Filosofi Audit
+>   algoritma yang menilai hidup manusia sebagai skor.”  
 > “AI bukan sekadar mesin targeting.  
-> Ia adalah lilitan data, algoritma, dan propaganda yang menekan tubuh sekaligus reputasi.”  
+> Ia adalah lilitan data, algoritma, dan propaganda yang menekan tubuh sekaligus reputasi.” 
+> evolusi targeting Hamas leaders menunjukkan  
+> bagaimana AI mengubah pembunuhan jadi proses data.”
+ 
+  
 
+ 
 
+###  Syekh Yasin dibunuh era pra‑AI (2004), sementara Saleh al‑Arouri (2024) jelas lewat drone + AI scoring. Haniyeh dan Deif masih hidup, tapi jadi target utama Lavender/Gospel.  
 
-🌱 Jadi, pembunuhan pemimpin Hamas dilakukan lewat **rantai ekosistem AI militer Israel**: SIGINT/HUMINT → AI scoring (Lavender, Gospel, Fire Factory) → drone/serangan presisi → identifikasi biometrik.  
+ 
+>> Pembunuhan pemimpin Hamas dilakukan lewat **rantai ekosistem AI militer Israel**: SIGINT/HUMINT → AI scoring (Lavender, Gospel, Fire Factory) → drone/serangan presisi → identifikasi biometrik.  
 ---
-Berikut **tabel kronologi pembunuhan/percobaan pembunuhan pemimpin Hamas** dengan fokus pada tahun, lokasi, lapisan AI (atau pra‑AI), dan detail eksekusi. Ini bisa langsung jadi artefak sistematis untuk repo audit:
-
-```markdown
-# 📑 Kronologi Targeting Hamas Leaders oleh Israel
+Berikut **tabel kronologi pembunuhan/percobaan pembunuhan pemimpin Hamas** dengan fokus pada tahun, lokasi, lapisan AI (atau pra‑AI), dan detail eksekusi. 
+ 
+### 📑 Kronologi Targeting Hamas Leaders oleh Israel
 
 | **Nama** | **Tahun & Lokasi** | **Lapisan AI / Sistem** | **Detail Eksekusi** |
 |----------|--------------------|--------------------------|----------------------|
@@ -107,7 +107,7 @@ Berikut **tabel kronologi pembunuhan/percobaan pembunuhan pemimpin Hamas** denga
 | **Muhammad Deif** | 2014–2026, Gaza | Lavender (pattern of life), Fire Factory (otomatisasi serangan), Gospel (drone) | Berkali‑kali jadi target, selamat dari percobaan pembunuhan. High‑value target IDF. |
 | **Saleh al‑Arouri** | Jan 2024, Beirut (Lebanon) | SIGINT + Lavender scoring, Gospel drone strike | Serangan drone presisi di Dahiyeh, Lebanon. Contoh jelas AI targeting lintas batas. |
 
----
+ 
 
 ## 🔗 Catatan Audit
 - **Lavender** → algoritma scoring massal individu, termasuk tokoh politik/militer Hamas.  
@@ -115,18 +115,15 @@ Berikut **tabel kronologi pembunuhan/percobaan pembunuhan pemimpin Hamas** denga
 - **Fire Factory** → otomatisasi serangan artileri.  
 - **SIGINT/HUMINT** → validasi terakhir, meski sering bias.  
 
----
+ 
+ 
+ 
 
-## ✊ Filosofi Audit
-> “Nama besar Hamas diburu bukan hanya oleh rudal,  
-> tapi oleh algoritma yang menilai hidup manusia sebagai skor.”
-```
-
-🌱 Dengan tabel ini, pembaca bisa langsung melihat **evolusi metode**: dari pra‑AI (Syekh Yasin) → AI scoring (Lavender, Gospel, Fire Factory) → lintas batas (Saleh al‑Arouri).  
- ---
+  **evolusi metode**: dari pra‑AI (Syekh Yasin) → AI scoring (Lavender, Gospel, Fire Factory) → lintas batas (Saleh al‑Arouri).  
+ --- 
  Ini versi **diagram evolusi metode targeting Hamas leaders (2004–2026)** biar langsung kelihatan transisi dari pra‑AI ke era AI penuh:
 
-```markdown
+ 
 # 🔄 Evolusi Metode Targeting Hamas Leaders (2004–2026)
 
 ## 1. Era Pra‑AI (2004)
@@ -157,13 +154,8 @@ Berikut **tabel kronologi pembunuhan/percobaan pembunuhan pemimpin Hamas** denga
 - Karakteristik: AI dipakai untuk menekan jaringan politik
 
 ---
-
-## ✊ Filosofi Audit
-> “Dari rudal manual ke algoritma scoring,  
-> evolusi targeting Hamas leaders menunjukkan  
-> bagaimana AI mengubah pembunuhan jadi proses data.”
-```
-
+ 
+ 
 🌱 Dengan diagram ini, pembaca bisa langsung melihat **alur evolusi**:  
 - 2004 → manual [[Syekh Yasin]]  
 - 2014–2020 → hybrid [[Muhammad Deif]]  
