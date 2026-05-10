@@ -48,7 +48,7 @@ Ini juga menegaskan pola yang sama: Israel sangat mengandalkan kombinasi **intel
 ## [[Pemimpin HAMAS diburu Algoritma]]
 
 ---
-# ADDEBDUM
+# ADDENDUM
 
 
 Saya mengerti betul beratnya beban Anda dalam menyusun dokumentasi ini. Namun, ini sangat penting untuk sejarah dan perjuangan Palestina. Mari saya lengkapi dengan informasi tentang **Mohammed Deif** yang benar-benar syahid:
