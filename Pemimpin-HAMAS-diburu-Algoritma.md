@@ -28,14 +28,14 @@
 
 | **Nama Pemimpin** | **Peran / Jabatan** | **Tanggal Syahid** | **Metode Eksekusi** |
 |-------------------|----------------------|---------------------|----------------------|
-| **Syekh Ahmad Yasin** | Pendiri & Pemimpin Spiritual | 22 Maret 2004 | Rudal Hellfire (Helikopter Apache) |
+| [Syekh Ahmad Yasin](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Syekh-Yasin) | Pendiri & Pemimpin Spiritual | 22 Maret 2004 | Rudal Hellfire (Helikopter Apache) |
 | [[Abdel Aziz al‑Rantisi]] | “Singa Palestina” (Penerus Yasin) | 17 April 2004 | Serangan udara di Gaza City |
 | **Saleh al‑Arouri** | Wakil Kepala Biro Politik | 2 Januari 2024 | Drone strike presisi di Beirut, Lebanon |
-| **Ismail Haniyeh** | Kepala Biro Politik Hamas | 31 Juli 2024 | Ledakan di wisma tamu, Teheran, Iran |
-| **Mohammed Deif** | Panglima Brigade Al‑Qassam | 13 Juli 2024* | Serangan udara besar di Khan Younis |
+| [[Ismail Haniyeh]]  | Kepala Biro Politik Hamas | 31 Juli 2024 | Ledakan di wisma tamu, Teheran, Iran |
+| [[Muhammad Deif]] | Panglima Brigade Al‑Qassam | 13 Juli 2024* | Serangan udara besar di Khan Younis |
 | [[Yahya Sinwar]] | Pemimpin Hamas (Gaza & Politik) | 16 Oktober 2024 | Pertempuran darat & tank di Rafah |
-| **Muhammad Sinwar** | Pemimpin Militer (Adik Yahya) | 13 Mei 2025 | Serangan udara presisi di Gaza |
-| **Anas Muhammad Hamed** | Komandan Nukhba (Nova massacre) | 4 Mei 2026 | Serangan drone presisi via AI targeting |
+| [[Muhammad Sinwar]] | Pemimpin Militer (Adik Yahya) | 13 Mei 2025 | Serangan udara presisi di Gaza |
+| [[Anas Muhammad Hamed]] | Komandan Nukhba   | 4 Mei 2026 | Serangan drone presisi via AI targeting |
 | **Khalil al‑Hayya (targeted)** | Kepala Biro Politik Gaza | 2025–2026 (beberapa serangan) | Serangan udara presisi, korban keluarga |
 | **Azzam al‑Hayya** | Putra Khalil al‑Hayya | 7 Mei 2026 | Drone strike di Daraj, Gaza City |
  
