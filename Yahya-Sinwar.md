@@ -123,9 +123,3 @@ Citations:
 
 
  
-## 🔗 Catatan memorial
-- **Era Pra‑AI (2004)** → Syekh Yasin & Rantisi, eksekusi manual berbasis SIGINT/HUMINT klasik.  
-- **Era AI Targeting (2024–2026)** → Arouri, Haniyeh, Deif, Sinwar bersaudara, Anas Hamed, keluarga al‑Hayya → eksekusi berbasis **Lavender, Gospel, Fire Factory**.  
-- **Red Flag** → AI scoring massal menandai tokoh politik/militer, risiko bias dan korban sipil tinggi.  
-
- 
