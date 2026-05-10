@@ -29,7 +29,7 @@
 | **Nama Pemimpin** | **Peran / Jabatan** | **Tanggal Syahid** | **Metode Eksekusi** |
 |-------------------|----------------------|---------------------|----------------------|
 | **Syekh Ahmad Yasin** | Pendiri & Pemimpin Spiritual | 22 Maret 2004 | Rudal Hellfire (Helikopter Apache) |
-| **Abdel Aziz al‑Rantisi** | “Singa Palestina” (Penerus Yasin) | 17 April 2004 | Serangan udara di Gaza City |
+| [[Abdel Aziz al‑Rantisi]] | “Singa Palestina” (Penerus Yasin) | 17 April 2004 | Serangan udara di Gaza City |
 | **Saleh al‑Arouri** | Wakil Kepala Biro Politik | 2 Januari 2024 | Drone strike presisi di Beirut, Lebanon |
 | **Ismail Haniyeh** | Kepala Biro Politik Hamas | 31 Juli 2024 | Ledakan di wisma tamu, Teheran, Iran |
 | **Mohammed Deif** | Panglima Brigade Al‑Qassam | 13 Juli 2024* | Serangan udara besar di Khan Younis |
@@ -119,6 +119,12 @@ Berikut empat figur besar Hamas yang jadi target pembunuhan Israel, dengan fokus
 >> Pembunuhan pemimpin Hamas dilakukan lewat **rantai ekosistem AI militer Israel**: SIGINT/HUMINT → AI scoring (Lavender, Gospel, Fire Factory) → drone/serangan presisi → identifikasi biometrik.  
 ---
 Berikut **tabel kronologi pembunuhan/percobaan pembunuhan pemimpin Hamas** dengan fokus pada tahun, lokasi, lapisan AI (atau pra‑AI), dan detail eksekusi. 
+
+ **alur evolusi**:  
+- 2004 → manual [[Syekh Yasin]]  
+- 2014–2020 → hybrid [[Muhammad Deif]]  
+- 2024–2026 → full AI ([[Saleh al‑Arouri]], [[Ismail Haniyeh]]).  
+ 
  
 ### 📑 Kronologi Targeting Hamas Leaders oleh Israel
 
@@ -129,11 +135,7 @@ Berikut **tabel kronologi pembunuhan/percobaan pembunuhan pemimpin Hamas** denga
 | **Muhammad Deif** | 2014–2026, Gaza | Lavender (pattern of life), Fire Factory (otomatisasi serangan), Gospel (drone) | Berkali‑kali jadi target, selamat dari percobaan pembunuhan. High‑value target IDF. |
 | **Saleh al‑Arouri** | Jan 2024, Beirut (Lebanon) | SIGINT + Lavender scoring, Gospel drone strike | Serangan drone presisi di Dahiyeh, Lebanon. Contoh jelas AI targeting lintas batas. |
 
- 
-
- 
- 
-
+  
   **evolusi metode**: dari pra‑AI (Syekh Yasin) → AI scoring (Lavender, Gospel, Fire Factory) → lintas batas (Saleh al‑Arouri).  
  --- 
  Ini versi **diagram evolusi metode targeting Hamas leaders (2004–2026)** biar langsung kelihatan transisi dari pra‑AI ke era AI penuh:
@@ -171,8 +173,4 @@ Berikut **tabel kronologi pembunuhan/percobaan pembunuhan pemimpin Hamas** denga
 ---
  
  
-🌱 Dengan diagram ini, pembaca bisa langsung melihat **alur evolusi**:  
-- 2004 → manual [[Syekh Yasin]]  
-- 2014–2020 → hybrid [[Muhammad Deif]]  
-- 2024–2026 → full AI ([[Saleh al‑Arouri]], [[Ismail Haniyeh]]).  
   
