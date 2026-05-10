@@ -69,11 +69,11 @@
 4. **Forensic extraction** untuk identifikasi
 
 #### **Teknologi Terlibat**
-- **AI-powered drone surveillance**
+- **AI-powered drone surveillance** :   Data drone (mirip pola Z Tube atau drone ISR) kemungkinan langsung terhubung ke sistem C4I yang didukung Project Nimbus (Google + Amazon)  dan Unit 8200/9900.
 - **Real-time video analysis**
 - **Biometric database** (DNA, dental records, fingerprint)
 - **C4I integration** dengan Project Nimbus
-
+ 
 ### **7. Relevansi dengan AI Pembunuh**
 
 #### **Evolusi Metode Targeting**
