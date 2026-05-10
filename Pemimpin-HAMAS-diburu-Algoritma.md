@@ -84,6 +84,20 @@ Berikut empat figur besar Hamas yang jadi target pembunuhan Israel, dengan fokus
 - **Pattern of Life Analysis** → prediksi kebiasaan target (jam ibadah, lokasi rapat).  
 - **SIGINT/HUMINT** → validasi terakhir, meski sering bias.
 
+## 🔗 Catatan Audit
+- **Lavender** → algoritma scoring massal individu, termasuk tokoh politik/militer Hamas.  
+- **Gospel** → integrasi intelijen dengan drone strike.  
+- **Fire Factory** → otomatisasi serangan artileri.  
+- **SIGINT/HUMINT** → validasi terakhir, meski sering bias.  
+
+ 
+ ## 🔗 Catatan memorial
+- **Era Pra‑AI (2004)** → Syekh Yasin & Rantisi, eksekusi manual berbasis SIGINT/HUMINT klasik.  
+- **Era AI Targeting (2024–2026)** → Arouri, Haniyeh, Deif, Sinwar bersaudara, Anas Hamed, keluarga al‑Hayya → eksekusi berbasis **Lavender, Gospel, Fire Factory**.  
+- **Red Flag** → AI scoring massal menandai tokoh politik/militer, risiko bias dan korban sipil tinggi.  
+
+
+
 ---
 
  
@@ -96,10 +110,9 @@ Berikut empat figur besar Hamas yang jadi target pembunuhan Israel, dengan fokus
 > evolusi targeting Hamas leaders menunjukkan  
 > bagaimana AI mengubah pembunuhan jadi proses data.”
  
-  
-
- 
-
+--- 
+## ADDENDUM
+---
 ###  Syekh Yasin dibunuh era pra‑AI (2004), sementara Saleh al‑Arouri (2024) jelas lewat drone + AI scoring. Haniyeh dan Deif masih hidup, tapi jadi target utama Lavender/Gospel.  
 
  
@@ -118,13 +131,6 @@ Berikut **tabel kronologi pembunuhan/percobaan pembunuhan pemimpin Hamas** denga
 
  
 
-## 🔗 Catatan Audit
-- **Lavender** → algoritma scoring massal individu, termasuk tokoh politik/militer Hamas.  
-- **Gospel** → integrasi intelijen dengan drone strike.  
-- **Fire Factory** → otomatisasi serangan artileri.  
-- **SIGINT/HUMINT** → validasi terakhir, meski sering bias.  
-
- 
  
  
 
