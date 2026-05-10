@@ -22,14 +22,23 @@
 
 ---
 
-## 📌 Contoh Kasus
+## 📌   Kasus
 
-| **Nama Pemimpin Hamas** | **Tanggal & Lokasi** | **Lapisan AI Terlibat** | **Detail Eksekusi** |
-|--------------------------|----------------------|--------------------------|----------------------|
-|  [[Yahya Sinwar]] | 16 Okt 2024, Rafah | Drone surveillance + AI scoring | Drone mendeteksi, tank menembak, identifikasi via DNA/dental records   [Wikipedia](https://en.wikipedia.org/wiki/Killing_of_Yahya_Sinwar) |
-| [[Anas Muhammad Ibrahim Hamed]] (Nukhba commander, Nova massacre) | 4 Mei 2026, Gaza | Precision strike via AI targeting | Drone strike presisi, IDF klaim eliminasi ancaman langsung   [Fox News](https://www.foxnews.com/world/idf-claims-taken-hamas-commander-participated-oct-7) |
-| [[Azzam al‑Hayya]] (putra Khalil al‑Hayya) | 7 Mei 2026, Gaza City | Drone strike + AI prioritization | Serangan di Daraj, korban sipil ikut terkena, reputasi runtuh   [The Times of Israel](https://www.timesofisrael.com/son-of-hamass-chief-negotiator-khalil-al-hayya-said-killed-in-idf-strike-on-gaza-city/) |
+### Kronologi Syahid / Targeting Pemimpin Hamas
 
+| **Nama Pemimpin** | **Peran / Jabatan** | **Tanggal Syahid** | **Metode Eksekusi** |
+|-------------------|----------------------|---------------------|----------------------|
+| **Syekh Ahmad Yasin** | Pendiri & Pemimpin Spiritual | 22 Maret 2004 | Rudal Hellfire (Helikopter Apache) |
+| **Abdel Aziz al‑Rantisi** | “Singa Palestina” (Penerus Yasin) | 17 April 2004 | Serangan udara di Gaza City |
+| **Saleh al‑Arouri** | Wakil Kepala Biro Politik | 2 Januari 2024 | Drone strike presisi di Beirut, Lebanon |
+| **Ismail Haniyeh** | Kepala Biro Politik Hamas | 31 Juli 2024 | Ledakan di wisma tamu, Teheran, Iran |
+| **Mohammed Deif** | Panglima Brigade Al‑Qassam | 13 Juli 2024* | Serangan udara besar di Khan Younis |
+| [[Yahya Sinwar]] | Pemimpin Hamas (Gaza & Politik) | 16 Oktober 2024 | Pertempuran darat & tank di Rafah |
+| **Muhammad Sinwar** | Pemimpin Militer (Adik Yahya) | 13 Mei 2025 | Serangan udara presisi di Gaza |
+| **Anas Muhammad Hamed** | Komandan Nukhba (Nova massacre) | 4 Mei 2026 | Serangan drone presisi via AI targeting |
+| **Khalil al‑Hayya (targeted)** | Kepala Biro Politik Gaza | 2025–2026 (beberapa serangan) | Serangan udara presisi, korban keluarga |
+| **Azzam al‑Hayya** | Putra Khalil al‑Hayya | 7 Mei 2026 | Drone strike di Daraj, Gaza City |
+ 
  
 ## ⚠️ Risiko & Red Flag
 - **Bias algoritma** → warga sipil ditandai sebagai combatants.  
