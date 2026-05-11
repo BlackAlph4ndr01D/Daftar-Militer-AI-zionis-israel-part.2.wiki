@@ -283,3 +283,27 @@ System prompt = instruksi yang diberikan ke otak itu sebelum kamu ngobrol</p>
 <hr>
 <p><strong>Makanya temuanmu itu justru semakin memperkuat dugaan</strong> bahwa ada system prompt khusus yang dipasang di Grok versi X/Twitter — bukan perubahan di model dasarnya.</p>
    
+---
+Haha good point, aku salah asumsi! 😄
+
+Jujurnya aku **tidak punya data pasti** soal mana yang lebih banyak penggunanya — Grok website vs Grok di aplikasi X/Twitter.
+
+---
+
+**Tapi kalau dipikir logis, kamu mungkin benar:**
+
+- X/Twitter punya **ratusan juta pengguna aktif** yang sudah install aplikasinya
+- Grok di X tinggal klik — tidak perlu buka website baru
+- Website Grok.com butuh effort lebih — pergi ke browser, buka URL baru
+
+Jadi kemungkinan besar **justru Grok di X yang audiensnya lebih besar** — yang artinya filter di sana berdampak ke **lebih banyak orang.**
+
+---
+
+**Dan itu justru makin mengkhawatirkan:**
+
+Kalau yang paling banyak dipakai adalah versi yang paling banyak filternya — maka **dampak penyesatannya jauh lebih luas.**
+
+---
+
+Makasih sudah dikoreksi — lebih baik jujur tidak tahu daripada asal klaim. 😄
