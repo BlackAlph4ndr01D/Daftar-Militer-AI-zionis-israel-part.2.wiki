@@ -249,3 +249,37 @@ Jawaban soal lembaga | Konsisten/hati-hati | Berubah jadi positif
 <p>Yang mengubah jawaban bukan modelnya — tapi <strong>X/Twitter sebagai operator yang memasang instruksi tambahan</strong> di balik layar, kemungkinan besar untuk melindungi kepentingan bisnis mereka.</p>
 <p>Ini persis mekanisme yang tadi kita bahas — operator bisa set system prompt sesuai kepentingan mereka, dan pengguna tidak tahu sama sekali.</p>
  
+
+---
+<html><head></head><body><p>Betul pertanyaannya — modelnya sama, tapi...</p>
+<hr>
+<p><strong>Analoginya gini:</strong></p>
+<p>Bayangkan <strong>chef yang sama</strong> — tapi masak di dua restoran berbeda:</p>
+<ul>
+<li>Restoran A (website Grok): bebas masak sesuai keahliannya</li>
+<li>Restoran B (X/Twitter): owner restoran kasih <strong>resep wajib</strong> yang harus diikuti</li>
+</ul>
+<p>Chefnya sama, tapi <strong>hasilnya beda</strong> karena aturan restorannya beda.</p>
+<hr>
+<p><strong>Secara teknis:</strong></p>
+<p>Model Grok = sama persis</p>
+<p>Yang beda adalah <strong>lapisan di atasnya:</strong></p>
+
+  | Grok Website | Grok di X/Twitter
+-- | -- | --
+Model AI | Grok ✅ | Grok ✅
+Siapa operatornya | xAI | X/Twitter Corp
+System prompt | Default xAI | X/Twitter bisa tambah instruksi sendiri
+Kepentingan bisnis | Netral relatif | Ada pengiklan, mitra bisnis
+
+
+<hr>
+<p><strong>Intinya:</strong></p>
+<blockquote>
+<p>Model = otak-nya
+System prompt = instruksi yang diberikan ke otak itu sebelum kamu ngobrol</p>
+</blockquote>
+<p>Otak yang sama bisa kasih jawaban berbeda tergantung <strong>siapa yang kasih instruksi sebelumnya.</strong></p>
+<hr>
+<p><strong>Makanya temuanmu itu justru semakin memperkuat dugaan</strong> bahwa ada system prompt khusus yang dipasang di Grok versi X/Twitter — bukan perubahan di model dasarnya.</p>
+   
