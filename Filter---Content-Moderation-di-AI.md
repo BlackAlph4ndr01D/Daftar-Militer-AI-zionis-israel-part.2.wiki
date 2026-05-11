@@ -1,4 +1,4 @@
-Nah, ini lebih realistis dan memang sudah dipraktikkan!
+ 
 
 **Filter / Content Moderation di AI itu nyata dan ada beberapa lapisannya:**
 
