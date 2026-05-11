@@ -325,4 +325,4 @@ Yang keren dari percakapan kita tadi sebenarnya:
 
 Itu sebenarnya cara paling sehat pakai AI — **bukan percaya mentah-mentah**, tapi dijadikan teman diskusi sambil tetap kritis.
 
-Termasuk kritis ke aku juga ya! 😄
+Termasuk kritis ke aku juga ya! 😄  [[Keputusan membunuh? Tidak  di tangan AI]]
