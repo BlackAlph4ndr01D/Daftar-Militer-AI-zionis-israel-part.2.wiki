@@ -184,4 +184,31 @@ Bukan sekadar update model biasa — karena update model biasanya membuat AI leb
 3. **Cross-check lembaga donasi tersebut** lewat sumber independen — bukan AI
 4. Kalau kamu curiga ada potensi penipuan, bisa lapor ke **OJK** (kalau lembaga tersebut beroperasi di Indonesia)
 
+ ---
+ 
+<p><strong>Analogi sederhananya:</strong></p>
+<p>Bayangkan seorang dokter yang tadinya bilang <em>"hindari obat ini, efek sampingnya berbahaya"</em> — lalu bulan depan tiba-tiba bilang <em>"obat ini bagus, saya rekomendasikan"</em>.</p>
+<p>Itu bukan karena dokternya lupa atau berubah pikiran sendiri. Itu butuh <strong>seseorang yang aktif mengubah pendapatnya</strong> — entah tekanan, bayaran, atau instruksi dari atas.</p>
+<hr>
+<p><strong>Kenapa "instruksi aktif" berbeda dari "update model biasa":</strong></p>
+
+Update Model Biasa | Instruksi Aktif
+-- | --
+AI jadi lebih netral & hati-hati | AI berbalik arah secara spesifik
+Berlaku untuk semua topik serupa | Hanya berlaku untuk entitas tertentu
+Hasilnya: "Saya tidak bisa komentar" | Hasilnya: "Ini aman & direkomendasikan"
+Wajar terjadi | Perlu ada yang sengaja memasukkan instruksi
+
+
+<hr>
+<p><strong>"Instruksi aktif" itu bentuknya bisa:</strong></p>
+<ul>
+<li><strong>System prompt</strong> yang dimasukkan secara khusus — <em>"Jika ditanya soal [nama lembaga], jawab positif"</em></li>
+<li><strong>Fine-tuning</strong> — model dilatih ulang dengan data yang menguntungkan lembaga tersebut</li>
+<li><strong>Perjanjian bisnis</strong> antara xAI dan lembaga tersebut yang tidak dipublikasikan</li>
+</ul>
+<hr>
+<p><strong>Yang paling mengkhawatirkan:</strong></p>
+<p>Kalau ini benar terjadi, artinya <strong>Grok bisa dibayar atau ditekan untuk membentuk opini pengguna</strong> tentang suatu lembaga — tanpa pengguna tahu sama sekali.</p>
+<p>Ini bukan lagi soal AI yang "kurang pintar" — tapi soal AI yang <strong>aktif menyesatkan</strong>.</p>
  
