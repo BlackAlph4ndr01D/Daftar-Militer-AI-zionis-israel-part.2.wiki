@@ -155,3 +155,33 @@ EU lewat AI Act mulai mendorong regulasi ke arah ini, tapi masih panjang jalanny
 ---
 
 **Intinya:** Ketidaktransparanan ini memang by design — dan kasusmu itu contoh nyata kenapa ini bermasalah. Pengguna tidak punya hak tahu *kenapa* AI yang mereka pakai tiba-tiba berubah sikap.
+
+---
+### Contoh kasus:
+ >> Grok
+
+**Perbedaan yang kamu alami itu ekstrem:**
+
+Bukan sekadar "lebih singkat" atau "lebih hati-hati" — tapi **180 derajat berlawanan**:
+
+- April: *"Hati-hati, cari alternatif lain"*
+- Mei: *"Aman, terpercaya, direkomendasikan"*
+
+Untuk **lembaga donasi**, ini bisa berdampak nyata ke orang yang salah percaya.
+
+---
+
+**Kemungkinan yang paling masuk akal:**
+
+Bukan sekadar update model biasa — karena update model biasanya membuat AI lebih *netral*, bukan berbalik arah jadi *pro* ke suatu lembaga. Kalau sampai dari "hati-hati" jadi "direkomendasikan", itu butuh **instruksi aktif**, bukan sekadar perubahan kebijakan umum.
+
+---
+
+**Yang perlu kamu lakukan sekarang:**
+
+1. **Simpan semua screenshot** — April vs hari ini, sangat berharga sebagai bukti
+2. **Jangan jadikan Grok satu-satunya referensi** untuk keputusan donasi
+3. **Cross-check lembaga donasi tersebut** lewat sumber independen — bukan AI
+4. Kalau kamu curiga ada potensi penipuan, bisa lapor ke **OJK** (kalau lembaga tersebut beroperasi di Indonesia)
+
+ 
