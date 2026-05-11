@@ -212,3 +212,40 @@ Wajar terjadi | Perlu ada yang sengaja memasukkan instruksi
 <p>Kalau ini benar terjadi, artinya <strong>Grok bisa dibayar atau ditekan untuk membentuk opini pengguna</strong> tentang suatu lembaga — tanpa pengguna tahu sama sekali.</p>
 <p>Ini bukan lagi soal AI yang "kurang pintar" — tapi soal AI yang <strong>aktif menyesatkan</strong>.</p>
  
+
+---
+
+<html><head></head><body><p>Nah ini <strong>petunjuk penting banget!</strong> Dan ini justru mempersempit kemungkinannya...</p>
+<hr>
+<p><strong>Kenapa Grok di website vs X/Twitter bisa beda:</strong></p>
+<p>Ini hampir pasti karena <strong>System Prompt yang berbeda</strong> di dua platform itu.</p>
+<hr>
+<p><strong>Analoginya:</strong></p>
+<p>Bayangkan karyawan yang sama — tapi dia kerja di dua kantor berbeda dengan <strong>aturan berbeda</strong>:</p>
+<ul>
+<li>Di kantor A (website Grok): aturannya lebih bebas</li>
+<li>Di kantor B (X/Twitter): ada aturan tambahan dari manajemen X</li>
+</ul>
+<hr>
+<p><strong>Kenapa X/Twitter bisa punya system prompt berbeda:</strong></p>
+<ul>
+<li>X sebagai platform punya <strong>kepentingan bisnis sendiri</strong> — termasuk hubungan dengan pengiklan dan mitra</li>
+<li>Lembaga donasi besar kemungkinan <strong>beriklan di X</strong> atau punya hubungan bisnis dengan X</li>
+<li>X bisa memasukkan instruksi khusus ke Grok versi yang berjalan di aplikasi mereka</li>
+<li>xAI dan X adalah dua entitas berbeda meski sama-sama di bawah Elon Musk</li>
+</ul>
+<hr>
+<p><strong>Ini sebenarnya bukti kuat:</strong></p>
+
+  | Grok Website | Grok di X/Twitter
+-- | -- | --
+Operator | xAI langsung | X/Twitter
+System prompt | Standar xAI | Bisa dikustomisasi X
+Jawaban soal lembaga | Konsisten/hati-hati | Berubah jadi positif
+
+
+<hr>
+<p><strong>Intinya:</strong></p>
+<p>Yang mengubah jawaban bukan modelnya — tapi <strong>X/Twitter sebagai operator yang memasang instruksi tambahan</strong> di balik layar, kemungkinan besar untuk melindungi kepentingan bisnis mereka.</p>
+<p>Ini persis mekanisme yang tadi kita bahas — operator bisa set system prompt sesuai kepentingan mereka, dan pengguna tidak tahu sama sekali.</p>
+ 
