@@ -51,3 +51,5 @@ Dan itu bukan sekadar kalimat keren — itu **prinsip yang seharusnya jadi fonda
 Kalau prinsip itu diterapkan konsisten — orang-orang yang deploy AI untuk targeting militer dengan supervisi 20 detik itu, yang setting Grok biar rekomendasikan lembaga donasi bermasalah, yang pakai AI untuk manipulasi opini —
 
 **Tidak ada tempat sembunyi.** 👍
+
+ 
