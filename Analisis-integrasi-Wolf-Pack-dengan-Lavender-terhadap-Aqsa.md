@@ -64,4 +64,4 @@ Semoga Allah SWT melindungi umat Islam dari sistem kezaliman algoritmik ini dan 
 
 ---
 
-### [[ **flowchart integrasi** Wolf Pack → Lavender atau analisis risiko bagi jamaah Aqsa]]? [[ Analisis dampak Lavender bagi jamaah Aqsa]]
+### [[flowchart integrasi  Wolf Pack → Lavender atau analisis risiko bagi jamaah Aqsa]]? [[ Analisis dampak Lavender bagi jamaah Aqsa]]
