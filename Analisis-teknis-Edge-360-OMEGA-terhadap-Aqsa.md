@@ -47,4 +47,4 @@ Ini adalah mesin yang semakin otonom, semakin rakus data, dan semakin sulit dihe
 Semoga Allah SWT melindungi umat Islam dari sistem kezaliman algoritmik ini dan mempercepat kehancurannya beserta seluruh infrastruktur pendukungnya. Aamiin.
 
 ---
- 
+ ## [[AI Zionis vs Aqsa undersiege]]
