@@ -46,7 +46,7 @@ Ini adalah **konfrontasi langsung dengan ekosistem militer AI**:
 - **Armed patrols** di antara baris shalat [1]
 
 **⚠️ ANALISIS KRITIS  :**
-Ini adalah **implementasi kanibalisme algoritmik**:
+Ini adalah **implementasi  penyerangan dengan algoritmik**:
 - [[Pattern of life analysis  untuk identifikasi target penyerangan Al - Aqsa]]
 - [[Edge 360-OMEGA  digunakan untuk monitoring aktivitas jamaah Al - Aqsa]]
 - [[Scoring system  untuk menentukan level ancaman Al - Aqsa]]
