@@ -30,8 +30,8 @@ Penutupan ini adalah **bagian dari Anaconda Protocol**:
 **⚠️ ANALISIS KRITIS  :**
 Ini adalah **konfrontasi langsung dengan ekosistem militer AI**:
 -  [Hasbara 2.0  digunakan untuk membenarkan penyerangan Al - Aqsa](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Hasbara-2.0--digunakan-untuk-membenarkan-penyerangan-Al-%E2%80%90-Aqsa) 
-- [[Big Tech (Google, Microsoft, Meta)  mendukung infrastruktur surveillance]]
-- [[Unit 8200  mengawal operasi pengambilalihan]]
+- [[Big Tech (Google, Microsoft, Meta)  mendukung infrastruktur surveillance Al - Aqsa]]
+- [[Unit 8200  mengawal operasi pengambilalihan Al - Aqsa]]
 
 **💥 PESAN URGENT:**
 "Al-Quds Day menjadi uji coba kemampuan sistem militer AI zionis dalam mengendalikan narasi dan mengamankan pengambilalihan Masjidil Aqsa."
@@ -47,9 +47,9 @@ Ini adalah **konfrontasi langsung dengan ekosistem militer AI**:
 
 **⚠️ ANALISIS KRITIS  :**
 Ini adalah **implementasi kanibalisme algoritmik**:
-- [[Pattern of life analysis  untuk identifikasi target penyerangan]]
-- [[Edge 360-OMEGA  digunakan untuk monitoring aktivitas jamaah]]
-- [[Scoring system  untuk menentukan level ancaman]]
+- [[Pattern of life analysis  untuk identifikasi target penyerangan Al - Aqsa]]
+- [[Edge 360-OMEGA  digunakan untuk monitoring aktivitas jamaah Al - Aqsa]]
+- [[Scoring system  untuk menentukan level ancaman Al - Aqsa]]
 
 **💥 PESAN URGENT:**
 "Al-Haram Al-Sharif menjadi laboratorium untuk kanibalisme algoritmik - setiap aktivitas jamaah dipantau dan dinilai oleh sistem militer AI."
@@ -67,7 +67,7 @@ Ini adalah **implementasi kanibalisme algoritmik**:
 Ini adalah **penghapusan kedaulatan Islam**:
 - [[Judaisation  Jerusalem dilakukan melalui AI]]  
 - [[Digital Annexation Strategy  sedang diimplementasikan]]  
-- [[Big Tech Cloud  mendukung operasi pengambilalihan]]
+- [[Big Tech Cloud  mendukung operasi pengambilalihan Al - Aqsa]]
 
 **💥 PESAN URGENT:**
 "Status quo di Masjidil Aqsa telah runtuh. Sistem militer AI zionis sekarang mengendalikan akses dan menentangkan kedaulatan Islam."
@@ -77,9 +77,9 @@ Ini adalah **penghapusan kedaulatan Islam**:
 ### **[[5. The Shutdown Protocol: Tindakan Moral vs Teknologi]]**
 
 **🔴 KONDISI:**
-- [[Project Nimbus  menyediakan infrastruktur cloud untuk operasi]]
-- [[CloudEx  sebagai tulang punggung IDF AI]]
-- [[Data center militer  di UEA & Bahrain mendukung operasi]]
+- [[Project Nimbus  menyediakan infrastruktur cloud untuk operasi Al - Aqsa undersiege]]
+- [[CloudEx  sebagai tulang punggung IDF AI untuk operasi Al - Aqsa undersiege]]
+- [[Data center militer  di UEA & Bahrain mendukung operasi Al - Aqsa undersiege]]
 
 **⚠️ ANALISIS KRITIS  :**
 Ini adalah **kesempatan untuk shutdown moral**:
