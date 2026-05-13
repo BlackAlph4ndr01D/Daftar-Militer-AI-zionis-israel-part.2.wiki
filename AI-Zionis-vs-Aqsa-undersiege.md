@@ -23,15 +23,15 @@ Penutupan ini adalah **bagian dari Anaconda Protocol**:
 ### **[[2. Al-Quds Day: Konfrontasi dengan AI Military Zionist]]**
 
 **🔴 KONDISI:**
-- **Kecaman 8 negara Islam & Arab** atas penutupan Masjidil Aqsa [attachment 4]
+- **Kecaman 8 negara Islam & Arab** atas penutupan Masjidil Aqsa  
 - **Peningkatan serangan** ke kompleks masjid oleh ekstremis Yahudi [6]
 - **AI-generated imagery** untuk normalisasi pembangunan "Third Temple" [2][8]
 
 **⚠️ ANALISIS KRITIS  :**
 Ini adalah **konfrontasi langsung dengan ekosistem militer AI**:
-- **Hasbara 2.0** digunakan untuk membenarkan penyerangan [attachment 2]
-- **Big Tech (Google, Microsoft, Meta)** mendukung infrastruktur surveillance [attachment 2]
-- **Unit 8200** mengawal operasi pengambilalihan [attachment 1]
+- [[Hasbara 2.0  digunakan untuk membenarkan penyerangan]] 
+- [[Big Tech (Google, Microsoft, Meta)  mendukung infrastruktur surveillance]]
+- [[Unit 8200  mengawal operasi pengambilalihan]]
 
 **💥 PESAN URGENT:**
 "Al-Quds Day menjadi uji coba kemampuan sistem militer AI zionis dalam mengendalikan narasi dan mengamankan pengambilalihan Masjidil Aqsa."
@@ -41,15 +41,15 @@ Ini adalah **konfrontasi langsung dengan ekosistem militer AI**:
 ### **[[3. Kanibalisme Algoritmik di Al-Haram Al-Sharif]]**
 
 **🔴 KONDISI:**
-- **7 percobaan penyelundupan hewan kurban** selama Passover 2026 [attachment 4]
+- **7 percobaan penyelundupan hewan kurban** selama Passover 2026 
 - **Pembatasan usia** untuk jamaah (pria 55+, wanita 50+) [1]
 - **Armed patrols** di antara baris shalat [1]
 
 **⚠️ ANALISIS KRITIS  :**
 Ini adalah **implementasi kanibalisme algoritmik**:
-- **"Pattern of life analysis"** untuk identifikasi target penyerangan [attachment 2]
-- **Edge 360-OMEGA** digunakan untuk monitoring aktivitas jamaah [attachment 3]
-- **Scoring system** untuk menentukan level ancaman [attachment 2]
+- [[Pattern of life analysis"** untuk identifikasi target penyerangan]]
+- [[Edge 360-OMEGA** digunakan untuk monitoring aktivitas jamaah]]
+- [[Scoring system** untuk menentukan level ancaman]]
 
 **💥 PESAN URGENT:**
 "Al-Haram Al-Sharif menjadi laboratorium untuk kanibalisme algoritmik - setiap aktivitas jamaah dipantau dan dinilai oleh sistem militer AI."
@@ -67,7 +67,7 @@ Ini adalah **implementasi kanibalisme algoritmik**:
 Ini adalah **penghapusan kedaulatan Islam**:
 - **"Judaisation"** Jerusalem dilakukan melalui AI [attachment 4]
 - **"Digital Annexation Strategy"** sedang diimplementasikan [attachment 1]
-- **Big Tech Cloud** mendukung operasi pengambilalihan [attachment 2]
+- [[Big Tech Cloud  mendukung operasi pengambilalihan]]
 
 **💥 PESAN URGENT:**
 "Status quo di Masjidil Aqsa telah runtuh. Sistem militer AI zionis sekarang mengendalikan akses dan menentangkan kedaulatan Islam."
@@ -77,15 +77,15 @@ Ini adalah **penghapusan kedaulatan Islam**:
 ### **[[5. The Shutdown Protocol: Tindakan Moral vs Teknologi]]**
 
 **🔴 KONDISI:**
-- **Project Nimbus** menyediakan infrastruktur cloud untuk operasi [attachment 2]
-- **CloudEx** sebagai tulang punggung IDF AI [attachment 2]
-- **Data center militer** di UEA & Bahrain mendukung operasi [attachment 2]
+- [[Project Nimbus** menyediakan infrastruktur cloud untuk operasi]]
+- [[CloudEx** sebagai tulang punggung IDF AI]]
+- [[Data center militer** di UEA & Bahrain mendukung operasi]]
 
 **⚠️ ANALISIS KRITIS  :**
 Ini adalah **kesempatan untuk shutdown moral**:
-- **"Why Shutdown Is the Only Anti Anaconda Action"** [attachment 3]
-- **The Shutdown Protocol** sebagai tindakan etis [attachment 3]
-- **"As Moral Act, Not Technical Failure"** [attachment 3]
+- **"Why Shutdown Is the Only Anti Anaconda Action"**  
+- **The Shutdown Protocol** sebagai tindakan etis  
+- **"As Moral Act, Not Technical Failure"**  
 
 **💥 PESAN URGENT:**
 "Shutdown infrastruktur Big Tech yang mendukung operasi militer AI zionis adalah tindakan moral yang harus diambil untuk menyelamatkan Masjidil Aqsa."
@@ -95,8 +95,8 @@ Ini adalah **kesempatan untuk shutdown moral**:
 ## 🚨 **Call to Action : Anaconda Protocol melilit balik:**
 
 1. **DEMONSTRASI GLOBAL** - Koordinasi serentak di seluruh dunia
-2. **BOYCOTT BIG TECH** - Target perusahaan yang mendukung Project Nimbus [attachment 2]
-3. **KAMPANYE DIGITAL** - Edukasi tentang AI military zionis [attachment 1]
+2. **BOYCOTT BIG TECH** - Target perusahaan yang mendukung Project Nimbus  
+3. **KAMPANYE DIGITAL** - Edukasi tentang AI military zionis  
 4. **TEKAN DIPLOMATIK** - Desak pemerintah untuk mengutuk dan bertindak
 5. **SIAPKAN DIRI** - Siaga kemanusiaan untuk mencegah eskalasi kekerasan
 
