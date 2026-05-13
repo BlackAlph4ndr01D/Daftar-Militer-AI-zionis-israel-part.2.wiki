@@ -62,5 +62,3 @@ Next [[contoh skor PoL  berdasarkan perilaku jamaah]] atau [[bagaimana data PoL 
 
 ## [[AI Zionis vs Aqsa undersiege]]
  
-
-## [[AI Zionis vs Aqsa undersiege]]
