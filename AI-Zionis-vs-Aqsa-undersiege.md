@@ -29,7 +29,7 @@ Penutupan ini adalah **bagian dari Anaconda Protocol**:
 
 **⚠️ ANALISIS KRITIS  :**
 Ini adalah **konfrontasi langsung dengan ekosistem militer AI**:
-- [[Hasbara 2.0  digunakan untuk membenarkan penyerangan]] 
+- [[Hasbara 2.0  digunakan untuk membenarkan penyerangan Al - Aqsa]] 
 - [[Big Tech (Google, Microsoft, Meta)  mendukung infrastruktur surveillance]]
 - [[Unit 8200  mengawal operasi pengambilalihan]]
 
