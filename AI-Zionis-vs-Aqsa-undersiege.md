@@ -5,8 +5,8 @@
 ### **[[1. Masjidil Aqsa: Target Algoritma Anaconda Protocol]]**
 
 **🔴 KONDISI:**
-- **40 hari penutupan** Masjidil Aqsa selama Ramadan 2026 [1][5]
-- **Pembatasan akses** untuk jutaan jamaah umrah dengan dalih "keamanan perang" [1]
+- **40 hari penutupan** Masjidil Aqsa selama Ramadan 2026 [1]( https://www.middleeasteye.net/opinion/israel-closure-al-aqsa-mosque-act-war)[5](https://www.palestine-studies.org/en/node/1657811)
+- **Pembatasan akses** untuk jutaan jamaah umrah dengan dalih "keamanan perang" [1]( https://www.middleeasteye.net/opinion/israel-closure-al-aqsa-mosque-act-war)
 - **Integrasi AI surveillance** di kompleks masjid untuk monitoring aktivitas [attachment 1]
 
 **⚠️ ANALISIS KRITIS  :**
