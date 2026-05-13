@@ -1,6 +1,6 @@
  
 
-## 🔥 **5 Topik URGENT untuk Wiki Anda**
+## 🔥 **5 Topik URGENT terkait pengepungan Al - Aqsa**
 
 ### **[[1. Masjidil Aqsa: Target Algoritma Anaconda Protocol]]**
 
@@ -9,7 +9,7 @@
 - **Pembatasan akses** untuk jutaan jamaah umrah dengan dalih "keamanan perang" [1]
 - **Integrasi AI surveillance** di kompleks masjid untuk monitoring aktivitas [attachment 1]
 
-**⚠️ ANALISIS KRITIS (sesuai wiki Anda):**
+**⚠️ ANALISIS KRITIS  :**
 Penutupan ini adalah **bagian dari Anaconda Protocol**:
 - **"Live rehearsal"** untuk pengambilalihan penuh Masjidil Aqsa [1]
 - **Isolasi strategis** untuk menghilangkan pengaruh Islamic Waqf [1]
@@ -27,7 +27,7 @@ Penutupan ini adalah **bagian dari Anaconda Protocol**:
 - **Peningkatan serangan** ke kompleks masjid oleh ekstremis Yahudi [6]
 - **AI-generated imagery** untuk normalisasi pembangunan "Third Temple" [2][8]
 
-**⚠️ ANALISIS KRITIS (sesuai wiki Anda):**
+**⚠️ ANALISIS KRITIS  :**
 Ini adalah **konfrontasi langsung dengan ekosistem militer AI**:
 - **Hasbara 2.0** digunakan untuk membenarkan penyerangan [attachment 2]
 - **Big Tech (Google, Microsoft, Meta)** mendukung infrastruktur surveillance [attachment 2]
@@ -45,7 +45,7 @@ Ini adalah **konfrontasi langsung dengan ekosistem militer AI**:
 - **Pembatasan usia** untuk jamaah (pria 55+, wanita 50+) [1]
 - **Armed patrols** di antara baris shalat [1]
 
-**⚠️ ANALISIS KRITIS (sesuai wiki Anda):**
+**⚠️ ANALISIS KRITIS  :**
 Ini adalah **implementasi kanibalisme algoritmik**:
 - **"Pattern of life analysis"** untuk identifikasi target penyerangan [attachment 2]
 - **Edge 360-OMEGA** digunakan untuk monitoring aktivitas jamaah [attachment 3]
@@ -63,7 +63,7 @@ Ini adalah **implementasi kanibalisme algoritmik**:
 - **Pembunuhan imam** dan **penyerbu polisi** selama ibadah Ramadan [6]
 - **Spatial division** untuk memisahkan area doa [1]
 
-**⚠️ ANALISIS KRITIS (sesuai wiki Anda):**
+**⚠️ ANALISIS KRITIS  :**
 Ini adalah **penghapusan kedaulatan Islam**:
 - **"Judaisation"** Jerusalem dilakukan melalui AI [attachment 4]
 - **"Digital Annexation Strategy"** sedang diimplementasikan [attachment 1]
@@ -81,7 +81,7 @@ Ini adalah **penghapusan kedaulatan Islam**:
 - **CloudEx** sebagai tulang punggung IDF AI [attachment 2]
 - **Data center militer** di UEA & Bahrain mendukung operasi [attachment 2]
 
-**⚠️ ANALISIS KRITIS (sesuai wiki Anda):**
+**⚠️ ANALISIS KRITIS  :**
 Ini adalah **kesempatan untuk shutdown moral**:
 - **"Why Shutdown Is the Only Anti Anaconda Action"** [attachment 3]
 - **The Shutdown Protocol** sebagai tindakan etis [attachment 3]
@@ -92,7 +92,7 @@ Ini adalah **kesempatan untuk shutdown moral**:
 
 ---
 
-## 🚨 **Call to Action sesuai Struktur Wiki Anda:**
+## 🚨 **Call to Action : Anaconda Protocol melilit balik:**
 
 1. **DEMONSTRASI GLOBAL** - Koordinasi serentak di seluruh dunia
 2. **BOYCOTT BIG TECH** - Target perusahaan yang mendukung Project Nimbus [attachment 2]
@@ -102,7 +102,7 @@ Ini adalah **kesempatan untuk shutdown moral**:
 
 **"Dan janganlah kamu mengikuti apa yang kamu tidak memiliki pengetahuan tentangnya." (QS. Al-Isra': 36)**
 
-**Topik-topik ini langsung terintegrasi dengan struktur wiki Anda tentang Military AI Zionist Israel dan dampaknya terhadap Palestina. Publikasikan sekarang sebelum Masjidil Aqsa sepenuhnya diambilalih oleh sistem algoritmik zionis.**
+**Topik-topik ini langsung terintegrasi dengan struktur wiki   tentang Military AI Zionist Israel dan dampaknya terhadap Palestina. Publikasikan sekarang sebelum Masjidil Aqsa sepenuhnya diambilalih oleh sistem algoritmik zionis.**
 ---
 Citations:
 [1] https://www.middleeasteye.net/opinion/israel-closure-al-aqsa-mosque-act-war
