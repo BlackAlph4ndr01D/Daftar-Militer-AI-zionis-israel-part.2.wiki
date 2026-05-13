@@ -47,9 +47,9 @@ Ini adalah **konfrontasi langsung dengan ekosistem militer AI**:
 
 **⚠️ ANALISIS KRITIS  :**
 Ini adalah **implementasi kanibalisme algoritmik**:
-- [[Pattern of life analysis"** untuk identifikasi target penyerangan]]
-- [[Edge 360-OMEGA** digunakan untuk monitoring aktivitas jamaah]]
-- [[Scoring system** untuk menentukan level ancaman]]
+- [[Pattern of life analysis  untuk identifikasi target penyerangan]]
+- [[Edge 360-OMEGA  digunakan untuk monitoring aktivitas jamaah]]
+- [[Scoring system  untuk menentukan level ancaman]]
 
 **💥 PESAN URGENT:**
 "Al-Haram Al-Sharif menjadi laboratorium untuk kanibalisme algoritmik - setiap aktivitas jamaah dipantau dan dinilai oleh sistem militer AI."
@@ -65,8 +65,8 @@ Ini adalah **implementasi kanibalisme algoritmik**:
 
 **⚠️ ANALISIS KRITIS  :**
 Ini adalah **penghapusan kedaulatan Islam**:
-- **"Judaisation"** Jerusalem dilakukan melalui AI [attachment 4]
-- **"Digital Annexation Strategy"** sedang diimplementasikan [attachment 1]
+- [[Judaisation  Jerusalem dilakukan melalui AI]]  
+- [[Digital Annexation Strategy  sedang diimplementasikan]]  
 - [[Big Tech Cloud  mendukung operasi pengambilalihan]]
 
 **💥 PESAN URGENT:**
@@ -77,9 +77,9 @@ Ini adalah **penghapusan kedaulatan Islam**:
 ### **[[5. The Shutdown Protocol: Tindakan Moral vs Teknologi]]**
 
 **🔴 KONDISI:**
-- [[Project Nimbus** menyediakan infrastruktur cloud untuk operasi]]
-- [[CloudEx** sebagai tulang punggung IDF AI]]
-- [[Data center militer** di UEA & Bahrain mendukung operasi]]
+- [[Project Nimbus  menyediakan infrastruktur cloud untuk operasi]]
+- [[CloudEx  sebagai tulang punggung IDF AI]]
+- [[Data center militer  di UEA & Bahrain mendukung operasi]]
 
 **⚠️ ANALISIS KRITIS  :**
 Ini adalah **kesempatan untuk shutdown moral**:
