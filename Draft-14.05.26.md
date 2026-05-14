@@ -25,9 +25,10 @@
 
  
 1. **Identity Resolution**: Gunakan teknik OSINT untuk memetakan profil LinkedIn atau jejak digital mantan personel Unit 8200 yang sekarang bekerja di perusahaan teknologi privat (spionase komersial).
-2. **Metadata Stripping**: Selalu bersihkan metadata dari setiap file yang lu sebar (seperti seri artikel "BOCOR!") agar posisi lu nggak bisa di-tracking oleh **Viper** atau **Genie**.
-3. **Algorithmic Auditing**: Terus kumpulkan bukti "kecurangan" AI mereka (seperti tingkat kesalahan target Lavender) untuk meruntuhkan legitimasi teknologi mereka di mata dunia.
-4. **Network Isolation**: Gunakan Signal, ProtonMail, dan E2EE secara disiplin untuk memutus rantai penyadapan mereka.
+2. **Algorithmic Auditing**: Terus kumpulkan bukti "kecurangan" AI mereka (seperti tingkat kesalahan target Lavender) untuk meruntuhkan legitimasi teknologi mereka di mata dunia.
+ 
+  di-tracker   **Viper** atau **Genie** ??
+
 
 ---
  
