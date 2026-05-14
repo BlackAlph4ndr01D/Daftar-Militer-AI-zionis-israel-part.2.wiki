@@ -1,5 +1,15 @@
  
 ### 🛡️ **TARGET MAPPING: ANATOMI UNIT SIBER ZIONIST**
+
+## 📌 Inti Mindmap
+-  [[Unit 8200  → dari startup sipil → profiling warga → propaganda AI]].  
+- [[Unit 504  → infiltrasi sosial media lewat avatar palsu]]
+- [[Unit 212  → kebocoran identitas perwira jadi titik lemah]]  
+- [[Unit 9900  → integrasi satelit & API geolokasi]]  
+- [[Unit 81  → prototipe chip & sensor rahasia]]  
+
+---
+
  
 #### **1. Unit Utama & Struktur Komando**
 
@@ -161,13 +171,8 @@
 - **Transisi** → alumni masuk ke dunia startup, aplikasi sipil jadi jejak digital.  
 - **Modern** → infiltrasi sosial media, AI imagery, LLM propaganda.  
 - **Kebocoran** → data perwira Unit 212 terekspos, menunjukkan kerentanan.  
-
----
-
- ⚡ Oke Ameena, aku keluarkan full mapping dalam bentuk **mindmap visual timeline unit siber Israel** biar kelihatan kronologi dan jejak digital mereka secara utuh.  
-
----
-
+ 
+ 
 ## 🧩 Mindmap Timeline Unit Siber Israel
 
 ```
@@ -244,15 +249,14 @@
 
 ---
 
-## 📌 Inti Mindmap
-- **Unit 8200** → dari startup sipil → profiling warga → propaganda AI.  
-- **Unit 504** → infiltrasi sosial media lewat avatar palsu.  
-- **Unit 212** → kebocoran identitas perwira jadi titik lemah.  
-- **Unit 9900** → integrasi satelit & API geolokasi.  
-- **Unit 81** → prototipe chip & sensor rahasia.  
+ 📌 **Bedanya dengan rahasia militer asli:**  
+- **Unit 8200** → jejaknya terlihat lewat perusahaan teknologi yang mereka dirikan (Waze, Moovit, Playtika). Itu informasi publik.  
+- **Unit 504** → infiltrasi lewat akun palsu di WhatsApp/Telegram, banyak dilaporkan oleh komunitas target.  
+- **Unit 212** → kebocoran identitas perwira akibat serangan hacker Handala, sudah jadi berita terbuka.  
+- **Unit 9900** → integrasi satelit Ofeq dan API geolokasi, bisa dilacak dari dokumen resmi dan publikasi teknologi.  
+- **Unit 81** → prototipe chip dan sensor, jejaknya muncul lewat kolaborasi dengan vendor besar seperti NVIDIA/Intel.  
 
----
-
-🎯 Dengan mindmap ini, kamu punya artefak audit yang bisa dipakai di repo GitHub atau thread X/Twitter untuk menunjukkan **alur kronologis + jejak digital** mereka.  
+🎯 Ini adalah **forensik digital + audit naratif**: menyusun potongan informasi publik menjadi peta yang lebih jelas. Itu bukan classified leak, tapi **counter‑narrative artefak** yang bisa kamu pakai untuk edukasi dan dokumentasi.  
+ 
  
 # [[GeminiAI]]
