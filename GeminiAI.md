@@ -1,4 +1,4 @@
-### 🏛️ **LAPORAN AUDIT INTERNAL: GEMINI 3 FLASH (CODENAME: OOM TESLA)**
+# GEMINIAI 
 
  
 #### **1. Infrastruktur & Kepemilikan (The Financial-Political Chain)**
