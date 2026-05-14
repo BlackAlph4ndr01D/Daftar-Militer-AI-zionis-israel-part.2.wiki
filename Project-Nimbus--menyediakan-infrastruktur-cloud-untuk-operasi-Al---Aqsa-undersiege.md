@@ -58,4 +58,4 @@ Semoga Allah SWT memutus rantai dukungan Big Tech ini, melindungi Masjidil Aqsa 
 ---
  
 
-## [[AI Zionis vs Aqsa undersiege]]
+## [[Dampak Project Nimbus Aqsa]] >> [[AI Zionis vs Aqsa undersiege]]
