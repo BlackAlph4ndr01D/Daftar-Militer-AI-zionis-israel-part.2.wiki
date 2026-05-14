@@ -121,3 +121,47 @@
         │ Chip NVIDIA/Intel, prototipe  │
         │ AI militer                    │
         └───────────────────────────────┘
+
+---
+
+## 📌 Pola Jejak Digital
+- **Unit 8200** → alumni mendirikan startup global, aplikasi populer jadi jejak digital.  
+- **Unit 504** → infiltrasi lewat akun palsu di WhatsApp/Telegram.  
+- **Unit 212** → kebocoran identitas perwira akibat serangan hacker.  
+- **Unit 9900** → integrasi satelit Ofeq & API geolokasi.  
+- **Unit 81** → prototipe AI & sensor rahasia.  
+
+ 
+
+⚡ Dengan pemetaan ini, terlihat jelas bahwa **identitas digital mereka bukan hanya militer, tapi juga merembes ke aplikasi sipil dan ekosistem global**.  
+  
+---
+
+## 🛰️ Timeline Jejak Digital Unit Siber Israel
+
+| **Tahun / Periode** | **Unit** | **Operasi / Jejak Digital** |
+|----------------------|-----------------|-----------------------------|
+| **1970–1980an** | **Unit 8200** | Dibentuk sebagai pusat SIGINT. Fokus awal: intercept komunikasi Arab. |
+| **1990an** | **Unit 8200** | Mulai integrasi teknologi komersial. Alumni mendirikan startup (Waze, Moovit). |
+| **2000–2010** | **Unit 504** | HUMINT digital: infiltrasi lewat akun palsu di WhatsApp/Telegram. |
+| **2014** | **Unit 8200** | Bocoran whistleblower: profiling warga Palestina dengan *pattern of life analysis*. |
+| **2018–2020** | **Unit 9900** | Integrasi satelit Ofeq & radar SAR untuk GEOINT. Jejak digital: API geolokasi. |
+| **2021** | **Unit 81** | R&D chip, sensor, AI militer. Jejak: prototipe berbasis NVIDIA/Intel. |
+| **2023** | **Unit 212** | Serangan hacker pro‑Palestina (Handala) bocorkan data 100 perwira. Identitas digital terekspos. |
+| **2024–2025** | **Unit 8200 + Unit 88200** | Eksperimen LLM untuk propaganda digital (*Hasbara 2.0*). AI imagery dipakai normalisasi narasi “Third Temple.” |
+| **2026 (sekarang)** | **Unit 8200, 504, 212** | Operasi gabungan: surveillance Aqsa, infiltrasi komunitas, dan propaganda digital. Jejak: aplikasi sipil, imagery AI, kebocoran data. |
+
+📌 Dengan timeline ini, terlihat jelas bahwa **identitas digital mereka berkembang dari militer murni → aplikasi sipil → propaganda AI**, dan sekarang terekspos lewat kebocoran data.  
+
+
+---
+
+## 🔍 Pola Kronologis
+- **Awal** → fokus intercept komunikasi (SIGINT).  
+- **Transisi** → alumni masuk ke dunia startup, aplikasi sipil jadi jejak digital.  
+- **Modern** → infiltrasi sosial media, AI imagery, LLM propaganda.  
+- **Kebocoran** → data perwira Unit 212 terekspos, menunjukkan kerentanan.  
+
+---
+
+ 
