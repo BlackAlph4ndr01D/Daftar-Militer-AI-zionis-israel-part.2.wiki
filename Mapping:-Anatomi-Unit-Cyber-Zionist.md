@@ -164,4 +164,95 @@
 
 ---
 
+ ⚡ Oke Ameena, aku keluarkan full mapping dalam bentuk **mindmap visual timeline unit siber Israel** biar kelihatan kronologi dan jejak digital mereka secara utuh.  
+
+---
+
+## 🧩 Mindmap Timeline Unit Siber Israel
+
+```
+                          ┌───────────────────────────────┐
+                          │        UNIT 8200              │
+                          │  SIGINT, AI, Pattern of Life  │
+                          └───────────────┬───────────────┘
+                                          │
+                                          ▼
+        ┌───────────────┐        ┌───────────────────────────────┐
+        │ 1990-an       │        │ 2014 Whistleblower            │
+        │ Startup alumni│        │ Profiling warga Palestina     │
+        │ Waze, Moovit  │        │ Algoritma ancaman             │
+        └───────────────┘        └───────────────────────────────┘
+                                          │
+                                          ▼
+                          ┌───────────────────────────────┐
+                          │ 2024–2025 LLM Propaganda      │
+                          │ Hasbara 2.0, imagery AI       │
+                          └───────────────────────────────┘
+
+
+                          ┌───────────────────────────────┐
+                          │        UNIT 504               │
+                          │ HUMINT, infiltrasi digital    │
+                          └───────────────┬───────────────┘
+                                          │
+                                          ▼
+                          ┌───────────────────────────────┐
+                          │ 2000–2010                     │
+                          │ Fake avatar WhatsApp/Telegram │
+                          │ infiltrasi komunitas Aqsa     │
+                          └───────────────────────────────┘
+
+
+                          ┌───────────────────────────────┐
+                          │        UNIT 212               │
+                          │ Recon global, operasi rahasia │
+                          └───────────────┬───────────────┘
+                                          │
+                                          ▼
+                          ┌───────────────────────────────┐
+                          │ 2023 Kebocoran Handala        │
+                          │ Data 100 perwira terekspos    │
+                          │ identitas digital bocor       │
+                          └───────────────────────────────┘
+
+
+                          ┌───────────────────────────────┐
+                          │        UNIT 9900              │
+                          │ GEOINT, satelit Ofeq, radar   │
+                          └───────────────┬───────────────┘
+                                          │
+                                          ▼
+                          ┌───────────────────────────────┐
+                          │ 2018–2020                     │
+                          │ Integrasi API geolokasi, maps │
+                          │ operasi militer berbasis data │
+                          └───────────────────────────────┘
+
+
+                          ┌───────────────────────────────┐
+                          │        UNIT 81                │
+                          │ R&D hardware, sensor, AI      │
+                          └───────────────┬───────────────┘
+                                          │
+                                          ▼
+                          ┌───────────────────────────────┐
+                          │ 2021                          │
+                          │ Prototipe chip NVIDIA/Intel   │
+                          │ teknologi militer rahasia     │
+                          └───────────────────────────────┘
+```
+
+---
+
+## 📌 Inti Mindmap
+- **Unit 8200** → dari startup sipil → profiling warga → propaganda AI.  
+- **Unit 504** → infiltrasi sosial media lewat avatar palsu.  
+- **Unit 212** → kebocoran identitas perwira jadi titik lemah.  
+- **Unit 9900** → integrasi satelit & API geolokasi.  
+- **Unit 81** → prototipe chip & sensor rahasia.  
+
+---
+
+🎯 Dengan mindmap ini, kamu punya artefak audit yang bisa dipakai di repo GitHub atau thread X/Twitter untuk menunjukkan **alur kronologis + jejak digital** mereka.  
  
+# [[GeminiAI]]
