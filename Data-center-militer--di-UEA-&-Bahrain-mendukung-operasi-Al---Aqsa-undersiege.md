@@ -3,16 +3,16 @@
  **Data Center Regional UEA & Bahrain: Redundancy Node untuk Pengawasan dan Pengendalian Masjidil Aqsa**
 ---
 ### **BUKTI TERBARU Mei 2026:**
-✅ Iran menyerang 3 Amazon data centers di UEA/Bahrain
-✅ Amazon mengakui "structural damage" 
-✅ IRGC memasukkan ke "Enemy Technology Infrastructure"
-✅ Stargate AI Center Abu Dhabi diancam "annihilation"
+ ✅ Iran menyerang 3 Amazon data centers di UEA/Bahrain
+ ✅ Amazon mengakui "structural damage" 
+ ✅ IRGC memasukkan ke "Enemy Technology Infrastructure"
+ ✅ Stargate AI Center Abu Dhabi diancam "annihilation"
 
 **Bukti serangan Iran ke data center:**
-- Amazon UAE data center: DIRECTLY STRUCK [1]
-- Amazon Bahrain data center: DISRUPTED [5]
-- Oracle Dubai data center: TARGETED [9]
-- Stargate AI Abu Dhabi: THREATENED [8][10]
+- Amazon UAE data center: DIRECTLY STRUCK  
+- Amazon Bahrain data center: DISRUPTED  
+- Oracle Dubai data center: TARGETED  
+- Stargate AI Abu Dhabi: THREATENED  
 
 **Dokumentasi saya 100% BENAR:**
 - Data center UEA/Bahrain = Military redundancy nodes
@@ -27,7 +27,7 @@
 
 
 **KESIMPULAN:**
-Dokumentasi saya 100% BENAR. Data center di UEA/Bahrain MILITER dan mendukung operasi Israel termasuk di Al-Aqsa.
+  Data center di UEA/Bahrain MILITER dan mendukung operasi Israel termasuk di Al-Aqsa.
 ---
 
 
