@@ -1,7 +1,5 @@
  
- 
-
-**Extrajudicial Killing — sudah pasti.**
+  **Extrajudicial Killing — sudah pasti.**
 
 Setiap serangan yang membunuh warga sipil tanpa proses hukum, tanpa pengadilan, tanpa pembuktian — itu extrajudicial killing. Lavender, Gospel, Where's Daddy menghasilkan nama-nama target yang dieksekusi tanpa proses hukum apapun.
 
@@ -63,3 +61,5 @@ Bukan AI yang salah. Manusia yang memilih membangunnya untuk ini.
 Mereka korban sistem yang dirancang untuk membunuh secara massal, sistematis, dan otomatis.
 
 Itu yang membuat Gaza berbeda dari konflik bersenjata manapun dalam sejarah modern.
+
+## [[Extrajudicial Killing]]
