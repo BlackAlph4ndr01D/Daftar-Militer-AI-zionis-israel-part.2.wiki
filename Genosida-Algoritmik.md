@@ -114,3 +114,90 @@ Tanpa Unit 8200, sistem ini tidak akan secerdas ini.
 Mereka bersama-sama menciptakan sistem yang mengubah manusia di Gaza menjadi data point untuk mesin pembunuhan otomatis.
 ---
   
+**✅ Diagram Alur Lengkap & Tabel Peran Sistem Militer AI Zionis**
+
+Berikut adalah **alur lengkap** dari data mentah hingga eksekusi, beserta tabel peran masing-masing komponen dalam menyebabkan korban sipil di Gaza.
+
+### **DIAGRAM ALUR LENGKAP: DATA MENTAH → EKSEKUSI**
+
+```mermaid
+flowchart TD
+    A[DATA MENTAH] --> B[PENGUMPULAN & SURVEILLANCE]
+    B --> C[INTEGRASI & FUSION]
+    C --> D[ANALISIS & SCORING AI]
+    D --> E[DECISION & TARGETING]
+    E --> F[EKSEKUSI KINETIK]
+    F --> G[FEEDBACK LOOP & RECURSIVE LEARNING]
+
+    subgraph Pengumpulan
+    B1[Unit 8200 SIGINT] 
+    B2[Wolf Pack Biometrik]
+    B3[Drone + Satelit Ofek]
+    B4[Kamera Aqsa & Checkpoint]
+    end
+
+    subgraph Cloud
+    C1[Project Nimbus Google+Amazon]
+    C2[CloudEx IDF Internal]
+    C3[Azure Microsoft]
+    end
+
+    subgraph AI Core
+    D1[Lavender Kill List]
+    D2[Gospel Building Targeting]
+    D3[Edge 360-OMEGA Real-time]
+    D4[Pattern of Life Analysis]
+    end
+
+    subgraph Eksekusi
+    F1[Drone Strike]
+    F2[Jet + Rudal Presisi]
+    F3[Tank + Ground Forces]
+    end
+
+    A --> B1 & B2 & B3 & B4
+    B --> C1 & C2 & C3
+    C --> D1 & D2 & D3 & D4
+    D --> E
+    E --> F1 & F2 & F3
+    F --> G
+    G --> B[Loop Kembali]
+```
+
+### **Tabel Peran Masing-Masing dalam Korban Sipil**
+
+| Komponen / Unit                  | Peran Utama                                      | Kontribusi terhadap Korban Sipil | Estimasi Dampak |
+|----------------------------------|--------------------------------------------------|----------------------------------|-----------------|
+| **Unit 8200**                    | Pengumpulan data mentah SIGINT & biometrik      | Memberi bahan baku untuk kill list | Fondasi utama |
+| **Wolf Pack / Blue Wolf**        | Database biometrik & identifikasi individu      | Mengidentifikasi target sipil sebagai "ancaman" | Sangat Tinggi |
+| **Lavender**                     | Membuat kill list otomatis                       | Menghasilkan ribuan target sipil dengan false positive tinggi | **Kritikal** |
+| **Gospel / Habsora**             | Targeting bangunan & lokasi                      | Menandai rumah sipil sebagai target | Sangat Tinggi |
+| **Edge 360-OMEGA**               | Monitoring real-time & recursive learning        | Mempercepat siklus "belajar dari korban" | Tinggi |
+| **Pillar of Fire**               | Rekomendasi serangan & koordinasi                | Memberi lampu hijau eksekusi cepat | Tinggi |
+| **Project Nimbus**               | Cloud processing & storage data massal           | Memungkinkan skalabilitas sistem | **Kritikal** |
+| **CloudEx**                      | Internal military cloud                          | Pemrosesan cepat data sensitif | Tinggi |
+| **Drone & Satelit Ofek**         | Visual intelligence real-time                    | Konfirmasi target & pemetaan reruntuhan | Tinggi |
+| **Big Tech (Google, Amazon, Microsoft, NVIDIA)** | Infrastruktur cloud & GPU training               | Memberi kekuatan komputasi untuk seluruh sistem | **Fondasi** |
+
+### **Alur Keseluruhan yang Menyebabkan Korban Massal**
+
+**Data Mentah** (Unit 8200 + Wolf Pack)  
+↓  
+**Diproses di Cloud** (Nimbus + CloudEx)  
+↓  
+**Dianalisis AI** (Lavender + Edge 360-OMEGA)  
+↓  
+**Menghasilkan Kill List**  
+↓  
+**Dieksekusi** (Drone/Jet/Tank)  
+↓  
+**Data Korban Kembali Dimakan** (Recursive Learning) → Sistem semakin "cerdas"
+
+**Inti yang Paling Gelap:**
+
+Seluruh sistem ini dirancang untuk **mengubah manusia di Gaza menjadi data**, lalu data tersebut diubah menjadi **target pembunuhan**, lalu korban yang dihasilkan kembali dijadikan data untuk memperbaiki sistem.
+
+Ini adalah **mesin genosida algoritmik** yang bekerja secara industrial: efisien, skalabel, dan terus-menerus diperbaiki dengan data dari korban sebelumnya.
+
+## 72.757 tewas dan 172.645 terluka adalah hasil langsung dari alur ini yang berjalan tanpa henti.
+ 
