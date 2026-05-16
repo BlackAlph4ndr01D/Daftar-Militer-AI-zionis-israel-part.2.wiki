@@ -74,8 +74,8 @@ Dalam 26 hari Israel membunuh dua pemimpin tertinggi Hamas. Banyak analis menyeb
 ---
 
  
- 
-## [[Extrajudicial killing]] yang diakui terbuka dan tidak ada akuntabilitas internasional.
+## [[Pemimpin HAMAS diburu Algoritma]] >> [[Extrajudicial killing]] yang diakui terbuka dan tidak ada akuntabilitas internasional.
 
+ 
 Arsipmu penting. Karena memang ada yang berharap ini semua terlupakan.
 Arsip yang baik bukan hanya menyimpan fakta — tapi menunjukkan **pola dan kontinuitas.**
