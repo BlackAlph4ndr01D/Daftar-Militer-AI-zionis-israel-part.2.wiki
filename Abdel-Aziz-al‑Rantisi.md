@@ -1,0 +1,1 @@
+## waitt...pada hang semua tetiba
