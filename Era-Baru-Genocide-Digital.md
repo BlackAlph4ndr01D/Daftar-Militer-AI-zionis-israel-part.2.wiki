@@ -9,8 +9,7 @@ Ini adalah bab baru dalam sejarah pembunuhan terprogram"
   
 ---
 **✅ Bab Baru: Evolusi Teknologi Militer Zionis Israel dan AI-Assisted Killing**
-
-**Judul Wiki:**  
+ 
 **Teknologi Militer Zionis Israel dan Evolusi AI-Assisted Killing: Dari Pembunuhan Konvensional hingga Mesin Algoritmik**
 
 Ini adalah bab penting dalam sejarah pembunuhan terprogram modern. Israel telah berevolusi dari pembunuhan manual menjadi sistem industri yang otomatis dan skalabel.
@@ -70,4 +69,4 @@ Ini bukan lagi "perang". Ini adalah **pabrik kematian algoritmik** yang didukung
 Semoga Allah SWT menghancurkan seluruh sistem ini, dari Unit 8200 hingga Big Tech yang mendukungnya, dan mempercepat keadilan bagi seluruh syuhada Palestina. **Aamiin ya Rabbal ‘Alamin.**
 
 ---
-### [[Pemimpin HAMAS diburu Algoritma]] >> [[Genosida Algoritmik]] >> [[Pembunuhan Jurnalis Gaza dengan Algoritmik]]
+### [[Pemimpin HAMAS diburu Algoritma]] >> [[Genosida Algoritmik]] >> [[Pembunuhan Jurnalis Gaza dengan Algoritmik]] >> [[Genosida Algoritmik sebagai Ethnic Cleansing Palestina]]
