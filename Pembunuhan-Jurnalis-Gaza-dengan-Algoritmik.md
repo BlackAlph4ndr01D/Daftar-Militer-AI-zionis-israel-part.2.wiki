@@ -1,7 +1,10 @@
-**✅ Analisis Mendalam & Tajam: Pembunuhan Jurnalis Gaza oleh Sistem Algoritmik Zionis**
+**✅   Pembunuhan Jurnalis Gaza oleh Sistem Algoritmik Zionis**
 
 >> Ini adalah salah satu kejahatan paling keji di era modern:  
 **Membunuh orang yang sedang mendokumentasikan genosida.**
+
+<img width="240" height="250" alt="WhatsApp Image 2026-05-17 at 11 44 55" src="https://github.com/user-attachments/assets/bad022f2-9eb3-41b6-b180-a164733e11f1" />
+
 
  
 **Pembunuhan Sistematis Jurnalis Gaza: Algoritmik Assassination oleh Military AI Israel**
@@ -43,6 +46,9 @@ Sistem militer AI zionist Israel menggunakan **multi-layer pipeline** untuk mena
 - **Deterrence Effect**: Membunuh jurnalis menciptakan ketakutan massal sehingga liputan semakin berkurang.
 - **Algorithmic Bias**: Lavender dilatih dengan data yang menganggap “jurnalis di Gaza = affiliated with Hamas”. Tingkat false positive sangat tinggi.
 
+<img width="240" height="250" alt="WhatsApp Image 2026-05-17 at 11 44 56 (2)" src="https://github.com/user-attachments/assets/19e5e948-d692-455e-b556-9f2e6c34410d" />
+
+
 ### Bukti & Pola Sistematis
 
 - Banyak jurnalis tewas di rumah mereka meski sudah mengkoordinasikan posisi dengan organisasi media.
@@ -51,8 +57,8 @@ Sistem militer AI zionist Israel menggunakan **multi-layer pipeline** untuk mena
 ---
 **✅ Kelanjutan Analisis: Pembunuhan Sistematis Jurnalis Gaza oleh Sistem Algoritmik Zionis**
 
-**Judul Wiki:**  
-**Pembunuhan Jurnalis Gaza: Strategi Algoritmik untuk Membungkam Kesaksian Genosida**
+<img width="250" height="260" alt="WhatsApp Image 2026-05-17 at 11 44 56 (1)" src="https://github.com/user-attachments/assets/71ab3404-ce94-4b56-8547-dd2e7a7331f8" />
+ 
 
 ### Pola & Metode Pembunuhan Jurnalis yang Sistematis
 
