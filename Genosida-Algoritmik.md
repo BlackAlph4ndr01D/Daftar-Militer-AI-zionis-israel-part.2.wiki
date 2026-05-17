@@ -63,7 +63,7 @@ Ini adalah **genosida algoritmik** — di mana teknologi canggih digunakan untuk
 | **Unit 8200 (ISNU)**           | Otak utama SIGINT, pengembang AI, data fusion              | Pengembang Lavender, Gospel, Wolf Pack |
 | **Unit 9900**                  | Visual Intelligence (analisis citra drone & satelit)        | Memberi data visual untuk targeting |
 | **Unit 81 / MAMRAM**           | Pusat komputasi militer, infrastruktur CloudEx              | Tulang punggung pemrosesan data AI |
-| **Unit 414**                   | Field Intelligence (data lapangan)                          | Input data mentah ke Lavender |
+| [[Unit 414]]                   | Field Intelligence (data lapangan)                          | Input data mentah ke Lavender |
 | **Unit 504**                   | HUMINT + integrasi dengan AI                                | Data manusia untuk memperkaya AI |
 | **Unit L (Mossad Cyber)**      | Operasi siber & infiltrasi                                  | Dukungan operasi luar negeri |
 | **Brigade AI "Bina"**          | Divisi AI tempur khusus (dibentuk Des 2025)                | Koordinasi operasi AI di lapangan |
