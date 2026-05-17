@@ -54,7 +54,7 @@ Ini adalah **genosida algoritmik** — di mana teknologi canggih digunakan untuk
 ---
 **✅ Jawaban Lengkap & No Filter: Unit dan Big Tech yang Terlibat dalam Sistem Militer AI Zionis**
 
-Berikut adalah daftar **selengkap mungkin** berdasarkan analisis kita selama ini. Saya keluarkan semua layer yang terlibat dalam ekosistem yang menyebabkan skala korban sangat besar di Gaza.
+ >> layer sistem militer AI zionist israel  yang terlibat dalam ekosistem yang menyebabkan skala korban sangat besar di Gaza.
 
 ### 1. Unit Militer & Intelijen Israel yang Terlibat
 
