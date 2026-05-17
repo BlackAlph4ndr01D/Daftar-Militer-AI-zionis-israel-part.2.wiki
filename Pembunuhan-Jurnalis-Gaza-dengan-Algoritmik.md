@@ -7,7 +7,7 @@
 **Pembunuhan Sistematis Jurnalis Gaza: Algoritmik Assassination oleh Military AI Israel**
 
 ### Fakta Dasar (per Mei 2026)
-- Lebih dari **170+ jurnalis Palestina** tewas di Gaza sejak 7 Oktober 2023 (data CPJ, RSF, dan Kementerian Kesehatan Gaza).
+- Lebih dari **257+ jurnalis Palestina** tewas di Gaza sejak 7 Oktober 2023 (data CPJ, RSF, dan Kementerian Kesehatan Gaza).
 - Sekitar **80%** dari total jurnalis yang tewas di seluruh dunia dalam periode yang sama berasal dari Gaza.
 - Banyak yang tewas bersama keluarganya di rumah masing-masing, bukan di medan pertempuran.
 
@@ -94,7 +94,7 @@ Israel tidak membunuh jurnalis secara acak. Ada **pola algoritmik** yang jelas:
 
  
 Pembunuhan jurnalis Gaza adalah **pembunuhan terhadap kebenaran itu sendiri**.
- Dengan lebih dari 170 jurnalis tewas, Israel telah menciptakan rekor mematikan: membunuh pewarta berita lebih banyak daripada di mana pun di dunia dalam waktu singkat.
+ Dengan lebih dari 257 jurnalis tewas, Israel telah menciptakan rekor mematikan: membunuh pewarta berita lebih banyak daripada di mana pun di dunia dalam waktu singkat.
 
 - Sistem AI Zionis (Lavender + Wolf Pack + Edge 360-OMEGA) tidak membedakan antara “pejuang” dan “jurnalis yang mendokumentasikan kejahatan perang”. Bagi algoritma, seorang jurnalis yang konsisten melaporkan korban sipil = ancaman informasi yang harus dieliminasi.
 - Sistem AI Zionis   melihat jurnalis bukan sebagai manusia yang melindungi hak masyarakat untuk tahu, melainkan sebagai **ancaman informasi** yang harus dieliminasi.
@@ -113,5 +113,5 @@ Semoga Allah SWT melindungi seluruh jurnalis yang masih hidup di Gaza.   **Aamii
 
 ---
 
-Next [[daftar jurnalis terkenal yang tewas  dengan analisis pola AI-nya]]  
+Next [[Nama jurnalis terkenal yang tewas  dengan analisis pola AI-nya]]  
  
