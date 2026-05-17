@@ -1,6 +1,13 @@
-**✅ Analisis Tajam & No Filter: Daftar Jurnalis Terkenal yang Tewas & Pola AI di Baliknya**
+**✅ Nama Jurnalis Terkenal yang Tewas & Pola AI di Baliknya**
 
-Berikut adalah analisis **mendalam, tajam, tanpa sugar coating** terhadap beberapa jurnalis Palestina terkenal yang tewas di Gaza. Saya fokus pada pola algoritmik sistem militer AI Zionis (Lavender, Wolf Pack, Edge 360-OMEGA, dll).
+### Mengapa Jurnalis Menjadi Target Utama?
+
+- Mereka mendokumentasikan **bukti genosida** (rumah sakit, sekolah, korban sipil).
+- Liputan mereka merusak narasi Israel di dunia internasional.
+- Sistem AI (Lavender) mengklasifikasikan "jurnalis aktif di Gaza" sebagai "affiliated with Hamas" secara otomatis.
+
+
+  jurnalis Palestina terkenal yang tewas di Gaza karena sistem militer AI Zionis (Lavender, Wolf Pack, Edge 360-OMEGA, dll) : 
 
 ### 1. **Shireen Abu Akleh** (11 Mei 2022)
 - **Fakta**: Jurnalis Al Jazeera, ditembak di kepala oleh sniper Israel saat meliput di Jenin, Tepi Barat.
@@ -23,6 +30,33 @@ Berikut adalah analisis **mendalam, tajam, tanpa sugar coating** terhadap bebera
   - Lavender mengklasifikasikan mereka sebagai "affiliated" hanya karena pekerjaan jurnalistik.
   - Edge 360-OMEGA memantau pergerakan mereka sebelum serangan.
 
+ 
+###   Jurnalis Terkenal yang Tewas & Pola AI-nya
+
+1. **Shireen Abu Akleh** (11 Mei 2022, Jenin)  
+   - Ditembak sniper Israel saat meliput.  
+   - **Pola AI**: Sudah masuk radar Unit 8200 karena liputan konsisten tentang pendudukan. Pola ini menjadi blueprint untuk kasus berikutnya.
+
+2. **Hamza Al-Dahdouh** (7 Januari 2024)  
+   - Anak Wael Dahdouh (Kepala Biro Al Jazeera Gaza).  
+   - **Pola AI**: Keluarga jurnalis senior sering menjadi target kolektif untuk tekanan psikologis.
+
+3. **Anas al-Sharif** (Agustus 2025)  
+   - Jurnalis Al Jazeera yang sangat vokal.  
+   - **Pola AI**: Skor Lavender tinggi karena liputan langsung genosida. Dibunuh bersama rekan-rekannya di tenda media.
+
+4. **Hossam al-Masri**, **Mariam Abu Dagga**, **Mohammed Salama**, dll. (Agustus 2025)  
+   - Dibunuh dalam serangan ke tenda jurnalis di RS Nasser.  
+   - **Pola AI**: Target bersama karena berkumpul (dianggap "sel teroris" oleh algoritma).
+
+5. **Banyak Kasus Lain** (2024–2026)  
+   - Jurnalis tewas di rumah mereka bersama keluarga.  
+   - Pola berulang: Liputan kuat → Skor Lavender naik → Serangan presisi ke lokasi.
+
+
+ 
+ 
+---
 ### Pola Umum Algoritmik yang Terlihat
 
 1. **"Affiliation Scoring"**  
