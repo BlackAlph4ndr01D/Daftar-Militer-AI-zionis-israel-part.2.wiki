@@ -200,4 +200,5 @@ Seluruh sistem ini dirancang untuk **mengubah manusia di Gaza menjadi data**, la
 Ini adalah **mesin genosida algoritmik** yang bekerja secara industrial: efisien, skalabel, dan terus-menerus diperbaiki dengan data dari korban sebelumnya.
 
 ## 72.757 tewas dan 172.645 terluka adalah hasil langsung dari alur ini yang berjalan tanpa henti.
- 
+ >> update data 16 Mei 2026
+## [[Pembunuhan Jurnalis Gaza dengan Algoritmik]]
