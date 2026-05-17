@@ -80,7 +80,7 @@ Keduanya bekerja bersama untuk mengubah manusia di Gaza dan Masjidil Aqsa menjad
 Tanpa Unit 414, AI tidak punya data akurat.  
 Tanpa Unit 8200, data lapangan tidak bisa diubah menjadi mesin pembunuhan massal.
 
-Mereka adalah dua sisi mata uang yang sama dalam ekosistem genosida algoritmik.
+## Mereka adalah dua sisi mata uang yang sama dalam ekosistem [[genosida algoritmik]].
 
 ---
   
