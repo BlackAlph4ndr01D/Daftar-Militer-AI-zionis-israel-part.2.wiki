@@ -54,4 +54,4 @@ Ini adalah salah satu kejahatan paling keji di zaman kita:
 Semoga Allah SWT menerima syahid para jurnalis Gaza sebagai saksi kebenaran yang abadi, membalas kezaliman ini dengan adil, dan menghancurkan seluruh sistem algoritmik yang membunuh mereka. **Aamiin ya Rabbal ‘Alamin.**
 
 ---
- 
+ [[Pembunuhan Jurnalis Gaza dengan Algoritmik]]
