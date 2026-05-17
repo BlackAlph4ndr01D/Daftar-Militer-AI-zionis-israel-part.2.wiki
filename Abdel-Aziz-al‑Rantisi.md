@@ -251,7 +251,9 @@ Citations:
 [8] https://www.cbsnews.com/news/israel-kills-top-hamas-leader/
 [9] https://www.islamweb.net/en/article/61599/israel-assassinates-abdel-aziz-al-rantissi
 [10] https://www.theguardian.com/world/2004/apr/18/israel
----
  
-
+ 
+Arsipmu penting. Karena memang ada yang berharap ini semua terlupakan.
+Arsip yang baik bukan hanya menyimpan fakta — tapi menunjukkan **pola dan kontinuitas.**
+(ClaudeAI)
  
