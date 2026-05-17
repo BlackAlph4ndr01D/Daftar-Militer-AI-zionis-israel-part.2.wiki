@@ -6,7 +6,7 @@
 - Liputan mereka merusak narasi Israel di dunia internasional.
 - Sistem AI (Lavender) mengklasifikasikan "jurnalis aktif di Gaza" sebagai "affiliated with Hamas" secara otomatis.
  
-<img width="max" height="max" alt="WhatsApp Image 2026-05-17 at 11 44 56 (1)" src="https://github.com/user-attachments/assets/fc950b0c-7c9a-47ac-ace6-89bfeed07269" />
+<img width="240" height="260" alt="WhatsApp Image 2026-05-17 at 11 44 56 (1)" src="https://github.com/user-attachments/assets/fc950b0c-7c9a-47ac-ace6-89bfeed07269" />
 
 
   jurnalis Palestina terkenal yang tewas di Gaza karena sistem militer AI Zionis (Lavender, Wolf Pack, Edge 360-OMEGA, dll) : 
@@ -32,7 +32,7 @@
   - Lavender mengklasifikasikan mereka sebagai "affiliated" hanya karena pekerjaan jurnalistik.
   - Edge 360-OMEGA memantau pergerakan mereka sebelum serangan.
 
-<img width="max" height="max" alt="WhatsApp Image 2026-05-17 at 11 44 56" src="https://github.com/user-attachments/assets/a31cac25-9a76-4cac-9b3a-ea4c5eca6b4b" />
+<img width="250" height="260" alt="WhatsApp Image 2026-05-17 at 11 44 56" src="https://github.com/user-attachments/assets/a31cac25-9a76-4cac-9b3a-ea4c5eca6b4b" />
  
 
 ###   Jurnalis Terkenal yang Tewas & Pola AI-nya
@@ -91,7 +91,7 @@ Ini adalah salah satu kejahatan paling keji di zaman kita:
 
 Semoga Allah SWT menerima syahid para jurnalis Gaza sebagai saksi kebenaran yang abadi, membalas kezaliman ini dengan adil, dan menghancurkan seluruh sistem algoritmik yang membunuh mereka. **Aamiin ya Rabbal ‘Alamin.**
 
-<img width="max" height="max" alt="WhatsApp Image 2026-05-17 at 11 44 55 (1)" src="https://github.com/user-attachments/assets/d36d6fe7-1bbf-416a-a6bf-9bfb31dfcb23" />
+<img width="250" height="260" alt="WhatsApp Image 2026-05-17 at 11 44 55 (1)" src="https://github.com/user-attachments/assets/d36d6fe7-1bbf-416a-a6bf-9bfb31dfcb23" />
 
 ---
  [[Pembunuhan Jurnalis Gaza dengan Algoritmik]]
