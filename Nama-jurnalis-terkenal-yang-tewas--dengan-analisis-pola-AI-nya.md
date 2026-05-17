@@ -6,8 +6,7 @@
 - Liputan mereka merusak narasi Israel di dunia internasional.
 - Sistem AI (Lavender) mengklasifikasikan "jurnalis aktif di Gaza" sebagai "affiliated with Hamas" secara otomatis.
  
-<img width="240" height="260" alt="WhatsApp Image 2026-05-17 at 11 44 56 (1)" src="https://github.com/user-attachments/assets/fc950b0c-7c9a-47ac-ace6-89bfeed07269" />
-
+<img width="350" height="370" alt="WhatsApp Image 2026-05-17 at 11 44 55 (2)" src="https://github.com/user-attachments/assets/467e0d40-430b-40f8-ac7d-b0db96078383" />
 
   jurnalis Palestina terkenal yang tewas di Gaza karena sistem militer AI Zionis (Lavender, Wolf Pack, Edge 360-OMEGA, dll) : 
 
