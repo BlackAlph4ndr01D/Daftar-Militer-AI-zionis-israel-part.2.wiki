@@ -27,7 +27,7 @@ Fokusnya: memperluas daftar sistem militer AI Zionis Israel, menambahkan artefak
   - Fire Factory / Fire Weaver  
   - Anaconda Protocol  
   - Pattern of Life Analysis  
-  - [[Edge 360-OMEGA]]
+  -  [Edge 360-OMEGA](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Analisis-teknis-Edge-360-OMEGA-terhadap-Aqsa)
 
 - **Big Tech & Infrastruktur**
   - Project Nimbus (Google & AWS)  
