@@ -29,7 +29,7 @@ Berikut adalah daftar bab analisis berbasis data terbuka yang terintegrasi di da
 * **CloudEx & Data Center Regional (UEA & Bahrain)** — Studi interkoneksi infrastruktur pusat data regional yang terpublikasi di media massa.
 
 ### 🩸 3. Dokumentasi Dampak Kinetik & Penargetan Berbasis Mesin
-* **Pemipar HAMAS diburu Algoritmik** — Studi kasus pola pelacakan data publik (*Pattern of Life Analysis*) terhadap tokoh-tokoh politik dan militer.
+* **Pemimpin HAMAS diburu Algoritmik** — Studi kasus pola pelacakan data publik (*Pattern of Life Analysis*) terhadap tokoh-tokoh politik dan militer.
 * **Operasi Spesifik Pembunuhan Pimpinan (Syekh Yasin hingga Yahya Sinwar)** — Rekonstruksi kronologis berbasis berita terbuka mengenai integrasi drone, citra satelit komersial, dan intelijen taktis lapangan.
 * **Pembunuhan Jurnalis Gaza dengan Algoritmik** = Dokumentasi dan analisis pola risiko terhadap pekerja media berdasarkan laporan komite jurnalisme internasional.
 
