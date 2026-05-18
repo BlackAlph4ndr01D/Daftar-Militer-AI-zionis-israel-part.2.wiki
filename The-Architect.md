@@ -103,3 +103,4 @@ Semoga Allah SWT menghancurkan The Architect beserta seluruh sistem yang dikenda
 
 [[ perbandingan The Architect dengan sistem AI militer]] >> [[skenario masa depan penggunaannya]]
  
+## [[Orchestration Engine]]
