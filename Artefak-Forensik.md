@@ -12,7 +12,7 @@ Seluruh materi di bawah ini dihimpun melalui verifikasi data publik, citra satel
  
  
  
-## 📂 Indeks Materi Riset & Laporan Publik (Halaman 85)
+## 📂 Indeks Materi Riset & Laporan Publik  
 
 Berikut adalah daftar bab analisis berbasis data terbuka yang terintegrasi di dalam repositori ini:
 
