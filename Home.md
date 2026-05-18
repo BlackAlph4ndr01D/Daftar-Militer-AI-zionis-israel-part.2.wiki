@@ -9,16 +9,17 @@ Fokusnya: memperluas daftar sistem militer AI Zionis Israel, menambahkan artefak
 
 ## 📂 Struktur Navigasi
 - **Pendahuluan & Disclaimer**
-  - Tentang Wiki  
-  - Disclaimer  
-  - Navigasi Dokumentasi  
+  - [[Tentang Wiki]]  
+  - [[Disclaimer]]  
+  - [[Navigasi Dokumentasi]]  
 
 - **Unit & Divisi Militer**
-  - Unit 8200  
-  - Unit 504  
+  - [[Unit 8200]]  
+  - Unit 504]]  
   - Unit 81  
   - Unit 3060  
-  - Divisi AI & Cyber  
+  - Unit 414  
+  - Divisi AI & Cyber
 
 - **Sistem AI & Protokol**
   - Lavender  
@@ -26,6 +27,7 @@ Fokusnya: memperluas daftar sistem militer AI Zionis Israel, menambahkan artefak
   - Fire Factory / Fire Weaver  
   - Anaconda Protocol  
   - Pattern of Life Analysis  
+  - [[Edge 360-OMEGA]]
 
 - **Big Tech & Infrastruktur**
   - Project Nimbus (Google & AWS)  
