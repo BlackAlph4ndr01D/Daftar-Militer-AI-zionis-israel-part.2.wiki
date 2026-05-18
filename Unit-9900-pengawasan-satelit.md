@@ -49,4 +49,4 @@ Setiap citra satelit yang mereka analisis adalah langkah menuju penguasaan total
 Semoga Allah SWT membutakan "mata" Unit 9900 ini, melindungi Masjidil Aqsa dari pengawasan mereka, dan mempercepat kehancuran seluruh sistem pengintaian zalim ini. **Aamiin ya Rabbal ‘Alamin.**
 
 ---
- 
+## [[Satelit Ofek Israel]]
