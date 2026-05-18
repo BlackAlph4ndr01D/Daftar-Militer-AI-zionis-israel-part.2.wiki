@@ -1,6 +1,5 @@
 **✅ Analisis Teknis Edge 360-OMEGA**
-
-**Judul Wiki:**  
+ 
 **Edge 360-OMEGA: Sistem “Predator Algoritmik” Generasi Berikutnya Militer Zionis**
 
 ### Pengantar
