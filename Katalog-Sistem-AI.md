@@ -110,3 +110,5 @@ Seluruh ekosistem yang terdaftar dalam katalog ini—mulai dari *AI Defense Forc
 ---
 
 > 📢 **Catatan Pembaruan Data:** > *Katalog ini akan terus diperluas secara berkala seiring berjalannya audit forensik mandiri menuju target 1.948 halaman. Seluruh data di atas dihimpun dari sumber terbuka yang divalidasi silang demi transparansi dan kebenaran sejarah digital.*
+
+## [[Navigasi Dokumentasi]]
