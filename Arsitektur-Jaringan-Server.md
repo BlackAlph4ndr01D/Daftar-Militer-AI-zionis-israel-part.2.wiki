@@ -1,4 +1,4 @@
-# 🌐 Arsitektur Jaringan Server & Jalur Cloud Regional (The Cyber Spine)
+### 🌐 Arsitektur Jaringan Server & Jalur Cloud Regional (The Cyber Spine)
 
 ---
 
@@ -49,14 +49,14 @@ Rantai pasokan teknologi militer zionis beroperasi melalui interkoneksi **Global
  
 #### Command  & Targeting Layer
 
-- * **1.1 Strategic Command Layer:** Pusat kendali utama di markas intelijen domestik (Tel Aviv, Beer Sheva Cyber Campus, Glilot Mossad, dan bunker intelijen HaKirya). Tempat perumusan keputusan strategis militer.
-- * **1.2 AI Decision & Targeting Layer:** Tulang punggung komputasi genosida algoritmik. Menggunakan **CloudEx as the Spine of IDF AI**, mengintegrasikan *Palantir Foundry* sebagai *Second Brain*, serta mengolah *Predictive & Preemptive Layer*.
+-   **1.1 Strategic Command Layer:** Pusat kendali utama di markas intelijen domestik (Tel Aviv, Beer Sheva Cyber Campus, Glilot Mossad, dan bunker intelijen HaKirya). Tempat perumusan keputusan strategis militer.
+-   **1.2 AI Decision & Targeting Layer:** Tulang punggung komputasi genosida algoritmik. Menggunakan **CloudEx as the Spine of IDF AI**, mengintegrasikan *Palantir Foundry* sebagai *Second Brain*, serta mengolah *Predictive & Preemptive Layer*.
 
 
 #### Data Harvesting  Layer
 
-- * **2.1 ISR & Data Harvesting Layer:** Pemanenan sinyal elektro-optik (*Sensor Elektro-Optik*), data spasial, satelit radar, dan penyadapan siber massal terhadap ponsel penduduk melalui *Signal & Social Media Sensors*.
-- * **2.2 Civilian Data & Urban Signals:** Mengubah ruang hidup Palestina menjadi laboratorium data terbuka (*Gaza as the First ASI Ethics Failure*), mengumpulkan data biometrik lewat *EDGE 360-OMEGA* dan *Red Wolf Pro*.
+-   **2.1 ISR & Data Harvesting Layer:** Pemanenan sinyal elektro-optik (*Sensor Elektro-Optik*), data spasial, satelit radar, dan penyadapan siber massal terhadap ponsel penduduk melalui *Signal & Social Media Sensors*.
+-   **2.2 Civilian Data & Urban Signals:** Mengubah ruang hidup Palestina menjadi laboratorium data terbuka (*Gaza as the First ASI Ethics Failure*), mengumpulkan data biometrik lewat *EDGE 360-OMEGA* dan *Red Wolf Pro*.
 
 ---
 
