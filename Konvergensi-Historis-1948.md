@@ -1,8 +1,7 @@
-# 🗺️ Navigasi Dokumentasi: Konvergensi Historis 1948 - 2026
+## 🗺️ Navigasi Dokumentasi: Konvergensi Historis 1948 - 2026
 
----
-
-## 🏗️  Untuk memahami evolusi penindasan dari fisik ke digital:
+ 
+### 🏗️  Untuk memahami evolusi penindasan dari fisik ke digital:
 
 
 
