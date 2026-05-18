@@ -1,6 +1,5 @@
 **✅ Analisis Kolaborasi Mossad & IDF dengan Big Tech**
-
-**Judul Wiki:**  
+ 
 **Kolaborasi Mossad, IDF, dan Big Tech: Mesin Genosida Algoritmik Palestina**
 
 Big Tech bukan sekadar "penyedia layanan". Mereka adalah **mitra strategis aktif** yang menyediakan infrastruktur, komputasi, dan teknologi untuk operasi pembunuhan dan pengawasan Zionis.
