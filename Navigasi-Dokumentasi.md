@@ -19,4 +19,13 @@ Gunakan menu navigasi di bawah ini untuk menjelajahi seluruh lapisan data forens
 * [📈 Log Aktivitas & Pembaruan Data Berkala (Progress Tracker)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Log-Aktivitas)
 
 ---
+## Panduan Red Flag
+Repositori ini juga berfungsi sebagai **alat verifikasi publik**:
+- ❌ Unit militer dengan syarat “AI‑enabled” tanpa transparansi.  
+- ❌ Proyek Big Tech yang dikaitkan dengan IDF/Mossad.  
+- ❌ Infrastruktur cloud, GPU, atau model komersial yang dipakai untuk operasi militer.  
+- ❌ Narasi “human in the loop” yang sebenarnya hanya legitimasi palsu.  
+
+
+---
 > 💡 **Tips Pengguna:** > *Gunakan pintasan tautan di atas untuk langsung melompat ke sub-bab yang lu butuhkan. Seluruh dokumentasi ini dirancang menggunakan sistem indeks terbuka yang scannable.*
