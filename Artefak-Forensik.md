@@ -1,10 +1,10 @@
-# 🔍 Artefak Forensik & Registri Investigasi (Kluster Masjidil Aqsa Under Siege)
+### 🔍 Artefak Forensik & Registri Investigasi (Kluster Masjidil Aqsa Under Siege)
 
 ---
 
 ## ⚠️ NOTA FORENSIK SIBER: PENJAJAHAN ALGORITMIK DI MASJIDIL AQSA
 > **STATUS AUDIT:** CORE EVIDENCE ARCHIVE (UPDATE MEI 2026).
-> **CATATAN KHUSUS:** INI ADALAH DOKUMEN FORENSIK, BUKAN SKRIPSI MAHASISWA MANJA. Halaman ini memetakan manifestasi teknologi pengawasan biometrik (*Surveillance AI*), infrastruktur cloud Big Tech, dan algoritma penargetan yang digunakan secara sistematis di kompleks Al-Haram Al-Sharif (Al-Quds).
+> **CATATAN KHUSUS:** INI ADALAH DOKUMEN FORENSIK, BUKAN PROPAGANDA. Halaman ini memetakan manifestasi teknologi pengawasan biometrik (*Surveillance AI*), infrastruktur cloud Big Tech, dan algoritma penargetan yang digunakan secara sistematis di kompleks Al-Haram Al-Sharif (Al-Quds).
 
 ---
 
