@@ -7,7 +7,7 @@ Gunakan menu navigasi di bawah ini untuk menjelajahi seluruh lapisan data forens
 ### 📑 1. Gerbang Awal & Fondasi
 * [🏠 Beranda Utama (Welcome Page)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki)
 * [⚠️ Disclaimer & Pernyataan Hukum (Termasuk Poin 5: Digital Resistance)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki#%EF%B8%8F-disclaimer--pernyataan-hukum-legal-notice)
-* [📂 Arsip Part 1 (Basis Data Utama)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.1/wiki) *(Link Interkoneksi)*
+* [📂 Arsip Part 1 (Basis Data Utama)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki) *(Link Interkoneksi)*
 
 ### 🧠 2. Eksplorasi Sistem Militer AI (Database Inti)
 * [⚙️ Katalog Sistem AI Penargetan Taktis](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Katalog-Sistem-AI)
