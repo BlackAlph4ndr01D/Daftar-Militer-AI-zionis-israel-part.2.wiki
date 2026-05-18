@@ -1,22 +1,19 @@
-## 🗺️ Navigasi Dokumentasi (Documentation Roadmap)
+ # 🧭 Untuk Pembaca
+
+* [🏠 Beranda Utama](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki)
+* [📋 Navigasi Dokumentasi](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Navigasi-Dokumentasi)
 
 ---
 
-Gunakan menu navigasi di bawah ini untuk menjelajahi seluruh lapisan data forensik dan kronologi sejarah yang ada di dalam repositori ini:
+### 🛰️ Ekosistem AI (Mei 2026)
+* [🕌 1. Krisis & Target Al-Aqsa](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/1.-Masjidil-Aqsa:-Target-Algoritma-Anaconda-Protocol)
+* [☁️ 2. Infrastruktur & Big Tech](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Big-Tech-(Google,-Microsoft,-Meta)--mendukung-infrastruktur-surveillance-Al---Aqsa)
+* [🤖 3. Unit & Sistem AI Militer](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Unit-Militer-Zionis-Israel-IDF)
+* [🩸 4. Pemimpin HAMAS diburu Algoritma](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Pemimpin-HAMAS-diburu-Algoritma)
+* [📢 5. Propaganda & Sensor Hasbara](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Hasbara-2.0--digunakan-untuk-membenarkan-penyerangan-Al-%E2%80%90-Aqsa)
 
-### 📑 1. Gerbang Awal & Fondasi
-* [🏠 Beranda Utama (Welcome Page)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki)
-* [⚠️ Disclaimer & Pernyataan Hukum (Termasuk Poin 5: Digital Resistance)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki#%EF%B8%8F-disclaimer--pernyataan-hukum-legal-notice)
-* [📂 Arsip Part 1 (Basis Data Utama)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki) *(Link Interkoneksi)*
+---
 
-### 🧠 2. Eksplorasi Sistem Militer AI (Database Inti)
-* [⚙️ Katalog Sistem AI Penargetan Taktis](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Katalog-Sistem-AI)
-* [🌐 Analisis Arsitektur Jaringan & Server (Jalur Regional)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Arsitektur-Jaringan-Server)
-* [🔍 Artefak Forensik & Verifikasi Kebocoran Data (Data Leaks)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Artefak-Forensik)
-
-### 🇵🇸 3. Konvergensi Sejarah & Manifesto Akhir
-* [⏳ Garis Waktu Logika Algoritma: Menghubungkan 1948 (Nakba) ke Modernisasi Siber](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Konvergensi-Historis-1948)
-* [📈 Log Aktivitas & Pembaruan Data Berkala (Progress Tracker)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Log-Aktivitas)
-
- ---
-> 💡 **Tips Pengguna:** > *Gunakan pintasan tautan di atas untuk langsung melompat ke sub-bab yang lu butuhkan. Seluruh dokumentasi ini dirancang menggunakan sistem indeks terbuka yang scannable.*
+### 🛑 Dokumen Etis
+* [⚠️ DISCLAIMER / TENTANG WIKI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/DISCLAIMER)
+* [📜 Genosida Algoritmik](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Genosida-Algoritmik-sebagai-Ethnic-Cleansing-Palestina)
