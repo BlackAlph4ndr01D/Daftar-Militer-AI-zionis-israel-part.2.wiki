@@ -96,4 +96,4 @@
 **“WNI kita diculik di laut lepas karena koordinat mereka dibocorkan oleh Mata Orbital Satelit Ofeq, disadap oleh Unit 8200, dan beritanya disensor secara internasional oleh ekosistem Hasbara & Big Tech.”**
 ```
 
-## [[Struktur 5 poin pengintai maritim]]
+## [[Bajak Laut Siber: Intelijen Ofeq & Kedaulatan WNI yang Diinjak]]
