@@ -31,3 +31,5 @@
 - Istilah “axis” menekankan perannya sebagai simpul penting dalam jaringan Tel Aviv, baik secara historis maupun institusional.  
 
 👉 Next [[timeline visual “Abu Kabir: Desa Arab → Nakba 1948 → Forensik Tel Aviv]]” biar lebih jelas kesinambungan sejarahnya?
+
+## [[Arsitektur Jaringan Server]]
