@@ -75,4 +75,4 @@ Tujuannya:
 
 
 👉 Jadi, eksplorasi ini **murni OSINT**: membaca jejak publik, menghubungkan titik, dan menyusun artefak. 
-## [[Navigasi Dokumentasi]]
+## [[Navigasi Dokumentasi]] >>  [[DISCLAIMER]]
