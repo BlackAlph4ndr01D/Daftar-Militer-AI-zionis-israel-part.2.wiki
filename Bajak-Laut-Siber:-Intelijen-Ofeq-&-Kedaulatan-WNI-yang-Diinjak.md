@@ -1,4 +1,5 @@
-# Operasi Ofeq-8200: Pembajakan & Penculikan WNI di Laut Lepas
+### Blackout Maritim: Kasus Penculikan WNI oleh AI Zionis israel
+ ---
  
 > **KASUS:** Extrajudicial Cyber-Maritime Operation terhadap Warga Negara Indonesia (WNI) -- update 19 Mei 2026 -- di Perairan Internasional (UNCLOS Violation).
 
