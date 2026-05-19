@@ -17,7 +17,7 @@
 | **Shin Bet Cyber Wing (Sigit)** | Cisco, Intel | Analisis sinyal & koordinat digital |
 | **Unit IMSI Catcher Liaison** | Vendor telekomunikasi global | *Digital Dark Zone* → pemutusan jaringan seluler, pemalsuan GPS |
 | **Hasbara Botnet / Team Jorge / AIMS** | Meta, Google, X/Twitter, YouTube | Shadowban, penghapusan video bukti, manipulasi algoritma berita penculikan |
-| **Unit 504 (HUMINT Digital Integration)** | Cellebrite (UFED) | Ekstraksi paksa smartphone WNI → data pribadi, kontak, jaringan aktivis |
+| **Unit 504 (HUMINT Digital Integration)** | [[Cellebrite (UFED)]] | Ekstraksi paksa smartphone WNI → data pribadi, kontak, jaringan aktivis |
 
 ---
    
