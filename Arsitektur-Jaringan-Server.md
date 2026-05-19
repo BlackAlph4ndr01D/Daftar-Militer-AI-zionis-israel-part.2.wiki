@@ -129,6 +129,6 @@ Militer zionis tidak bekerja di ruang hampa. Infrastruktur data mereka menumpang
 
 * **Apartheid Digital & Spasial:** Pembatasan total kebebasan bergerak penduduk Palestina berdasarkan probabilitas masa depan (*Pre-crime AI Targeting*). Hukuman mati atau target eliminasi diputuskan oleh skor probabilitas mesin (*Algorithmic Scoring Systems*).
 * **Targeting Jurnalis & Aktivis:** Jurnalis di Gaza dan aktivis kemanusiaan diidentifikasi oleh algoritma sebagai anomali jaringan, melabeli mereka secara sepihak untuk memicu *Digital Kill-Switch* eksekusi fisik.
-* **[[Spine Solutions]] & [[Abu Kabir Axis]]:** Industrialisasi perang siber di mana nyawa dan ruang hidup manusia diubah total menjadi komoditas teknologi militer yang siap diekspor ke negara-negara pembeli (*The Global Export of Genocide-Tech*).
+* **[[Spine Solutions  &  Abu Kabir Axis]]:** Industrialisasi perang siber di mana nyawa dan ruang hidup manusia diubah total menjadi komoditas teknologi militer yang siap diekspor ke negara-negara pembeli (*The Global Export of Genocide-Tech*).
  
 ## [[Navigasi Dokumentasi]]
