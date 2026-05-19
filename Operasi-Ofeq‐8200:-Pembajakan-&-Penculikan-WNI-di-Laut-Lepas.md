@@ -31,7 +31,7 @@
 
 ### 5. 🩻 Forensik Digital Penyiksaan Informasi
 
-* **Penyiksaan informasi:** `Cellebrite (UFED)` dan `Unit 504 (HUMINT Digital Integration)`.
+* **Penyiksaan informasi:** ` Cellebrite (UFED) ` dan `Unit 504 (HUMINT Digital Integration)`.
 * **Pembongkaran device alat komunikasi:** Bahwa setelah WNI diculik dan dibawa ke darat, smartphone mereka langsung dibongkar secara paksa menggunakan teknologi **Cellebrite (UFED)** oleh **Unit 504** untuk menyedot seluruh data pribadi, kontak, dan memetakan jaringan aktivis/relawan di Indonesia.
 
 ---
