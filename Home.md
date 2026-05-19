@@ -60,3 +60,5 @@ Fokusnya: memperluas daftar sistem militer AI Zionis Israel, menambahkan artefak
 - 💸 **Supply Chain & Finansial** → alur pendanaan, kontrak, dan kolaborasi komersial.  
 - 🧠 **Psychological Ops** → botnet, propaganda digital, dan operasi algoritmik.  
 - ✊ **Counter‑Narrative** → framing etis dan memorial untuk pembebasan Aqsa.  
+
+## [[Navigasi Dokumentasi]]
