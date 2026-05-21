@@ -19,7 +19,7 @@ Armada Bajak Laut zionist Israel yang terdokumentasi publik:
 **[[Sistem Pertahanan]]**
 - C-Dome — versi laut dari Iron Dome, dipasang di Sa'ar 6
 
-**[Drone Laut Zionist]]**
+**[[Drone Laut Zionist]]**
 
  - Seabreaker  — rudal permukaan ke permukaan buatan Rafael, bisa diintegrasikan ke platform laut tak berawak.
 
