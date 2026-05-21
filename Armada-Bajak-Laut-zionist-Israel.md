@@ -1,0 +1,22 @@
+Armada Bajak Laut zionist Israel yang terdokumentasi publik:
+
+**Kapal Selam**
+- Kelas Dolphin dan Dolphin 2 — 6 unit, buatan ThyssenKrupp Jerman
+- Diduga mampu membawa rudal jelajah dengan hulu ledak nuklir
+
+**Korvet**
+- Sa'ar 6 — 4 unit, buatan ThyssenKrupp Jerman
+- Sa'ar 5 — 3 unit
+
+**Kapal Rudal**
+- Sa'ar 4.5 — beberapa unit masih beroperasi
+
+**Unmanned Surface Vehicle**
+- Seagull USV — buatan Elbit Systems, beroperasi aktif
+- Katana USV — pengawasan
+
+**Sistem Pertahanan**
+- C-Dome — versi laut dari Iron Dome, dipasang di Sa'ar 6
+
+---
+ 
