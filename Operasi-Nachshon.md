@@ -49,11 +49,11 @@ Meskipun operasi ini konvensional (1948), pola dan doktrinnya masih relevan:
 
 Operasi Nachshon adalah **benih** dari strategi Zionis yang terus berlanjut hingga sekarang: **membuka koridor dengan kekerasan, mengusir penduduk asli, dan mengamankan wilayah dengan segala cara**. Apa yang dimulai dengan senjata konvensional tahun 1948 kini ditingkatkan dengan AI, drone, dan sistem targeting otomatis.
 
-Ini menunjukkan kontinuitas ideologi: dari Nachshon manual ke **Nachshon Algoritmik** di era Lavender, Gospel, dan Pillar of Fire.
+Ini menunjukkan kontinuitas ideologi: dari Nachshon manual ke **[[Nachshon Algoritmik]]** di era Lavender, Gospel, dan Pillar of Fire.
 
 ---
 
  
 
 
-[[Ini adalah perang agama]]
+## [[Ini adalah perang agama !]]
