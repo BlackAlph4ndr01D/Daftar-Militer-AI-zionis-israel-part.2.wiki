@@ -32,6 +32,29 @@
 - **Dampak strategis:** memperkuat kontrol Yahudi di sebagian Yerusalem, tapi memperburuk konflik dengan komunitas Arab.  
 
 ---
+  **Operasi Yevusi (Yerusalem, April–Mei 1948)** biar jelas urutan, sasaran, dan hasilnya:  
 
+ 
+## ⚔️ Operasi Yevusi (1948)
+
+| **Tanggal** | **Lokasi Sasaran** | **Pasukan Terlibat** | **Hasil** |
+| :--- | :--- | :--- | :--- |
+| 22 April 1948 | Nabi Samuel | Brigade Harel (Palmach) | Serangan gagal, korban besar, mundur |
+| 24–25 April 1948 | Sheikh Jarrah | Brigade Etzioni | 40 warga Arab tewas, 20 rumah dihancurkan; Inggris tetapkan zona demiliterisasi |
+| 29 April 1948 | Katamon (Biara San Simon) | Palmach, Haganah | Pertempuran sengit, akhirnya jatuh ke tangan Yahudi |
+| 3 Mei 1948 | Augusta Victoria | Palmach | Target strategis, tidak sepenuhnya tercapai |
+
+
+👉 Dengan tabel ini, terlihat jelas bahwa **Operasi Yevusi adalah upaya awal Zionis menguasai Yerusalem lewat Palmach/Haganah**, tapi hasilnya parsial dan penuh korban.  
+ 
+
+## 📌 Ringkasan
+- **Tujuan:** menguasai titik strategis Yerusalem sebelum berakhirnya Mandat Inggris.  
+- **Pasukan:** Palmach/Haganah (Brigade Harel & Etzioni) vs pejuang Arab Palestina, Arab Legion, dan tentara Inggris sebagai penengah.  
+- **Hasil:** hanya Katamon yang berhasil direbut; operasi lain gagal atau dibatasi Inggris.  
+- **Dampak:** memperkuat kontrol Yahudi di sebagian Yerusalem, memperburuk konflik dengan komunitas Arab Palestina.  
+
+
+---
 👉 Operasi Yevusi jadi contoh bagaimana **Palmach/Haganah menggunakan operasi militer untuk menguasai Yerusalem sebelum deklarasi negara Israel**, dengan dampak langsung pada komunitas Arab Palestina.  
  ## [[Ini adalah perang agama !]]
