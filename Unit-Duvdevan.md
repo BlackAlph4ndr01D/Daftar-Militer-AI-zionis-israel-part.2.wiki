@@ -57,4 +57,4 @@ Ini adalah wajah asli dari "operasi presisi" yang mereka klaim — di balik algo
 - Taktik Oketz di terowongan?
 - Atau perbandingan dengan Sayeret Matkal & Shayetet 13?
  
-## [[Unit 217]] >> [[Unit 214]] >> [[The Mistaravim]]
+## [[Unit 217]] >> [[Unit 214]] >> [[Unit Mistaravim]]
