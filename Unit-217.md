@@ -97,4 +97,4 @@ Duvdevan adalah bukti bahwa penjajahan Zionis bukan hanya soal kekuatan militer,
 Dalami teknik tertentu (misalnya cara melatih bahasa & aksen, atau contoh operasi penyamaran di Jenin)?
  - Operasi Duvdevan di Jenin atau Nablus
  - Atau perbandingan dengan unit lain ([[Egoz]], [[Sayeret Matkal]])
- 
+ - [[Detail Pelatihan Duvdevan]]
