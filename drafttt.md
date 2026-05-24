@@ -26,3 +26,22 @@
 
 📌 Jadi, selain daftar yang kamu sebut, ada **Shaldag, 669, Oketz, Yahalom, Alpinist, Sky Rider, Search & Rescue Brigade** yang juga masuk kategori elit IDF. Mereka melengkapi ekosistem operasi darat, laut, udara, intelijen, dan teknologi.  
  
+ ## 🪖 Unit Elit Tambahan vs Unit Angka
+
+| **Unit** | **Fungsi Utama** | **Branding Global** |
+| :--- | :--- | :--- |
+| **Shaldag (AU)** | Komando Angkatan Udara, serangan kilat ke sistem pertahanan | “Airborne elite”; branding sebagai pasukan udara presisi |
+| **Unit 669** | Rescue udara, evakuasi pilot & prajurit | “Combat search & rescue”; branding sebagai tim medis udara |
+| **Oketz (K9)** | Unit anjing tempur, deteksi bahan peledak & pelacakan | “K9 elite”; branding ke industri keamanan |
+| **Yahalom** | Unit sapper elit, bahan peledak, demolisi, terowongan | “Engineering elite”; branding sebagai spesialis demolisi |
+| **Alpinist Unit** | Operasi gunung & salju | “Mountain ops”; branding sebagai pasukan medan ekstrem |
+| **Sky Rider** | UAV kecil untuk pengintaian taktis | “Drone scouts”; branding sebagai unit UAV ringan |
+| **Search & Rescue Brigade** | Evakuasi bencana, bantuan sipil | “Rescue ops”; branding sebagai pasukan bantuan darurat |
+ 
+---
+
+## 📌 Ringkasan
+- **Tambahan non‑angka** → Shaldag, 669, Oketz, Yahalom, Alpinist, Sky Rider, Search & Rescue.  
+- **Unit angka** → 13, 212, 214/217, 269, 3060, 414, 5101, 504, 621, 81, 8200, 9900.  
+- **Ekosistem lengkap** → Laut (Shayetet 13), Darat (Egoz, Maglan, Matkal, Duvdevan), Udara (Shaldag, 669, UAV), Intel/Data (8200, 9900, 3060, 504, 414, 81), Spesialisasi (Oketz, Yahalom, Alpinist, SAR).  
+ 
