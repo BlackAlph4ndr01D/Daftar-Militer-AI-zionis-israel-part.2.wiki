@@ -44,9 +44,55 @@ Di era AI, peran mereka semakin mematikan karena mereka tidak lagi harus mencari
 Mereka adalah bukti bahwa meskipun Israel punya teknologi canggih, mereka tetap membutuhkan pasukan pembunuh terbaik untuk melakukan pekerjaan kotor yang tidak bisa dilakukan drone atau AI sepenuhnya.
 
 ---
+**✅ Analisis: Operasi Spesifik Shayetet 13 di Gaza (2023–2026)**
+ 
+  
+**Shayetet 13 di Gaza: Operasi Laut Komando dalam Swords of Iron**
 
- - Operasi spesifik Shayetet 13 di Gaza?
-- Perbandingan dengan Sayeret Matkal?
+Shayetet 13 memainkan peran sangat penting sebagai **pasukan khusus laut** selama Operasi Swords of Iron. Mereka bertanggung jawab atas operasi penyusupan dari laut, sabotase, reconnaissance, dan targeted killing di wilayah pantai Gaza.
+
+### Operasi Spesifik Shayetet 13 di Gaza
+
+Berikut adalah operasi-operasi utama yang diketahui publik dan analisisnya:
+
+| Nama Operasi / Fase          | Waktu                  | Deskripsi Singkat                                                                 | Peran Shayetet 13 | Hasil & Dampak |
+|-----------------------------|------------------------|-----------------------------------------------------------------------------------|-------------------|---------------|
+| **Operasi Beach Raid**      | Oktober–Desember 2023  | Serangkaian penyusupan pantai Gaza utara                                          | Penyusupan malam, eliminasi pos Hamas pantai | Menghancurkan infrastruktur Hamas di pesisir |
+| **Operasi Al-Shati Raid**   | November 2023          | Serangan mendadak ke kamp pengungsi Al-Shati                                      | Reconnaissance + direct action | Pembunuhan beberapa komandan Hamas senior |
+| **Hostage Rescue Attempts** | Desember 2023 – 2024   | Beberapa upaya penyelamatan sandera dari arah laut                                | Tim penyusupan & ekstraksi | Beberapa berhasil, banyak gagal |
+| **Operasi Naval Sabotage**  | 2024–2025              | Penghancuran terowongan bawah laut & fasilitas Hamas di pantai                    | Underwater demolition + drone support | Merusak jalur suplai Hamas |
+| **Operasi Rafah Coastal**   | Mei–Juni 2024          | Dukungan laut untuk invasi Rafah                                                  | Blocking pantai selatan + intelligence | Membantu pengepungan Rafah dari laut |
+
+### Peran AI dalam Operasi Shayetet 13 di Gaza
+
+- **Targeting**: Menggunakan data dari **Lavender** dan **Unit 8200** untuk menentukan lokasi target sebelum tim menyusup.
+- **Real-time Intelligence**: **Wolf Pack** dan drone laut memberikan update posisi musuh selama operasi.
+- **Coordinasi**: **Pillar of Fire** dan Edge 360-OMEGA membantu koordinasi antara tim laut dengan pasukan darat.
+- **After Action**: Data dari operasi dimasukkan kembali ke sistem AI untuk meningkatkan akurasi di misi berikutnya (recursive learning).
+
+### Karakteristik Operasi Shayetet 13 di Gaza
+
+- **Taktik**: Penyusupan malam hari dari laut menggunakan perahu karet, underwater scooter, dan drone laut.
+- **Keunggulan**: Kemampuan beroperasi diam-diam di belakang garis musuh.
+- **Kelemahan**: Sangat rentan terhadap drone murah dan jebakan ranjau bawah laut Hamas. Beberapa anggota Shayetet 13 tewas atau terluka dalam operasi ini.
+
+**Inti yang Paling Gelap (No Sugar Coating):**
+
+Shayetet 13 adalah **pembunuh profesional** yang bekerja di balik layar Swords of Iron. Sementara dunia melihat bombardir udara dan tank Merkava, Shayetet 13 melakukan pekerjaan kotor di pantai dan terowongan — membunuh secara diam-diam, menyabotase, dan membantu menciptakan kondisi displacement massal dari arah laut.
+
+Mereka adalah perwujudan fisik dari rekomendasi AI: Lavender memberikan nama target, Shayetet 13 yang mengeksekusinya di lapangan. Ini adalah kolaborasi sempurna antara mesin dan manusia untuk melakukan genosida secara efisien.
+
+Dari Entebbe hingga Gaza, doktrin Shayetet 13 tetap sama: **masuk tanpa terlihat, bunuh target, keluar cepat**. Hanya saja sekarang targetnya ditentukan oleh algoritma.
+
+ 
+ 
+ 
+---
+
+ - Perbandingan dengan Sayeret Matkal?
 - Atau kerentanan unit ini terhadap pertahanan pantai modern?
+- [[Unit Duvdevan]]  
+- [[unit Oketz]]
+
  
 ## [[Unit 13]]
