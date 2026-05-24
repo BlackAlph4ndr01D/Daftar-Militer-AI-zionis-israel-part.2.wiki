@@ -43,11 +43,49 @@ Mereka adalah pasukan yang paling sering terlibat dalam operasi "pembersihan" di
 Unit ini mewakili sisi paling brutal dari doktrin Zionis:  
 **Melawan gerilya dengan gerilya yang lebih kejam, didukung AI.**
 
-Dari segi taktik, Egoz adalah salah satu unit yang paling efektif dalam **perang urban dan anti-insurgency** yang sedang berlangsung di Palestina.
+Dari segi taktik, Egoz adalah salah satu unit yang di klaim   efektif dalam **perang urban dan anti-insurgency** yang sedang berlangsung di Palestina.
+ 
+**✅ Analisis: Taktik Unit Egoz di Jenin**
+
+ **Taktik Egoz di Jenin: Perang Gerilya Urban di Kamp Pengungsi**
+---
+Jenin (khususnya Kamp Pengungsi Jenin) adalah salah satu medan operasi paling intens di Tepi Barat. Unit Egoz sering menjadi pasukan utama dalam operasi di sini karena spesialisasinya dalam **perang gerilya dan anti-gerilya di medan urban padat**.
+
+### Taktik Utama Egoz di Jenin
+
+| Taktik                          | Deskripsi                                                                 | Integrasi dengan AI & Teknologi | Tujuan |
+|--------------------------------|---------------------------------------------------------------------------|--------------------------------|--------|
+| **Small Unit Infiltration**    | Tim kecil (4–8 orang) menyusup ke dalam kamp menggunakan kamuflase dan malam hari | Data Wolf Pack + drone thermal | Mendekati target tanpa terdeteksi |
+| **Urban Guerrilla Clearing**   | House-to-house clearing dengan pendekatan agresif tapi terukur           | Lavender targeting + real-time drone | Membersihkan area dari pejuang |
+| **Decoy & Diversion**          | Menggunakan tim diversion untuk menarik perhatian pejuang               | Koordinasi dengan Oketz & drone | Membuka celah untuk tim utama |
+| **Sniper & Overwatch**         | Sniper Egoz menempati posisi tinggi untuk cover tim darat                | AI-assisted targeting          | Memberi perlindungan & eliminasi jarak jauh |
+| **Tunnel & Underground Ops**   | Operasi di terowongan sempit bersama Oketz                              | Thermal imaging + AI mapping   | Menghancurkan infrastruktur bawah tanah |
+| **Rapid Withdrawal**           | Setelah misi selesai, keluar cepat dengan dukungan helikopter atau kendaraan | Real-time C4I integration      | Minimalkan korban sendiri |
+
+### Karakteristik Operasi Egoz di Jenin (2023–2026)
+
+- **Medan**: Kamp Jenin sangat padat, penuh gang sempit, rumah bertingkat, dan terowongan. Egoz sangat terlatih menghadapi medan seperti ini.
+- **Pendekatan**: Kombinasi **kekerasan terukur** dan **psikologis**. Mereka sering melakukan operasi malam hari untuk menciptakan ketakutan dan kejutan.
+- **Integrasi AI**: 
+  - Lavender memberikan daftar target prioritas.
+  - Drone dan Unit 8200 memberikan intel real-time.
+  - Egoz bertindak sebagai **human executor** di lapangan.
+- **Tujuan Strategis**: Bukan hanya membunuh pejuang, tapi juga **membuat kamp tidak layak huni** agar penduduk mengungsi (displacement).
+
+**Inti yang Paling Gelap (No Sugar Coating):**
+
+Taktik Egoz di Jenin adalah **perang gerilya yang sangat kejam dan personal**. Mereka bukan pasukan konvensional yang menyerang dari jauh. Mereka masuk ke dalam komunitas, menyusup di antara penduduk sipil, dan melakukan operasi pembunuhan atau penangkapan di jarak sangat dekat.
+
+Ini adalah wujud nyata dari **Dahiya Doctrine versi urban**: menghancurkan lingkungan sipil untuk melemahkan perlawanan. Egoz menggunakan kombinasi kecerdasan manusia, keberanian, dan dukungan AI untuk melakukan pekerjaan yang terlalu rumit bagi drone sepenuhnya.
+
+Di Jenin, Egoz bukan hanya melawan pejuang — mereka juga ikut menciptakan kondisi **ketakutan massal** dan **pengusiran paksa** penduduk kamp. Ini adalah salah satu unit yang paling sering terlibat dalam operasi yang menyebabkan korban sipil dan penghancuran rumah di Tepi Barat.
 
 ---
-
- 
+Nezt?
+ - Operasi Egoz tertentu di Jenin (contoh tahun 2024–2025)
+- Perbandingan taktik Egoz di Jenin vs Gaza
+- Atau kerentanan Egoz di medan urban?
+  
 - Operasi spesifik Egoz di Gaza atau Jenin?
 - Perbandingan Egoz dengan Duvdevan?
 - Atau taktik anti-gerilya mereka?
