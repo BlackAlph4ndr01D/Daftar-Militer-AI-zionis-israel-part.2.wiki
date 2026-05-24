@@ -34,7 +34,7 @@ Dalam **Operasi Swords of Iron**, Sayeret Matkal memainkan peran sangat krusial:
 - **Dengan AI Systems**: Mereka adalah **human-in-the-loop** terakhir untuk banyak operasi AI. Artinya, Lavender memberikan daftar, Sayeret Matkal yang mengeksekusi di lapangan.
 - **Dengan Hasbara**: Operasi sukses mereka selalu digunakan sebagai bahan propaganda "kehebatan pasukan elit Israel".
 
-**Inti yang Paling Gelap (No Sugar Coating):**
+**Inti yang Paling Gelap  :**
 
 Sayeret Matkal adalah **ujung tombak** dari mesin genosida algoritmik Zionis. 
 
@@ -45,10 +45,80 @@ Unit ini mewakili **perpaduan sempurna** antara kekuatan manusia (pelatihan ekst
 Dari Operasi Entebbe (1976) hingga Gaza 2023–2026, doktrin Sayeret Matkal tetap sama: **masuk dalam, bunuh target, keluar cepat** — hanya saja sekarang targetnya ditentukan oleh algoritma.
 
 Ini adalah wajah paling tajam dari Nakba Algoritmik.
+---
+**✅ Analisis: Operasi Entebbe (Operation Thunderbolt / Operation Yonatan) – Sayeret Matkal**
 
+ 
+### Ringkasan Operasi
+
+- **Tanggal**: 4 Juli 1976 (Minggu malam)
+- **Lokasi**: Bandara Entebbe, Uganda
+- **Jarak dari Israel**: ±4.000 km
+- **Komando Lapangan**: Lt. Col. Yonatan Netanyahu (tewas dalam operasi)
+- **Pasukan Utama**: Sayeret Matkal (sekitar 100 orang)
+- **Hasil Resmi**:
+  - 102 sandera diselamatkan dari 106 orang
+  - Semua 7 penyandera tewas
+  - 3 sandera tewas selama operasi
+  - 1 tentara Israel tewas (Yonatan Netanyahu)
+  - Uganda kehilangan ~45 tentara
+
+### Tabel Kronologi Singkat
+
+| Waktu                  | Peristiwa |
+|------------------------|---------|
+| 27 Juni 1976           | Pesawat Air France dibajak |
+| 28–30 Juni             | Sandera dipindah ke terminal lama Entebbe, didukung Idi Amin |
+| 3 Juli malam           | Pesawat Hercules Israel lepas landas |
+| 4 Juli dini hari       | Pendaratan di Entebbe, serangan dimulai |
+| Operasi selesai        | Dalam waktu **53 menit** saja |
+
+### Taktik Sayeret Matkal yang Digunakan
+
+1. **Deception (Tipuan)**  
+   Mereka menggunakan Mercedes hitam dan Land Rover yang mirip dengan mobil rombongan Idi Amin untuk mendekati terminal tanpa dicurigai.
+
+2. **Speed & Surprise**  
+   Serangan dilakukan dengan sangat cepat dan brutal. Tim dibagi menjadi beberapa kelompok kecil dengan tugas spesifik (terminal, menara kontrol, dll).
+
+3. **Intelligence Excellence**  
+   Unit 8200 dan Mossad memberikan data yang sangat akurat tentang letak sandera dan posisi penyandera.
+
+4. **Leadership from the Front**  
+   Yonatan Netanyahu memimpin langsung dari garis depan — gaya khas Sayeret Matkal.
+
+### Signifikansi Historis
+
+- Operasi ini menjadi **legenda** Sayeret Matkal dan IDF.
+- Membuktikan bahwa Israel bersedia melakukan operasi jarak jauh yang sangat berisiko.
+- Menjadi template bagi banyak operasi penyelamatan sandera di seluruh dunia.
+- Meningkatkan reputasi Israel sebagai negara yang "tidak pernah meninggalkan warganya".
+
+### Hubungan dengan Operasi Modern (2023–2026)
+
+| Aspek                     | Entebbe 1976                              | Gaza 2023–2026 (Swords of Iron)             |
+|---------------------------|-------------------------------------------|---------------------------------------------|
+| **Peran Sayeret Matkal**  | Penyelamatan sandera langsung             | Deep reconnaissance + targeted killing      |
+| **Teknologi**             | Intel manual + keberanian fisik           | Lavender + drone + AI targeting             |
+| **Skala Risiko**          | Sangat tinggi (4.000 km)                  | Tinggi (medan urban padat)                  |
+| **Narasi**                | "Kejayaan operasi penyelamatan"           | "Operasi presisi melawan teror"             |
+| **Korban Sipil**          | 3 sandera tewas                           | Puluhan ribu sipil tewas                    |
+
+## **Inti yang Paling Gelap:**
+
+Operasi Entebbe adalah **puncak kejayaan** Sayeret Matkal di era pra-AI.  
+Sekarang, di era AI, peran mereka bergeser dari "pahlawan penyelamat" menjadi **eksekutor lapangan** dari daftar target yang dihasilkan mesin (Lavender). 
+
+Dari Entebbe ke Gaza, Sayeret Matkal tetap menjadi ujung tombak — hanya saja sekarang mereka tidak lagi bekerja sendirian, melainkan sebagai **tangan manusia** dari otak algoritmik.
+
+Ini menunjukkan evolusi doktrin Zionis:  
+**Dulu mereka mengandalkan keberanian manusia.**  
+**Sekarang mereka mengandalkan kecerdasan mesin + keberanian manusia.**
+
+  
 ---
 
- - Operasi spesifik Sayeret Matkal di Gaza 2023–2026?
+ - [[Operasi spesifik Sayeret Matkal di Gaza 2023–2026]]
 - Hubungan dengan Unit 8200 lebih detail?
  
 ## [[Shayetet 13]]
