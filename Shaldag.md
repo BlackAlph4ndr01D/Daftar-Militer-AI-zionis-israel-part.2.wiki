@@ -1,6 +1,5 @@
 **✅ Analisis: Unit Shaldag (שלדג)**
-
-**Judul Wiki Rekomendasi:**  
+ 
 **Unit Shaldag: Pasukan Target Designation & Deep Reconnaissance Udara Elit Israel**
 
 Shaldag (artinya **Kingfisher**) adalah unit komando elit Angkatan Udara Israel (IAF). Mereka adalah salah satu unit paling rahasia dan paling penting dalam mendukung operasi udara presisi.
