@@ -166,7 +166,7 @@ Berikut adalah unit-unit lain yang sering masuk dalam radar analisis struktur ID
 Biasanya, unit-unit di atas beroperasi di bawah atau mendukung brigade-brigade tempur yang juga sering disebut dengan angka:
 
 * **Brigade 35 (Paratroopers):** Brigade infanteri elit. [[Unit 35]]
-* **Brigade 7 & 401 (Armor/Tank):** Tulang punggung kekuatan lapis baja. [[Unit 7]]
+* **Brigade 7 [[Unit 7]] & [[Brigade 401]] (Armor/Tank):** Tulang punggung kekuatan lapis baja. 
 * **Brigade 900 (Kfir):** Spesialis perang kota dan operasi kontra-terorisme di wilayah pemukiman. [[Unit 900]]
 
 ---
