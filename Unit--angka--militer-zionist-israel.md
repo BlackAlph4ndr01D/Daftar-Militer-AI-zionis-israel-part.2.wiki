@@ -15,7 +15,7 @@
 - **[[Unit Shaldag]]** → Unit komando Angkatan Udara, spesialis serangan kilat ke sistem pertahanan udara musuh.  
 - **[[Unit 669]]** → Rescue udara, fokus menyelamatkan pilot dan prajurit di belakang garis musuh.  
 - **Oketz** → Unit K9, spesialis anjing tempur untuk pelacakan, deteksi bahan peledak, dan serangan.  
-- **[[Unit Yahalom]]** → Unit sapper elit, spesialis bahan peledak, terowongan, dan demolisi.  
+-  [Unit 7604 (Yahalom)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Unit-7604)  → Unit sapper elit, spesialis bahan peledak, terowongan, dan demolisi.  
 - **[[Unit Alpinist Unit]]** → Pasukan gunung, spesialis operasi di medan pegunungan dan salju.  
 - **[[Unit Sky Rider]]** → Unit UAV kecil untuk pengintaian taktis di lapangan.  
 - **Search and Rescue Brigade** → Pasukan khusus untuk evakuasi dan bantuan bencana.  
