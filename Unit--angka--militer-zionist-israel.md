@@ -12,12 +12,12 @@
 ---
 
 ## 📌 Unit Elit Tambahan IDF
-- **[[Shaldag]]** → Unit komando Angkatan Udara, spesialis serangan kilat ke sistem pertahanan udara musuh.  
+- **[[Unit Shaldag]]** → Unit komando Angkatan Udara, spesialis serangan kilat ke sistem pertahanan udara musuh.  
 - **[[Unit 669]]** → Rescue udara, fokus menyelamatkan pilot dan prajurit di belakang garis musuh.  
 - **Oketz** → Unit K9, spesialis anjing tempur untuk pelacakan, deteksi bahan peledak, dan serangan.  
-- **[[Yahalom]]** → Unit sapper elit, spesialis bahan peledak, terowongan, dan demolisi.  
-- **[[Alpinist Unit]]** → Pasukan gunung, spesialis operasi di medan pegunungan dan salju.  
-- **[[Sky Rider]]** → Unit UAV kecil untuk pengintaian taktis di lapangan.  
+- **[[Unit Yahalom]]** → Unit sapper elit, spesialis bahan peledak, terowongan, dan demolisi.  
+- **[[Unit Alpinist Unit]]** → Pasukan gunung, spesialis operasi di medan pegunungan dan salju.  
+- **[[Unit Sky Rider]]** → Unit UAV kecil untuk pengintaian taktis di lapangan.  
 - **Search and Rescue Brigade** → Pasukan khusus untuk evakuasi dan bantuan bencana.  
 
 ---
