@@ -1,6 +1,5 @@
 **✅ Analisis: Unit 7 (חטיבה 7 - Hativat HaSheva)**
-
-**Judul Wiki Rekomendasi:**  
+ 
 **Unit 7: Tulang Punggung Kekuatan Lapis Baja IDF**
 
 Unit 7 adalah salah satu brigade lapis baja (armored brigade) paling senior dan paling sering dikerahkan di IDF. Mereka dikenal sebagai kekuatan utama dalam operasi darat berat.
