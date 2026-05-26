@@ -169,5 +169,9 @@ Biasanya, unit-unit di atas beroperasi di bawah atau mendukung brigade-brigade t
 * **Brigade 7 [[Unit 7]] & [[Brigade 401]] (Armor/Tank):** Tulang punggung kekuatan lapis baja. 
 * **Brigade 900 (Kfir):** Spesialis perang kota dan operasi kontra-terorisme di wilayah pemukiman. [[Unit 900]]
 
+* **[[Divisi 162]]** 
+* **[[Brigade 188]]** 
+* **[[Brigade 933]]**
+
 ---
  
