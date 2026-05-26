@@ -51,4 +51,4 @@ Di Gaza dan Tepi Barat, Kfir sering menjadi "palu" setelah AI memberikan target.
 Unit ini mewakili wajah paling kasar dari pendudukan Zionis: **perang terhadap penduduk sipil di wilayah pemukiman mereka sendiri**.
 
 ---
-## [[Unit angka militer zionist israel]]
+##  [Unit angka militer zionist israel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Unit--angka--militer-zionist-israel)
