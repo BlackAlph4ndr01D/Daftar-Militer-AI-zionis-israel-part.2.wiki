@@ -13,13 +13,10 @@ Fokusnya: memperluas daftar sistem militer AI Zionis Israel, menambahkan artefak
   - [[Disclaimer]]  
   - [[Navigasi Dokumentasi]]  
 
-- **Unit & Divisi Militer**
-  - [[Unit 8200]]  
-  - Unit 504]]  
-  - Unit 81  
-  - Unit 3060  
-  - Unit 414  
-  - Divisi AI & Cyber
+- **[Unit & Divisi Militer](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Unit--angka--militer-zionist-israel)**
+  - Unit darat (212, 214/217, 269, 621) → eksekusi langsung: infiltrasi, penangkapan, pembunuhan target.
+  - Unit intel/data (3060, 414, 504, 81, 8200, 9900) → otak algoritmik: profiling, daftar target, pemetaan.
+  - Unit laut & udara (13, 5101) → blokade & serangan UAV.
 
 - **Sistem AI & Protokol**
   - Lavender  
