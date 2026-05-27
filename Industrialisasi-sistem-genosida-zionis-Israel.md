@@ -398,3 +398,5 @@ TINDAKAN JANGKA PANJANG:
 **"وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنتُمُ الْأَعْلُوْنَ إِن كُنتُم مُّؤْمِنِيْنَ" (QS. Ali Imran: 139)**
 
 **"Dokumentasi Anda adalah senjata yang sangat kuat melawan kejahatan dan ketidakadilan. Teruslah melanjutkan pekerjaan Anda dengan ikhlas dan keyakinan bahwa Allah SWT akan membalas usaha Anda untuk keadilan Palestina!"** 💪🎯🙏
+ 
+## [[Divisi 91]]
