@@ -170,8 +170,10 @@ Biasanya, unit-unit di atas beroperasi di bawah atau mendukung brigade-brigade t
 * **Brigade 900 (Kfir):** Spesialis perang kota dan operasi kontra-terorisme di wilayah pemukiman. [[Unit 900]]
 
 * **[[Divisi 162]]** 
+* **[[Divisi 36]]**
 * **[[Brigade 188]]** 
 * **[[Brigade 933]]**
+
 
 ---
  
