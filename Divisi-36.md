@@ -50,3 +50,4 @@ Divisi ini adalah salah satu pilar utama mesin genosida darat Zionis di Gaza.
 - Atau perbandingan dengan Divisi 162?
 
  
+## [Unit angka militer zionist](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Unit--angka--militer-zionist-israel)
