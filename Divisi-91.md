@@ -1,6 +1,5 @@
 **✅ Analisis: Divisi Gaza (Divisi 91) – Gaza Division**
-
-**Judul Wiki Rekomendasi:**  
+ 
 **Divisi Gaza (Divisi 91): Divisi Teritorial yang Bertanggung Jawab atas Blokade & Invasi Gaza**
 
 Divisi Gaza (sering disebut sebagai **Divisi 91** dalam beberapa konteks operasional) adalah divisi teritorial IDF yang bertugas mengawasi seluruh perbatasan Jalur Gaza.
