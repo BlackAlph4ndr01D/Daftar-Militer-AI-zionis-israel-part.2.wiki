@@ -167,6 +167,8 @@ Biasanya, unit-unit di atas beroperasi di bawah atau mendukung brigade-brigade t
 * **[[Divisi 91]]**
 * **[[Brigade 188]]** 
 * **[[Brigade 933]]**
+* **[[Unit 88200]]** → propaganda berbasis LLM.  
+
 
 ---
 ## ⚠️ Analisis
