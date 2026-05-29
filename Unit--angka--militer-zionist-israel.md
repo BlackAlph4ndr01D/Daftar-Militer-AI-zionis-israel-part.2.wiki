@@ -80,7 +80,6 @@
 📌 Jadi, hubungan mereka bukan parsial: **setiap unit punya peran spesifik dalam rantai eksekusi** — dari penyamaran, intelijen, data fusion, sampai serangan fisik.  
  
  
-<img width="max" height="max" alt="Copilot_20260524_202505" src="https://github.com/user-attachments/assets/edb9f11b-8efd-42ff-8e68-0bbac3b293b4" />
 
 ---
 
@@ -117,14 +116,13 @@
 
 ---
 
+
 ## 📌 Analisis Rantai Dampak
 - **Intelijen (8200, 504, 9900)** → mengumpulkan data warga Palestina.  
 - **Data (3060, 81, 414)** → mengubah data jadi daftar target otomatis.  
 - **Eksekusi (212, 217, 269, 621, 13, 5101)** → melaksanakan serangan, penangkapan, dan pembunuhan.  
 - **Efek sistemik** → menciptakan **genosida berbasis data**, di mana teknologi dan militer bekerja bersama untuk menormalisasi kekerasan terhadap warga sipil.  
-
- 
----
+  
 
 ## 📌 Integrasi Big Tech × Unit IDF
 | **Domain** | **Unit IDF** | **Big Tech/Industri** | **Dampak** |
@@ -137,13 +135,8 @@
 
 ---
 
-## ⚠️ Analisis
-- **Big Tech** → menyediakan cloud, AI, satelit, dan algoritma.  
-- **Unit IDF** → mengoperasikan data untuk eksekusi lapangan.  
-- **Efek** → menciptakan **rantai genosida algoritmik**: teknologi global dipakai untuk menormalisasi pembunuhan massal.  
 
----
-ADDENDUM
+ ADDENDUM
  ---
 
  
@@ -175,7 +168,12 @@ Biasanya, unit-unit di atas beroperasi di bawah atau mendukung brigade-brigade t
 * **[[Brigade 188]]** 
 * **[[Brigade 933]]**
 
-
+---
+## ⚠️ Analisis
+- **Big Tech** → menyediakan cloud, AI, satelit, dan algoritma.  
+- **Unit IDF** → mengoperasikan data untuk eksekusi lapangan.  
+- **Efek** → menciptakan **rantai genosida algoritmik**: teknologi global dipakai untuk menormalisasi pembunuhan massal.  
 
 ---
  
+<img width="250" height="350" alt="Copilot_20260524_202505" src="https://github.com/user-attachments/assets/edb9f11b-8efd-42ff-8e68-0bbac3b293b4" />
