@@ -1,6 +1,5 @@
 **✅ Analisis: Brigade Pengintai 553 IDF (Unit 553)**
-
-**Judul Wiki Rekomendasi:**  
+ 
 **Unit 553: Brigade Pengintai Medan & Intelijen Tempur IDF**
 
 Unit 553 adalah salah satu unit **pengintai medan (Field Reconnaissance)** yang aktif di bawah struktur intelijen militer Israel, khususnya mendukung operasi di wilayah selatan (Gaza) dan Tepi Barat.
