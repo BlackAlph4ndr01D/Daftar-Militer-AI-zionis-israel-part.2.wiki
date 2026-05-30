@@ -19,6 +19,39 @@
 - **[[Unit Alpinist Unit]]** → Pasukan gunung, spesialis operasi di medan pegunungan dan salju.  
 - **[[Unit Sky Rider]]** → Unit UAV kecil untuk pengintaian taktis di lapangan.  
 - **Search and Rescue Brigade** → Pasukan khusus untuk evakuasi dan bantuan bencana.  
+   ---
+
+ ADDENDUM
+ ---
+ 
+Berikut adalah unit-unit lain yang sering masuk dalam radar analisis struktur IDF:
+
+### 1. Unit Tempur & Khusus Lainnya
+
+* **[[Unit 707]] (Yaltam):** Unit khusus penyelam tempur angkatan laut. Fokusnya pada pembersihan ranjau laut, perbaikan bawah air, dan operasi sabotase maritim.
+* **[[Unit 7604]] (Yahalom):** Ini adalah unit teknik khusus tempur. Mereka spesialis dalam penghancuran terowongan, penanganan bahan peledak (EOD), dan sabotase infrastruktur musuh. Ini unit yang sangat krusial dalam pertempuran darat.
+* **[[Unit 888]] (Refaim/Ghost Unit):** Unit multi-dimensi baru yang menggabungkan berbagai teknologi pengintaian dan serangan presisi untuk mendeteksi musuh dalam hitungan detik.
+* **[[Unit 636]] (Nitzan):** Unit pengintaian tempur yang fokus pada pengumpulan intelijen taktis di lapangan menggunakan perangkat optik dan sensor jarak jauh.
+
+### 2. Unit Dukungan & Operasi Khusus
+
+* **[[Unit 5515]] (Snunit):** Unit logistik khusus atau unit "penyusup" yang bertugas mengoordinasikan dukungan logistik dalam operasi rahasia atau di belakang garis musuh.
+* **Unit 9214 (Oketz):** Unit K-9 (anjing militer). Mereka bukan sekadar "anjing," tapi unit yang terlatih untuk pelacakan, penyerangan, deteksi bahan peledak, dan operasi pencarian di reruntuhan.
+
+### 3. Struktur Brigade Utama (Sebagai Konteks "Angka")
+
+Biasanya, unit-unit di atas beroperasi di bawah atau mendukung brigade-brigade tempur yang juga sering disebut dengan angka:
+
+* **Brigade 35 (Paratroopers):** Brigade infanteri elit. [[Unit 35]]
+* **Brigade 7 [[Unit 7]] & [[Brigade 401]] (Armor/Tank):** Tulang punggung kekuatan lapis baja. 
+* **Brigade 900 (Kfir):** Spesialis perang kota dan operasi kontra-terorisme di wilayah pemukiman. [[Unit 900]]
+
+* **[[Divisi 162]]** 
+* **[[Divisi 36]]**
+* **[[Divisi 91]]**
+* **[[Brigade 188]]** 
+* **[[Brigade 933]]**
+* **[[Unit 88200]]** → propaganda berbasis LLM.  
 
 ---
 
@@ -133,42 +166,7 @@
 | **Eksekusi UAV & drone** | 5101, Maglan | Elbit Systems, Rafael, Intel | Serangan drone ke rumah & kamp sipil |
 | **Komando darat/urban** | Duvdevan, Egoz, Matkal | Industri senjata ringan, cyber‑ops | Penangkapan, pembunuhan, infiltrasi kamp pengungsi |
 
----
-
-
- ADDENDUM
- ---
-
  
-Berikut adalah unit-unit lain yang sering masuk dalam radar analisis struktur IDF:
-
-### 1. Unit Tempur & Khusus Lainnya
-
-* **[[Unit 707]] (Yaltam):** Unit khusus penyelam tempur angkatan laut. Fokusnya pada pembersihan ranjau laut, perbaikan bawah air, dan operasi sabotase maritim.
-* **[[Unit 7604]] (Yahalom):** Ini adalah unit teknik khusus tempur. Mereka spesialis dalam penghancuran terowongan, penanganan bahan peledak (EOD), dan sabotase infrastruktur musuh. Ini unit yang sangat krusial dalam pertempuran darat.
-* **[[Unit 888]] (Refaim/Ghost Unit):** Unit multi-dimensi baru yang menggabungkan berbagai teknologi pengintaian dan serangan presisi untuk mendeteksi musuh dalam hitungan detik.
-* **[[Unit 636]] (Nitzan):** Unit pengintaian tempur yang fokus pada pengumpulan intelijen taktis di lapangan menggunakan perangkat optik dan sensor jarak jauh.
-
-### 2. Unit Dukungan & Operasi Khusus
-
-* **[[Unit 5515]] (Snunit):** Unit logistik khusus atau unit "penyusup" yang bertugas mengoordinasikan dukungan logistik dalam operasi rahasia atau di belakang garis musuh.
-* **Unit 9214 (Oketz):** Unit K-9 (anjing militer). Mereka bukan sekadar "anjing," tapi unit yang terlatih untuk pelacakan, penyerangan, deteksi bahan peledak, dan operasi pencarian di reruntuhan.
-
-### 3. Struktur Brigade Utama (Sebagai Konteks "Angka")
-
-Biasanya, unit-unit di atas beroperasi di bawah atau mendukung brigade-brigade tempur yang juga sering disebut dengan angka:
-
-* **Brigade 35 (Paratroopers):** Brigade infanteri elit. [[Unit 35]]
-* **Brigade 7 [[Unit 7]] & [[Brigade 401]] (Armor/Tank):** Tulang punggung kekuatan lapis baja. 
-* **Brigade 900 (Kfir):** Spesialis perang kota dan operasi kontra-terorisme di wilayah pemukiman. [[Unit 900]]
-
-* **[[Divisi 162]]** 
-* **[[Divisi 36]]**
-* **[[Divisi 91]]**
-* **[[Brigade 188]]** 
-* **[[Brigade 933]]**
-* **[[Unit 88200]]** → propaganda berbasis LLM.  
-
 
 ---
 ## ⚠️ Analisis
