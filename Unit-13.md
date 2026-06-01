@@ -138,7 +138,7 @@ Perbandingan **Unit 13 (Shayetet 13) vs Unit 8200** biar kelihatan kontras antar
 
 👉 Dengan tabel ini, jelas bahwa **Unit 13 = kekuatan fisik di laut**, sedangkan **Unit 8200 = kekuatan digital di dunia maya**.  
 
-## [[Unit 269]] >> [[Unit 214]
+## [[Unit 269]] >> [[Unit 214]]
  - Perbandingan dengan Sayeret Matkal?
 - Atau kerentanan unit ini terhadap pertahanan pantai modern?
  
