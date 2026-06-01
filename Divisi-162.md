@@ -12,7 +12,7 @@ Divisi 162 adalah salah satu divisi lapis baja paling aktif dan paling penting d
 | **Julukan**               | Tzefat / Iron Fist Division |
 | **Komando**               | Southern Command (untuk operasi Gaza) |
 | **Didirikan**             | 1970-an |
-| **Komposisi Utama**       | Brigade 401, Brigade 933 (Nahal), Brigade 84 (Givati), dan unit pendukung |
+| **Komposisi Utama**       | Brigade 401, Brigade 933 (Nahal),  Brigade 84  (Givati), dan unit pendukung |
 | **Spesialisasi**          | Operasi lapis baja berat, breakthrough di medan urban, invasi darat skala besar |
 | **Tank Utama**            | Merkava Mk.4 series |
 
@@ -52,4 +52,4 @@ Tanpa Divisi 162, skala kehancuran fisik di Gaza tidak akan sebesar ini.
 - Operasi spesifik di Khan Younis atau Rafah?
 - Atau kerentanan divisi ini?
  
-## [Unit angka militer zionist israel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Unit--angka--militer-zionist-israel)
+## [Unit angka militer zionist israel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Unit--angka--militer-zionist-israel) >> [[Brigade 84]]
