@@ -1,6 +1,5 @@
 **✅ Analisis: Divisi 162 "Tzefat" (עוצבת הצפה - Utzvat HaTzafa)**
-
-**Judul Wiki Rekomendasi:**  
+ 
 **Divisi 162 Tzefat: Kekuatan Lapis Baja Utama IDF di Operasi Darat Gaza**
 
 Divisi 162 adalah salah satu divisi lapis baja paling aktif dan paling penting di Angkatan Darat Israel. Julukan resminya adalah **"Iron Fist Division"** (עוצבת הברזל).
