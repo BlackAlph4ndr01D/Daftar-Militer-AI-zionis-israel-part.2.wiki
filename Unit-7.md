@@ -1,7 +1,7 @@
 **✅ Analisis: Unit 7 (חטיבה 7 - Hativat HaSheva)**
  
 **Unit 7: Tulang Punggung Kekuatan Lapis Baja IDF**
-
+---
 Unit 7 adalah salah satu brigade lapis baja (armored brigade) paling senior dan paling sering dikerahkan di IDF. Mereka dikenal sebagai kekuatan utama dalam operasi darat berat.
 
 ### Profil Unit 7
@@ -47,4 +47,4 @@ Next
 - Kerentanan tank Merkava mereka?
 - Atau perbandingan dengan brigade lapis baja lain?
  
-[Unit angka militer-zionist israel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Unit--angka--militer-zionist-israel)
+## [Unit angka militer-zionist israel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Unit--angka--militer-zionist-israel) >> [[Unit 707]]
