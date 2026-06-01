@@ -145,7 +145,7 @@ Ini menunjukkan evolusi doktrin Zionis:
 
 📌 Jadi, **Unit 269 = Sayeret Matkal**, pasukan komando paling elit Israel, fokus pada operasi rahasia lintas batas dan intelijen strategis.  
 
-## [[Unit 214]] >> [[Shayetet 13]]
+## [[Unit 214]] >> [[Unit 13]]
 
 - [[Operasi spesifik Sayeret Matkal di Gaza 2023–2026]]
 - Hubungan dengan Unit 8200 lebih detail?
