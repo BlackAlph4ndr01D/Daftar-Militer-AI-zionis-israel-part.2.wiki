@@ -50,7 +50,7 @@ Biasanya, unit-unit di atas beroperasi di bawah atau mendukung brigade-brigade t
 * **[[Divisi 36]]**
 * **[[Divisi 91]]**
 * **[[Brigade 188]]** 
-* **[[Brigade 933]]**
+* **[[Unit 933]]**
 * **[[Unit 553]]**
 * **[[Unit 88200]]** → propaganda berbasis LLM.  
 
