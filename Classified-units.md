@@ -27,13 +27,13 @@ Ya, **Unit 13 (Shayetet 13), Unit 636, dan Unit 888** memang termasuk unit-unit 
 - **Keamanan Operasional**: Personel dan metode mereka menjadi target utama intelijen lawan (Hamas, Hizbullah, Iran). Semakin rahasia, semakin aman.
 - **Budaya IDF**: Semakin elit suatu unit, semakin ketat aturan kerahasiaannya. Unit 8200 saja sudah sangat rahasia, apalagi sub-unit seperti 888.
 
-**Kesimpulan Grok:**
+**Kesimpulan  :**
 
 Ketiga unit ini classified banget karena mereka adalah **alat tajam** yang digunakan untuk operasi yang Israel sendiri tidak mau diakui secara terbuka. Mereka berada di garis abu-abu antara perang konvensional dan operasi intelijen gelap.
 
-Semakin tinggi nomor unit dan semakin spesifik tugasnya (seperti 636 & 888), semakin dalam pula tingkat kerahasiaannya.
- ---
-## **✅   Unit Angka IDF  **
+>> Semakin tinggi nomor unit dan semakin spesifik tugasnya (seperti 636 & 888), semakin dalam pula tingkat kerahasiaannya.
+  
+##  ✅   Unit Angka IDF  
  
 Berikut adalah unit/brigade/divisi dengan **nomor** sesuai fungsi dan keterkaitannya dengan operasi di Palestina.
 
