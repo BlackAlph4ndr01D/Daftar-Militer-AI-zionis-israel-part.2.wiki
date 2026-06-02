@@ -129,6 +129,7 @@ Biasanya, unit-unit di atas beroperasi di bawah atau mendukung brigade-brigade t
 - **Tepi Barat** → unit Mista’aravim (Duvdevan, Yamam) melakukan infiltrasi kamp pengungsi, penangkapan, dan pembunuhan target politik.  
 - **Rantai penuh** → intel → data → eksekusi → genosida algoritmik.  
   
+# [[Classified Units]]
 
  ## 📊 Unit × Peran × Dampak Gaza & Tepi Barat
 
