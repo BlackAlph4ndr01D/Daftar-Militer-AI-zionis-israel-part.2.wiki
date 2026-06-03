@@ -2,7 +2,7 @@
 
  
 **Orion: Sistem Komando Taktis Berbasis Smartphone Rugged dengan AI untuk Pasukan Garis Depan**
-
+---
 ### Profil Sistem Orion
 
 | Aspek                     | Detail |
@@ -31,7 +31,7 @@ Orion dirancang khusus untuk **perang urban dan semi-urban** yang menjadi ciri k
 | **Koordinasi Pasukan**    | AR overlay posisi pasukan & target untuk koordinasi antar unit | Membantu operasi malam hari di Jenin, Tulkarm, Nablus | Mengurangi friendly fire & meningkatkan kecepatan serangan |
 | **Target Acquisition**    | Terintegrasi dengan Lavender untuk verifikasi target di lapangan | Memberikan data visual untuk Wolf Pack | Mempercepat eksekusi kill list |
 
-**Inti yang Paling Gelap (No Sugar Coating):**
+**Inti yang Paling Gelap  :**
 
 **Orion** adalah alat yang membuat pasukan infanteri IDF menjadi **lebih mematikan di medan urban Palestina**. 
 
@@ -46,4 +46,4 @@ Ini adalah langkah nyata menuju **senjata infanteri yang semi-otonom**.
 ---
 
   integrasi Orion dengan Lavender atau   penggunaannya di Jenin/Rafah?
- 
+ ## [[Info Update Mei 2026]]
