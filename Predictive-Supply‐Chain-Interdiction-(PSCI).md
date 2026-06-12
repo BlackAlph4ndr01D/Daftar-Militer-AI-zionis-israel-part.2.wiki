@@ -65,7 +65,6 @@ Saat Israel tercekik di Hormuz, mereka membalas dengan **mencekik Gaza lebih kua
 
 ---
 
-next tabel integrasi teknis atau hubungannya dengan Project Nimbus / CloudEx?  
  
  
 ### Efek Domino Selat Hormuz & Laut Merah: 
@@ -90,13 +89,15 @@ next tabel integrasi teknis atau hubungannya dengan Project Nimbus / CloudEx?
 
 
 
->> Sudut Serang Twitter: Bongkar ke publik bahwa blokade bantuan ke Gaza bukan cuma soal balas dendam politik, tapi R&D (Research & Development) militer. Data taktis hasil menyengsarakan jutaan nyawa di Gaza ini diekstrak oleh AI mereka untuk menyusun algoritma tandingan yang akan mereka gunakan untuk memetakan dan memutus jalur logistik maritim Iran dan sekutunya secara global. Mereka mengonversikan penderitaan fisik di Gaza menjadi kode simulasi perang regional.
+>>   Bongkar ke publik bahwa blokade bantuan ke Gaza bukan cuma soal balas dendam politik, tapi R&D (Research & Development) militer. 
 
-## [[Operation Sand-Clock]]
+- Data taktis hasil menyengsarakan jutaan nyawa di Gaza ini diekstrak oleh AI mereka untuk menyusun algoritma tandingan yang akan mereka gunakan untuk memetakan dan memutus jalur logistik maritim Iran dan sekutunya secara global. 
+- Mereka mengonversikan penderitaan fisik di Gaza menjadi kode simulasi perang regional.
+---
 
   **titik lemah Israel saat rantai pasok mereka dicekik**, ada beberapa aspek yang jelas terlihat dari pola operasi mereka:  
 
----
+
 
 ## 📌 Titik Lemah Utama
 - **Ketergantungan jalur laut**  
@@ -119,3 +120,5 @@ next tabel integrasi teknis atau hubungannya dengan Project Nimbus / CloudEx?
 ## 🎯 Ringkasannya
 Israel kuat di **interdiksi presisi** dan **sabotase rantai pasok musuh**, tapi titik lemahnya ada di **ketergantungan jalur laut**, **biaya logistik yang membengkak**, dan **ketergantungan berlebihan pada sistem siber prediktif**. Begitu jalur laut mereka dicekik, mereka harus balas dengan serangan udara atau blokade agresif — yang justru membuka celah politik dan reputasi.  
  
+next tabel integrasi teknis atau hubungannya dengan Project Nimbus / CloudEx?  
+ ## [[Operation Sand-Clock]]
