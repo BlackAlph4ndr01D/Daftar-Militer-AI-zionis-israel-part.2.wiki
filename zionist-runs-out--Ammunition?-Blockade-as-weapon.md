@@ -2,16 +2,15 @@
 
 ---
 
- 
-**Status:** Fakta Terverifikasi Tinggi dengan Analisis Forensik  
-**Kategori:** Krisis Logistik Militer Israel | Genosida Logistik | Senjata Kelaparan  
-**Tanggal Pembaruan:** Juni 2026
+  
 
-#### **Inti yang Paling Gelap**
+####  Ini bukan sekadar “blokade biasa” 
+
+Ini adalah **pembalasan ekonomi perang** yang disengaja terhadap penduduk sipil yang sudah terkepung.
+
 
 Ketika jalur laut mereka tercekik di Laut Merah dan ancaman Selat Hormuz semakin nyata, militer Zionis Israel tidak hanya kesulitan logistik — mereka **mengubah kelemahan itu menjadi alasan** untuk melakukan kejahatan yang lebih kejam: **memperketat blokade total terhadap Gaza** dan menggunakan **kelaparan massal sebagai senjata balas dendam**.
 
-Ini bukan sekadar “blokade biasa”. Ini adalah **pembalasan ekonomi perang** yang disengaja terhadap penduduk sipil yang sudah terkepung.
 
 #### **Latar Belakang Krisis Logistik Israel**
 
