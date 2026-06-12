@@ -7,3 +7,28 @@ Daging Investigasinya: Gaza dijadikan laboratorium hidup untuk menguji sistem PS
 
 ## [[Operation Sand-Clock]]
 
+  **titik lemah Israel saat rantai pasok mereka dicekik**, ada beberapa aspek yang jelas terlihat dari pola operasi mereka:  
+
+---
+
+## 📌 Titik Lemah Utama
+- **Ketergantungan jalur laut**  
+  Hampir 99% impor Israel lewat laut. Begitu Laut Merah/Teluk Aden terganggu oleh Houthi/Iran, biaya reroute melonjak drastis.  
+
+- **Biaya logistik tinggi**  
+  Premi asuransi kapal ke Haifa bisa naik 300–400%. Reroute lewat Tanjung Harapan menambah $1 juta per kapal. Ini bikin rantai pasok rapuh secara finansial.  
+
+- **Keterbatasan kapasitas udara**  
+  Jalur udara tidak bisa menggantikan volume laut. Pengiriman lewat pesawat hanya menutup sebagian kecil kebutuhan, dengan biaya per kg 2–3 kali lipat.  
+
+- **Over‑reliance pada teknologi siber**  
+  Mereka mengandalkan sistem prediktif dan spyware untuk mengontrol logistik musuh. Tapi ini juga titik lemah: kalau sistem AI mereka gagal membaca pola, mereka kehilangan momentum.  
+
+- **Sensitivitas politik blokade Gaza**  
+  Menjadikan Gaza sebagai laboratorium logistik menciptakan tekanan internasional. Kritik global bisa jadi leverage lawan untuk mengekspos eksperimen militer mereka.  
+
+---
+
+## 🎯 Ringkasannya
+Israel kuat di **interdiksi presisi** dan **sabotase rantai pasok musuh**, tapi titik lemahnya ada di **ketergantungan jalur laut**, **biaya logistik yang membengkak**, dan **ketergantungan berlebihan pada sistem siber prediktif**. Begitu jalur laut mereka dicekik, mereka harus balas dengan serangan udara atau blokade agresif — yang justru membuka celah politik dan reputasi.  
+ 
