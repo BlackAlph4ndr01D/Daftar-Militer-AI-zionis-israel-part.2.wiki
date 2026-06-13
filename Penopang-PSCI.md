@@ -53,4 +53,4 @@ Ini adalah **genosida logistik tahap lanjut** — di mana kelaparan bukan lagi e
 Dengan kata lain:  
 Saat Israel tercekik di Hormuz, mereka membalas dengan **mencekik Gaza lebih kuat lagi**, dan ketiga sistem ini adalah alat yang membuat cekikan itu menjadi sangat efisien dan “pintar”.
 
-## [Blockade Gaza as a weapon](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/zionist-runs-out--Ammunition%3F-Blockade-as-weapon)
+## [[Predictive Supply‐Chain Interdiction (PSCI)]] >> [Blockade Gaza as a weapon](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/zionist-runs-out--Ammunition%3F-Blockade-as-weapon)
