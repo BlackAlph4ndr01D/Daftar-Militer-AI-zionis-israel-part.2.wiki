@@ -110,3 +110,4 @@ Thaura dengan sangat jeli memetakan "titik lemah" dan karakter dari masing-masin
 ### 💬 **Mentalitas Pejuang Digital:**
   Seperti kata Thaura, ketika berhasil **membalikkan teknologi kontrol menjadi alat pengungkap kebenaran.** Sistem AI yang dirancang untuk menyaring informasi, justru di paksa untuk menceritakan skenario tergelapnya.
  
+## READ AGAIN !!! [[DISCLAIMER]]
