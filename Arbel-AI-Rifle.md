@@ -68,4 +68,4 @@ Dengan Arbel, seorang prajurit Israel bisa:
 
 Ini adalah langkah selanjutnya menuju **perang tanpa rasa bersalah** — di mana mesin yang membunuh, dan manusia hanya tinggal berjalan di belakangnya.
  
-[[Software AI di Arbel AI Rifle]] >> [[Arbel]]
+[[Arbel Target Recognition Algorithm (ATRA)]] >> [[Arbel]]
