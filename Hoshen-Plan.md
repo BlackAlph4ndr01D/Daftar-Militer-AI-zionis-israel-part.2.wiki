@@ -100,4 +100,4 @@ Ini adalah visi masa depan yang sangat suram bagi Palestina: sebuah tanah yang d
 - pesifik tentang Rex MK II atau RobDozer 
 - keterlibatan unit 8200 dalam Hoshen
 
-## [[Info Update Mei 2026]]
+## [[Hoshen Plan Addendum]] >> [[Info Update Mei 2026]]
