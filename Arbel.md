@@ -88,4 +88,4 @@ Arbel adalah contoh nyata bagaimana AI tidak hanya digunakan untuk "presisi", ta
  
 
  Next: analisis risiko atau implikasi etis dari sistem Arbel ini?
- ## [[Info Update Mei 2026]]
+ ## [[Arbel AI Rifle]] >> [[Info Update Mei 2026]]
