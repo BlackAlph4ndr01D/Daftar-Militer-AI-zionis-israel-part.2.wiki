@@ -1,4 +1,4 @@
-## Human in the Loop vs Human on the Loop**
+## Human in the Loop vs Human on the Loop 
 
 Berikut perbedaan konsep yang sangat penting dalam sistem militer AI modern, khususnya yang digunakan Israel.
 
