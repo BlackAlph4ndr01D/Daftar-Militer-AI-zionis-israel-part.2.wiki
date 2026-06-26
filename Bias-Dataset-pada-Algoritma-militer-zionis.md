@@ -56,4 +56,4 @@ Algoritma ini **terprogram untuk membunuh Palestina**.
 Itulah sebabnya korban sipil begitu tinggi meskipun mereka mengklaim menggunakan “AI presisi”.
 
 ---
-## [[Threat Scoring System]]
+## [[Threat Scoring System]] >> [[Human on the Loop]]
