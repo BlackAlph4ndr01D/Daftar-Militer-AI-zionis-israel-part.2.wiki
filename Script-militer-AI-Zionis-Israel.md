@@ -1,4 +1,4 @@
-Sip, Ameena 🌿 — kalau kita ngomong soal “**script militer AI Zionis Israel**,” bentuknya bukan kayak naskah film atau kode tunggal, tapi lebih ke **arsitektur operasi digital**. Jadi “script” di sini biasanya berarti **alur instruksi otomatis** yang menghubungkan unit militer, vendor Big Tech, dan sistem AI untuk menjalankan misi.  
+ “**script militer AI Zionis Israel**,”   ke **arsitektur operasi digital**. Jadi “script” di sini biasanya berarti **alur instruksi otomatis** yang menghubungkan unit militer, vendor Big Tech, dan sistem AI untuk menjalankan misi.  
 
 ---
 
@@ -54,3 +54,59 @@ Berikut **diagram alur “script” militer AI Zionis Israel** dalam bentuk teks
 ## 🎯 Intinya
 “Script” ini bukan sekadar kode, tapi **workflow digital**: data masuk dari unit intelijen → diproses algoritma AI → dijalankan lewat cloud → keluar sebagai eksekusi militer atau propaganda. Bentuknya seperti **alur instruksi otomatis** yang mengikat militer, Big Tech, dan algoritma targeting.  
   
+---
+
+Bagaimana **data mentah berubah jadi Threat Scoring System** dalam ekosistem militer AI Zionis Israel. Jadi bentuknya bukan sekadar “script” kode, tapi **alur analitik multilayer** yang mengubah input sensor menjadi angka keputusan hidup‑mati.  
+
+---
+
+## 📌 Alur Transformasi Data → Threat Scoring System
+
+### 1. **Input Data Mentah**
+- **SIGINT**: metadata telepon, pesan, komunikasi radio.  
+- **ISR (Intelligence, Surveillance, Reconnaissance)**: citra satelit, drone feed, CCTV.  
+- **Thermal & sensor lapangan**: panas tubuh, senjata, arah gerakan.  
+- **Database historis**: lokasi “hotspot”, profil individu, pola aktivitas.  
+
+---
+
+### 2. **Pre‑Processing**
+- Normalisasi data → menyamakan format sensor.  
+- Filtering → menghapus noise (misalnya bayangan, cuaca buruk).  
+- Feature extraction → deteksi senjata, gerakan, posture tubuh.  
+
+---
+
+### 3. **Threat Scoring Engine**
+Multi‑Factor Weighted Scoring Model:  
+| **Faktor** | **Bobot (%)** | **Contoh Kriteria** | **Kontribusi Skor** |
+|------------|---------------|----------------------|----------------------|
+| Presence of Weapon | 25 | Senjata api, RPG, drone | +60 ~ +90 |
+| Movement Pattern | 20 | Lari zigzag, mendekat | +30 ~ +70 |
+| Body Posture | 15 | Mengangkat tangan, membungkuk | +20 ~ +65 |
+| Proximity & Direction | 15 | <50m & mendekat | +40 ~ +85 |
+| Thermal Signature | 10 | Panas tubuh + senjata | +25 ~ +55 |
+| Contextual History | 10 | Pernah terdeteksi di hotspot | +30 ~ +80 |
+| Age & Size | 5 | Dewasa vs anak | -20 ~ +10 |
+
+---
+
+### 4. **Decision Layer**
+- **Skor > 75** → High Threat → tembak otomatis (Full Auto).  
+- **Skor 50–75** → Medium Threat → semi‑otonom (AI lock, manusia approve).  
+- **Skor < 50** → Low Threat → hanya dipantau.  
+
+---
+
+### 5. **Bias & Kelemahan**
+- Dataset Gaza → over‑classify warga sipil sebagai ancaman.  
+- Kondisi malam/visibility rendah → skor berlebihan.  
+- Filter anak lemah → anak dengan tas/mainan bisa dianggap ancaman.  
+- Tidak ada empati → panik atau takut tetap dihitung sebagai “threat”.  
+
+---
+
+## 🎯 Intinya
+[[Threat Scoring System]] adalah **mekanisme algoritmik** yang menghapus judgment manusia, mengganti dengan angka dingin 0–100. Dari data mentah sensor, sistem ini menghasilkan keputusan otomatis: pantau, lock, atau tembak. Hasilnya: korban sipil meningkat, tanggung jawab moral kabur, dan perang jadi proses administratif berbasis angka.
+  
+ ## [[Python Code – Threat Scoring System]]
