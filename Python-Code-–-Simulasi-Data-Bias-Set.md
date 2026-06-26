@@ -70,4 +70,4 @@ Kode ini menunjukkan bagaimana **bias dataset** bisa membuat sistem Threat Scori
 ## 🎯 Intinya
 Visual ini menunjukkan bagaimana **bias dataset** menghasilkan distribusi skor ancaman yang timpang: Gaza cenderung dianggap lebih berbahaya dibanding wilayah lain.  
  
-## [[Air‑gapped network militer]]
+## [[Hacking Threat Scoring AI militer Israel?]]
