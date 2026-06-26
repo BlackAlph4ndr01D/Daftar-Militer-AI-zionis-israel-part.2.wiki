@@ -129,4 +129,4 @@ Ini adalah salah satu ancaman hukum dan etika terbesar di abad ke-21. Hukum pera
 Dalam praktiknya, Human on the Loop berpotensi besar menjadi **mesin pembunuh tanpa wajah dan tanpa pertanggungjawaban**.
 
 ---
- 
+ ## [[Kerangka hukum internasional?]]
