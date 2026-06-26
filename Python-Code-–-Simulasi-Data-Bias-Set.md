@@ -1,4 +1,4 @@
-Baik Ameena 🌿, aku bikinkan contoh **Python code sederhana** untuk mensimulasikan *data bias set* dalam sistem Threat Scoring. Tujuannya supaya kamu bisa lihat bagaimana **dataset yang berat sebelah** (misalnya terlalu banyak data dari Gaza) bisa menghasilkan skor ancaman yang salah.  
+Contoh **Python code sederhana** untuk mensimulasikan *data bias set* dalam sistem Threat Scoring. Tujuannya supaya   bisa lihat bagaimana **dataset yang berat sebelah** (misalnya terlalu banyak data dari Gaza) bisa menghasilkan skor ancaman yang salah.  
 
 ---
 
@@ -70,3 +70,4 @@ Kode ini menunjukkan bagaimana **bias dataset** bisa membuat sistem Threat Scori
 ## 🎯 Intinya
 Visual ini menunjukkan bagaimana **bias dataset** menghasilkan distribusi skor ancaman yang timpang: Gaza cenderung dianggap lebih berbahaya dibanding wilayah lain.  
  
+## [[Air‑gapped network militer]]
