@@ -1,0 +1,5 @@
+- Sistem seperti : Habsora (The Gospel), Lavender, dan Where's Daddy? dirancang bukan sebagai robot mandiri yang menembak sendiri. 
+- Secara teknis, mereka dikategorikan sebagai AI-assisted decision-support systems (AI-DSS).
+-  Artinya, AI bertugas memproses data intelijen massal (lokasi, pesan singkat, media sosial) untuk membuat daftar target, 
+- Lalu seorang analis manusia tetap mengeklik tombol "YES" atau "NO" untuk menyetujui serangan.  
+---
