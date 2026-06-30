@@ -1,1 +1,1 @@
-## [[SHAP]]
+## [[Integrated Gradients]]
