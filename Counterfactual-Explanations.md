@@ -40,4 +40,4 @@ Berikut tabel perbandingan yang jelas dan mendalam:
 
 
 
-## [[Attention Visualization]]
+## [[Attention Visualization]] >> [[Algoritma CF Generation]] 
