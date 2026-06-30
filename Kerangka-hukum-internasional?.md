@@ -39,4 +39,4 @@ Ini adalah **strategi klasik**: Biarkan teknologi berlari lebih cepat daripada h
 Dalam konteks Gaza, ini berarti Israel bisa terus menggunakan sistem Human on the Loop dengan risiko hukum yang relatif rendah — setidaknya untuk saat ini.
 
 ---
-## [[Script militer AI Zionis Israel]]
+### [[AI-assisted decision-support systems (AI-DSS)]] >> [[Script militer AI Zionis Israel]]
