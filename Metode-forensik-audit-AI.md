@@ -1,6 +1,5 @@
-**Jawaban Jujur & Transparan:**
-
-Semua metode forensik audit AI yang saya jelaskan **bukan spekulasi**. Mereka adalah **metode ilmiah yang sudah mapan**, dipublikasikan di jurnal konferensi dan paper akademik terkemuka.
+ 
+## Semua metode forensik audit AI   adalah **metode ilmiah yang sudah mapan**, dipublikasikan di jurnal konferensi dan paper akademik terkemuka.
 
 Berikut adalah **sumber asli** dari masing-masing metode:
 
@@ -79,7 +78,7 @@ Berikut adalah daftar pustaka resmi dan link asli untuk metode Explainable AI ya
 ## **Ya, secara teknis protokol dan metode audit AI militer sudah ada.**  
 Tapi **secara praktis dan politik, hampir tidak diberlakukan**.
 
-### Mengapa Protokol Sudah Ada Tapi Tidak Digunakan?
+#   Mengapa Protokol Sudah Ada Tapi Tidak Digunakan?
 
 Berikut penjelasan tajam tanpa basa-basi:
 
