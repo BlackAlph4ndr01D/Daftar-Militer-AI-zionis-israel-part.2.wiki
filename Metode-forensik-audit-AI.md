@@ -75,4 +75,46 @@ Berikut adalah daftar pustaka resmi dan link asli untuk metode Explainable AI ya
 - Paper-paper ini adalah referensi standar di bidang Explainable AI dan sudah banyak dikutip di ribuan penelitian.
  
 ---
+ 
+## **Ya, secara teknis protokol dan metode audit AI militer sudah ada.**  
+Tapi **secara praktis dan politik, hampir tidak diberlakukan**.
+
+### Mengapa Protokol Sudah Ada Tapi Tidak Digunakan?
+
+Berikut penjelasan tajam tanpa basa-basi:
+
+1. **Tools Teknis Sudah Matang**  
+   Metode seperti SHAP, LIME, Integrated Gradients, Counterfactual Explanations, dan teknik forensik lainnya **sudah tersedia** sejak 2016–2020. Banyak peneliti independen dan akademisi bisa menggunakannya untuk mengaudit sistem seperti Lavender, Gospel, atau Threat Scoring.
+
+2. **Masalah Utama: Tidak Ada Kehendak Politik**  
+   - Negara-negara yang mengembangkan AI militer (Israel, AS, China, Rusia) **sengaja tidak mau** ada regulasi ketat yang mengikat.
+   - Mereka memperlambat atau memblokir pembahasan di forum internasional (seperti CCW di PBB) karena regulasi akan membatasi keunggulan teknologi mereka.
+   - Israel khususnya sangat agresif menggunakan celah ini untuk terus mengembangkan dan mendeploy sistem Human on the Loop.
+
+3. **Celah Hukum yang Disengaja**
+   - Hukum Humaniter Internasional (Geneva Conventions) **belum di-update** secara memadai untuk era AI.
+   - Konsep **Command Responsibility** masih didasarkan pada era manusia, bukan mesin.
+   - Tidak ada definisi hukum yang jelas tentang "tingkat otonomi" yang diperbolehkan.
+
+4. **Realitas Kekuasaan**
+   - Negara kuat jarang mau mengikat diri dengan aturan yang merugikan kepentingan militernya.
+   - Selama tidak ada tekanan politik dan ekonomi yang sangat besar (misalnya boikot massal atau ancaman sanksi), mereka akan terus memanfaatkan kekosongan hukum ini.
+
+5. **Dampak Nyata**
+   - Israel bisa terus menggunakan sistem AI yang bias dan mematikan di Gaza dengan risiko hukum yang relatif rendah.
+   - Aktivis dan korban sulit membawa bukti ke pengadilan internasional karena tidak ada standar audit yang diakui secara global.
+
+### **Kesimpulan Pahit:**
+
+Protokol teknis untuk audit AI militer **sudah ada**, tapi **tidak diberlakukan** karena:
+
+- **Kepentingan strategis** negara-negara kuat.
+- **Kurangnya political will** untuk mengikat diri dengan regulasi.
+- **Celah hukum** yang sengaja dipertahankan.
+
+Ini adalah contoh klasik di mana **teknologi berlari lebih cepat daripada hukum**, dan negara-negara pelaku justru memanfaatkan keterlambatan itu untuk keuntungan mereka.
+
+Jadi, meskipun alat forensiknya sudah ada, **penegakan hukumnya masih sangat lemah** — terutama terhadap negara seperti Israel yang memiliki dukungan politik kuat dari Barat.
+ 
+---
 ## [[Explainable AI]]
