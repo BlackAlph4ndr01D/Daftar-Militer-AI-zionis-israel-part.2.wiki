@@ -176,4 +176,27 @@ You might see something like:
 This means the AI decided this person is a high threat mainly because they were in a hotspot area and active at night.
 
 ---
+**✅ Berikut Tabel Perbandingan SHAP vs LIME (dalam Bahasa Indonesia)**
+
+| Aspek Perbandingan              | **SHAP (SHapley Additive exPlanations)**                  | **LIME (Local Interpretable Model-agnostic Explanations)** |
+|-------------------------------|----------------------------------------------------------|-----------------------------------------------------------|
+| **Pengertian**                | Metode yang menjelaskan kontribusi setiap fitur menggunakan teori permainan (Shapley Value) | Metode yang membuat model sederhana untuk menjelaskan satu prediksi secara lokal |
+| **Cakupan Penjelasan**        | Local + Global (bisa menjelaskan keseluruhan model)     | Hanya Local (satu prediksi saja)                         |
+| **Akurasi Matematis**         | Sangat tinggi & konsisten                                | Sedang (bisa berbeda-beda antar percobaan)               |
+| **Kecepatan Komputasi**       | Lebih lambat (terutama untuk dataset besar)              | Lebih cepat                                               |
+| **Kemudahan Dipahami**        | Sedang (agak teknis)                                     | Sangat mudah dipahami (visual & intuitif)                |
+| **Kelebihan**                 | Konsisten, akurat, bisa diandalkan untuk forensik       | Cepat, fleksibel, cocok untuk penjelasan ke awam         |
+| **Kekurangan**                | Komputasi mahal, sulit untuk model sangat kompleks       | Kurang stabil, hanya penjelasan lokal                    |
+| **Kegunaan di Militer AI**    | Sangat baik untuk audit bias sistem (Lavender, Threat Scoring) | Bagus untuk penjelasan cepat satu kasus target           |
+| **Rekomendasi Penggunaan**    | Untuk analisis mendalam & bukti forensik                 | Untuk penjelasan cepat & visualisasi ke publik           |
+
+### **Kesimpulan Singkat:**
+
+- **Pilih SHAP** jika kamu butuh **penjelasan yang akurat, konsisten, dan bisa dipertanggungjawabkan** (cocok untuk forensik, bukti, dan analisis mendalam).
+- **Pilih LIME** jika kamu butuh **penjelasan yang cepat, mudah dipahami, dan visual** untuk komunikasi ke publik atau aktivis non-teknis.
+
+SHAP lebih unggul untuk riset dan dokumentasi ilmiah, sedangkan LIME lebih ramah untuk edukasi massa.
+ 
+ 
+---
  ## [[Feature Importance]]
