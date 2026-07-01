@@ -35,4 +35,4 @@ Berikut adalah tabel perbandingan yang jelas, tajam, dan mendalam:
 **Kesimpulan Utama**:  
 Tidak ada satu metode yang sempurna. **SHAP** tetap yang paling direkomendasikan untuk forensik serius, sedangkan **Attention Mechanism** paling kuat untuk analisis visual pada drone dan citra.
  
-## [[Counterfactual Explanations]]
+## [[Counterfactual Explanations ‐ Audit AI]]
