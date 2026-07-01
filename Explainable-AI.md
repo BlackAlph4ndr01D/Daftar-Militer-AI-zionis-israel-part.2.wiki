@@ -55,5 +55,5 @@ Ini adalah medan perang baru: **perang untuk membongkar kotak hitam** yang sedan
 
 ---
 
- ## [[SHAP]] 
+ ## [[SHAP ‐ Audit AI]] 
  
