@@ -98,8 +98,7 @@ Misalnya outputnya seperti ini:
 - Gunakan **LIME** jika butuh penjelasan satu kasus yang mudah dipahami publik.
 
 ---
- **✅ Penjelasan Detail: Dampak Multicollinearity pada Hasil Feature Importance**
-
+  
 ### **Apa itu Multicollinearity?**
 
 **Multicollinearity** terjadi ketika dua atau lebih fitur (variabel) dalam dataset **sangat berkorelasi tinggi** satu sama lain. Artinya, fitur-fitur tersebut membawa informasi yang hampir sama.
@@ -149,5 +148,87 @@ Oleh karena itu, sebelum melakukan interpretasi (SHAP, Permutation Importance, d
 Next :  
 - cara mendeteksi multicollinearity beserta contoh kode? 
 - ke analisis [[Kerentanan sistem AI Israel]]?
+
+---
+ 
+## **Multicollinearity** adalah kondisi di mana dua atau lebih fitur (variabel) dalam dataset sangat berkorelasi tinggi satu sama lain. Ini membuat model sulit menentukan kontribusi masing-masing fitur secara akurat.
+
+### **Metode Deteksi Multicollinearity (Urut dari Paling Sederhana)**
+
+#### 1. **Correlation Matrix (Cara Paling Mudah & Visual)**
+```python
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+# Hitung matriks korelasi
+corr_matrix = data.corr()
+
+# Visualisasi Heatmap
+plt.figure(figsize=(10, 8))
+sns.heatmap(corr_matrix, annot=True, cmap='coolwarm', vmin=-1, vmax=1, linewidths=0.5)
+plt.title('Correlation Matrix - Deteksi Multicollinearity')
+plt.show()
+```
+
+**Aturan Praktis**:
+- Korelasi **> 0.8** = Multicollinearity kuat (bahaya tinggi)
+- Korelasi **0.7 – 0.8** = Perlu diwaspadai
+- Korelasi **< 0.7** = Umumnya aman
+
+#### 2. **Variance Inflation Factor (VIF) – Metode Paling Direkomendasikan**
+
+```python
+from statsmodels.stats.outliers_influence import variance_inflation_factor
+
+# Buat DataFrame VIF
+vif_data = pd.DataFrame()
+vif_data["Feature"] = data.columns
+vif_data["VIF"] = [variance_inflation_factor(data.values, i) 
+                   for i in range(len(data.columns))]
+
+print(vif_data.sort_values(by="VIF", ascending=False))
+```
+
+**Aturan Standar VIF**:
+- **VIF < 5** → Tidak bermasalah
+- **VIF 5 – 10** → Multicollinearity sedang (perlu diperhatikan)
+- **VIF > 10** → Multicollinearity tinggi (harus diatasi)
+
+#### 3. **Condition Number**
+```python
+import numpy as np
+from numpy.linalg import cond
+
+condition_number = cond(data.values)
+print(f"Condition Number: {condition_number:.2f}")
+```
+
+**Aturan**:
+- Condition Number **> 30** = Indikasi multicollinearity kuat.
+
+---
+
+### **Contoh Interpretasi pada Sistem Militer AI Israel**
+
+Pada sistem **Threat Scoring** atau **Lavender**, multicollinearity sering terjadi antara fitur-fitur berikut:
+
+- `in_hotspot_area` ↔ `night_communication`
+- `age` ↔ `gender_male`
+- `distance_to_forces` ↔ `activity_in_border_area`
+
+**Dampaknya**:
+- SHAP atau Permutation Importance menjadi **tidak stabil**.
+- Model sulit menentukan apakah ancaman karena lokasi atau pola komunikasi.
+- Interpretasi forensik menjadi kurang akurat.
+
+---
+
+**Rekomendasi Praktis**:
+1. Selalu cek **Correlation Matrix** terlebih dahulu (visual).
+2. Hitung **VIF** sebagai standar utama.
+3. Jika VIF tinggi → lakukan **feature selection** atau **PCA**.
+
+Next: kode lengkap untuk mendeteksi + mengatasi multicollinearity pada contoh dataset Threat Scoring? 
 ---
 ## [[Counterfactual Explanations ‐ Audit AI]]
