@@ -101,5 +101,5 @@ plt.show()
 
 Mau saya tambahkan contoh interpretasi hasil pada kasus **Lavender** atau **Threat Scoring Arbel**? Atau buat perbandingan lengkap dengan metode lain? 
 
-## [[SHAP - Audit AI]]
+## [[SHAP ‐ Audit AI]]
  
