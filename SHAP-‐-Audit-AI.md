@@ -144,4 +144,4 @@ This is strong evidence of **systematic bias**.
 - It can explain **individual predictions** and **global patterns**.
 - It helps prove whether an AI system is biased or discriminatory.
 
- ## [[LIME]]
+ ## [[LIME ‐ Audit AI]]
