@@ -27,4 +27,4 @@ Berikut adalah tabel perbandingan yang jelas, tajam, dan mendalam antara ketiga 
 - Untuk membuat infografis atau penjelasan ke publik → **LIME** lebih efektif.
 - Jika modelnya Neural Network dalam (seperti di SITS) → **Integrated Gradients** sangat berguna.
  
-## [[Attention Mechanism] - Audit AI]
+## [[Attention Mechanism - Audit AI]]
