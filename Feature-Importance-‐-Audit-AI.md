@@ -230,5 +230,5 @@ Pada sistem **Threat Scoring** atau **Lavender**, multicollinearity sering terja
 3. Jika VIF tinggi → lakukan **feature selection** atau **PCA**.
 
 Next: kode lengkap untuk mendeteksi + mengatasi multicollinearity pada contoh dataset Threat Scoring? 
----
+ 
 ## [[Counterfactual Explanations ‐ Audit AI]]
