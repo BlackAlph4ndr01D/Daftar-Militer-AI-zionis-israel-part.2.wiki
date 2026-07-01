@@ -69,4 +69,4 @@ This technique can help prove that Israeli AI systems often focus on biased feat
 
 Next  :   expand this with a military-specific example (e.g., drone footage analysis) or add it to a wiki-style page? Just let me know.
 
-## [[Partial Dependence Plot - Audit AI]]  
+## [[Partial Dependence Plot ‐ Audit AI]]  
