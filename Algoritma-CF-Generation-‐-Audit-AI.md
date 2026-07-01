@@ -90,4 +90,4 @@ Algoritma Counterfactual Generation adalah salah satu teknik XAI paling **manusi
 Ini sangat berguna untuk forensik dan strategi perlawanan terhadap sistem AI targeting seperti Lavender dan Threat Scoring.
  
 
-## [[Constrastive Explanation]]
+## [[Attention Visualization ‐ Audit AI]]  
