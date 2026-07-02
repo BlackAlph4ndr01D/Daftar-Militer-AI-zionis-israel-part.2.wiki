@@ -27,7 +27,8 @@ Tanpa audit independen, AI militer mereka bertindak seperti ular yang memakan ek
 # ADDENDUM
 
 >> per 26 Juni 2026
-Di komunitas riset militer dan OSINT, isu mengenai perkembangan militer AI Zionis memang sedang sangat dinamis.  Berikut adalah peta rumor, analisis, dan fakta operasional yang sedang berkembang:
+
+**Di komunitas riset militer dan OSINT, isu mengenai perkembangan militer AI Zionis memang sedang sangat dinamis.  Berikut adalah peta rumor, analisis, dan fakta operasional yang sedang berkembang:**
 
 ### 1. Sistem Baru (New Directorate & Unit Alumot)
 
