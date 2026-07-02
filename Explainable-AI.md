@@ -44,7 +44,7 @@ Berikut teknik yang paling relevan dan sering digunakan:
 - Ada trade-off: semakin explainable, biasanya semakin rendah akurasinya.
 - Banyak sistem militer sengaja dibuat “semi-transparent” untuk menghindari pengawasan hukum.
 
-### **Kesimpulan  **
+###  Kesimpulan 
 
 Explainable AI adalah **senjata intelektual** paling penting melawan genosida algoritmik.
 
