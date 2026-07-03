@@ -60,3 +60,4 @@ Ada pergeseran narasi mengenai bagaimana ekosistem teknologi di sana bekerja:
 - Teknologi pengawasan massa dan pemetaan jaringan sosial yang diuji di medan perang, langsung dikemas ulang menjadi produk keamanan siber komersial untuk dipasarkan secara global.
 -  Gerakan taktis mereka saat ini bukan lagi sekadar otomatisasi penargetan mentah (seperti awal konflik), melainkan integrasi total di mana AI mengontrol peringatan, penargetan fisik, hingga orkestrasi narasi siber dalam satu ekosistem yang mandiri.
 
+[[Info Update Juli 2026]]
