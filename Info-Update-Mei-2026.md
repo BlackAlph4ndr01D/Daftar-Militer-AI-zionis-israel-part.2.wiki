@@ -54,4 +54,4 @@
 * Meskipun menggunakan AI yang diklaim sangat presisi, perang AI skala penuh pertama ini tetap menghasilkan korban sipil masif, membuktikan kegagalan janji "akurasi algoritma" dalam mengurangi kerusakan kolateral.
 
 ## [[Orion to orion]]
-[[Arsitektur Jaringan Server]]
+[[Arsitektur Jaringan Server]] >> [[Info Update Juni 2026]]
