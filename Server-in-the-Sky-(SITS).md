@@ -129,5 +129,6 @@ SITS menggunakan **Hybrid Computing Architecture**:
 SITS adalah **mini data center super ringkas** yang dipasang di drone. Dengan kombinasi NVIDIA Jetson Orin + FPGA + ruggedized design, Israel berhasil memindahkan sebagian besar "otak" AI dari ground station ke udara, sehingga meningkatkan kecepatan dan ketahanan operasi secara signifikan.
 
 Ini adalah langkah nyata menuju **drone otonom level 4–5** di medan konflik.
+## [[Israel sedang kalah dalam perang kecepatan]]
 
 Next [[diagram arsitektur atau penjelasan software stack SITS]] ?
