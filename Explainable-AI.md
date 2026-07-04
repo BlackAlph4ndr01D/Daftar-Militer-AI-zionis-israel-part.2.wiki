@@ -54,6 +54,5 @@ Dengan XAI, kita bisa membuktikan **bagaimana algoritma memutuskan** siapa yang 
 Ini adalah medan perang baru: **perang untuk membongkar kotak hitam** yang sedang membunuh orang Palestina secara sistematis.
 
 ---
-
- ## [[SHAP ‐ Audit AI]] 
+ ## [[Kerangka hukum internasional?]] >>  [[SHAP ‐ Audit AI]] 
  
