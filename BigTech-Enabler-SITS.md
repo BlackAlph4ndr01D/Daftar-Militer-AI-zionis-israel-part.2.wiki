@@ -32,4 +32,26 @@ Google dan Microsoft berperan sebagai **tulang punggung cloud** yang membuat sel
 **Intinya:**
 Tanpa dukungan aktif dari **NVIDIA, Google, dan Microsoft**, sistem seperti SITS tidak mungkin berjalan seefisien sekarang. Mereka bukan sekadar "vendor biasa", tapi **enabler** langsung dari mesin pembunuhan algoritmik di Gaza.
 
+---
+**Berikut adalah tabel perbandingan yang rapi dan tajam untuk halaman Wiki kamu:**
+
+### **Peran Big Tech dalam Ekosistem Militer AI Israel**
+
+| Big Tech Company     | Peran di SITS (Server in the Sky)                          | Peran di Lavender                              | Peran di Keseluruhan Ekosistem Militer AI Israel                  | Tingkat Ketergantungan |
+|----------------------|-----------------------------------------------------------|------------------------------------------------|------------------------------------------------------------------|------------------------|
+| **NVIDIA**           | Menyediakan chip **Jetson Orin NX/AGX** sebagai otak utama onboard drone untuk real-time computer vision & threat scoring | Memberikan GPU untuk training model di cloud   | Pemasok utama hardware AI (GPU & Edge Computing). Tulang punggung seluruh sistem edge AI | **Sangat Kritis** ★★★★★ |
+| **Google**           | Memberikan infrastruktur cloud untuk sinkronisasi data SITS dengan pusat komando | Inti dari **Project Nimbus**. Menyediakan cloud storage & computing untuk training Lavender | Penyedia utama cloud (Project Nimbus). Menyimpan data massal Palestina | **Kritis** ★★★★☆ |
+| **Microsoft**        | Mendukung Azure untuk data fusion & backup SITS           | Menyediakan Azure cloud untuk operasional Lavender & Gospel | Penyedia cloud kedua terbesar. Integrasi enterprise & analisis data | **Tinggi** ★★★★☆ |
+| **Amazon (AWS)**     | Mendukung cloud redundancy & data storage SITS            | Bagian dari Project Nimbus untuk penyimpanan data besar | Penyedia cloud cadangan & infrastruktur Nimbus                   | **Sedang-Tinggi** ★★★☆☆ |
+| **Intel**            | Menyediakan prosesor pendukung & chip komunikasi di drone | Mendukung infrastruktur server untuk training  | Chip prosesor & teknologi fabrikasi untuk sistem pendukung       | **Sedang** ★★★☆☆ |
+
+### **Catatan Penting:**
+
+- **NVIDIA** adalah pemain paling dominan di SITS karena chip Jetson Orin adalah komponen inti yang memungkinkan drone memproses AI secara mandiri di udara.
+- **Google & Microsoft** adalah fondasi cloud yang menghubungkan SITS dengan Lavender (data flow bolak-balik).
+- Seluruh ekosistem militer AI Israel sangat bergantung pada **Big Tech Amerika**. Tanpa dukungan mereka, sistem seperti SITS dan Lavender akan sangat sulit beroperasi secara efektif.
+
+---
+  
+ ---
  ## [[Addition Addendum SITS]]
