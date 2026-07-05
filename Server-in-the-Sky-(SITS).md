@@ -122,7 +122,40 @@ SITS menggunakan **Hybrid Computing Architecture**:
 - Heat management sulit di drone kecil.
 - Model AI masih perlu update secara berkala dari ground station.
 
+# ADDENDUM
 ---
+ 
+- Dokumentasi internal militer yang bocor ke Haaretz Juni kemarin memang mengonfirmasi keberadaan **Server in the Sky (SITS)** ini secara rigid. 
+- Sistem ini bukan lagi sekadar algoritma analitis di markas komando seperti *Habsora/The Gospel* atau *Lavender*, 
+- Melainkan **onboard AI architecture** yang langsung ditanam di dalam unit fisik *Unmanned Aerial Systems* (UAS) seperti Hermes 450, Hermes 900, dan varian baru Hermes 650 Spark dari Elbit.
+
+>> Berikut beberapa arsitektur inti dari SITS  :
+
+### 1. Pergeseran ke Edge Computing (Onboard Analytics)
+
+Dulu, drone berfungsi sebagai pipa transmisi: mengambil video/data sensor mentah, lalu mengirimkannya lewat satelit ke pusat komando di darat untuk diproses oleh sistem AI eksternal.
+
+* **Dengan SITS:** Pemrosesan berpindah ke *edge* (langsung di komputer internal drone). Drone melakukan enkripsi, klasifikasi objek, penandaan target, dan analisis taktis secara otonom di udara sebelum mengirimkan data yang sudah matang ke unit tempur darat atau udara terdekat. Ini memangkas *latency* (jeda waktu) deteksi hingga ke milidetik.
+
+### 2. Integrasi WAPS (Wide Area Persistent Surveillance)
+
+SITS bekerja tandem dengan sistem kamera *SkEye* atau WAPS yang mampu merekam area hingga 80 kilometer persegi secara simultan (hampir seperempat wilayah Gaza).
+
+* Sistem ini bertindak sebagai mesin waktu visual. SITS merekam, menyimpan arsip video beresolusi tinggi secara lokal di udara, dan memungkinkan analis darat untuk melakukan *rewind* (putar balik) video secara retrospektif. Jika sebuah roket ditembakkan, SITS bisa otomatis melacak mundur jalur visual objek tersebut ke titik asalnya untuk mendeteksi siapa yang meluncurkannya dan ke mana mereka bergerak setelahnya.
+
+### 3. Autonomous Fleet Management (Swarms Handover)
+
+Ini bagian polpik militer yang paling berbahaya: 
+- SITS memungkinkan manajemen armada drone secara otonom tanpa intervensi penuh operator. 
+- Jika Drone A mendeteksi target namun harus menghindar karena ancaman taktis atau kehilangan *line-of-sight* (pandangan visual), SITS akan otomatis melemparkan koordinat, metadata pelacakan, dan tugas *surveillance* tersebut ke Drone B yang berada di radius terdekat demi menjaga rantai target tetap aktif (*unbroken track*).
+
+---
+
+> **Catatan Audit Forensik:** Investigasi dari +972 Magazine menunjukkan bahwa otomatisasi *target generator* berbasis *computer vision* pada SITS inilah yang secara masif melipatgandakan daftar target, menormalisasi *error rate*, dan mengubah puluhan ribu warga sipil menjadi metrik kalkulasi perang.
+
+  [[Infrastruktur SITS dengan *cloud* globalnya?]]
+---
+
 
 **Kesimpulan Teknis:**
 
