@@ -153,7 +153,7 @@ Ini bagian polpik militer yang paling berbahaya:
 
 > **Catatan Audit Forensik:** Investigasi dari +972 Magazine menunjukkan bahwa otomatisasi *target generator* berbasis *computer vision* pada SITS inilah yang secara masif melipatgandakan daftar target, menormalisasi *error rate*, dan mengubah puluhan ribu warga sipil menjadi metrik kalkulasi perang.
 
-  [[Infrastruktur SITS dengan *cloud* globalnya?]]
+  [[Infrastruktur SITS dengan cloud globalnya?]] 
 ---
 
 
