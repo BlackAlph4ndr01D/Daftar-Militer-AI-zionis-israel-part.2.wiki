@@ -43,7 +43,7 @@ SITS adalah **server komputasi kecil yang dipasang di drone** yang berfungsi seb
 5. **Data Compression & Selective Transmission**
    - Hanya mengirim data penting ke ground station, sehingga menghemat bandwidth dan mengurangi risiko intercept.
 
-### **Hubungan dengan Sistem Lain**
+### **Hubungan dengan Sistem Lain** [[BigTech Enabler SITS]]
 
 - **Lavender / Gospel**: SITS menjadi "mata depan" yang memberi data real-time ke kedua sistem tersebut.
 - **Pillar of Fire**: Memberi rekomendasi serangan langsung dari drone.
