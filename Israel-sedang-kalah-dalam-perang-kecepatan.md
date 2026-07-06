@@ -1,4 +1,4 @@
-Israel sedang kalah dalam **perang kecepatan**. Musuh sudah terlalu adaptif. Mereka butuh sistem yang bisa mendeteksi, mengklasifikasikan, dan merekomendasikan serangan dalam **hitungan detik**, bukan menit.
+zionist israel sedang kalah dalam **perang kecepatan**. HAMAS dan kelompok pejuang perlawanan sudah terlalu adaptif. israel butuh sistem yang bisa mendeteksi, mengklasifikasikan, dan merekomendasikan serangan dalam **hitungan detik**, bukan menit.
 
 **SITS adalah solusi darurat untuk itu.**  
 Dengan AI onboard, drone bisa:
@@ -46,7 +46,7 @@ Ini bagian yang **paling brutal**:
 
 **Kesimpulan Kasar:**
 Mereka buru-buru merilis SITS karena sistem lama sudah **terlalu lambat untuk membunuh sebanyak yang mereka inginkan**. Tapi karena terburu-buru, mereka justru menciptakan mesin yang **lebih cepat tapi lebih buta dan lebih brutal**.
-
+---
 Ini klasik trade-off: mereka pilih kecepatan daripada kontrol, dan warga Gaza yang akan menanggung konsekuensinya.
  
 ## [[Server in the Sky (SITS)]]
