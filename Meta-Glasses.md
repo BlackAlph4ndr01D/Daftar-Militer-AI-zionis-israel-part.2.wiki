@@ -20,7 +20,7 @@ Meta (Facebook) memiliki hubungan yang sangat erat dengan ekosistem teknologi Is
 
 **Langsung (Confirmed / Sangat Mungkin):**
 - **Kamera & Mikrofon selalu aktif** → Ini adalah alat pengumpulan data visual dan audio yang sangat kuat.
-- Meta Glasses dilengkapi **AI Muse Spark** yang memproses data di perangkat (on-device AI). Data ini kemungkinan besar tetap dikirim ke server Meta (cloud).
+- Meta Glasses dilengkapi **[[AI Muse Spark]]** yang memproses data di perangkat (on-device AI). Data ini kemungkinan besar tetap dikirim ke server Meta (cloud).
 - Meta adalah bagian dari ekosistem Big Tech yang bekerjasama dengan Israel melalui **Project Nimbus** (meski Nimbus utamanya Google+Amazon, Meta juga punya kontrak cloud dan data sharing dengan pemerintah Israel).
 
  
@@ -73,4 +73,4 @@ Mereka tidak perlu lagi mengandalkan checkpoint atau drone mahal untuk mengumpul
 Ini adalah bentuk **surveillance capitalism** yang langsung mendukung **surveillance occupation** di Palestina.
 
 ---
- 
+ ##  [[Augmented surveillance]]
