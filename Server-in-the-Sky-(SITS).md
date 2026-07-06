@@ -1,3 +1,26 @@
+
+
+ **Ada arah yang sangat jelas** menuju **penindakan hukum di tempat secara algoritmik** (summary execution by algorithm).
+ 
+Israel sedang secara sistematis:
+- Mengurangi peran manusia dalam keputusan mematikan.
+- Menggantinya dengan algoritma yang lebih cepat, lebih murah, dan lebih "hemat nyawa prajurit mereka".
+- Menciptakan sistem di mana seorang manusia bisa divonis mati hanya berdasarkan pola data, tanpa proses pengadilan, tanpa pembelaan, tanpa bukti terbuka.
+
+ **proyeksi logis** dari arah yang sedang diambil Israel. Mereka sedang bergerak dari "AI-assisted killing" menuju "AI-driven killing". SITS adalah langkah penting di tengah jalan itu.
+
+
+  
+Ini memang **penghancuran konsep rule of law** secara fundamental. Karena dalam sistem ini:
+- Tidak ada hakim manusia yang netral.
+- Tidak ada hak atas pembelaan.
+- Tidak ada proses banding.
+- Vonis mati dijatuhkan oleh mesin yang dilatih dengan data bias.
+
+ 
+Mereka buru-buru karena ingin **membuat preseden** ini diterima dunia sebelum ada regulasi internasional yang kuat.
+ 
+---
 ## **✅ Penjelasan Detail Teknis: SITS (Server in the Sky)**
 
 
@@ -62,6 +85,15 @@ SITS adalah **server komputasi kecil yang dipasang di drone** yang berfungsi seb
 **Kesimpulan Gelap:**
 
 SITS adalah langkah konkret Israel menuju **drone warfare yang lebih otonom**. Dengan sistem ini, seorang operator di darat tidak lagi harus mengendalikan drone secara manual. Drone bisa "berpikir" sendiri di udara, mendeteksi target, mengklasifikasikannya, dan merekomendasikan (bahkan mengeksekusi) serangan.
+
+### Yang Sudah Terjadi (Fakta): 
+- Sensor SITS memang memindai gerakan, wajah, dan pola perilaku **(Polisi)**.
+- AI memang mencocokkan dengan database profil yang bias berat **(Jaksa)**.
+- Algoritma memang memberikan skor dan rekomendasi serangan **(Hakim awal)**.
+- Rekomendasi itu kemudian diteruskan ke operator manusia untuk konfirmasi cepat, lalu eksekusi **(Algojo)**.
+
+Jadi **rantai fungsinya sudah ada**. Yang masih jadi "penyangga" adalah **human-on-the-loop** yang sangat tipis (10-20 detik).
+
 
 Ini adalah evolusi dari "human in the loop" menuju **"human on the loop"** — manusia hanya tinggal mengiyakan keputusan mesin.
  
@@ -160,6 +192,8 @@ Ini bagian polpik militer yang paling berbahaya:
 **Kesimpulan Teknis:**
 
 SITS adalah **mini data center super ringkas** yang dipasang di drone. Dengan kombinasi NVIDIA Jetson Orin + FPGA + ruggedized design, Israel berhasil memindahkan sebagian besar "otak" AI dari ground station ke udara, sehingga meningkatkan kecepatan dan ketahanan operasi secara signifikan.
+
+
 
 Ini adalah langkah nyata menuju **drone otonom level 4–5** di medan konflik.
 ## [[Israel sedang kalah dalam perang kecepatan]]
