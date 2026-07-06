@@ -198,6 +198,6 @@ SITS adalah **mini data center super ringkas** yang dipasang di drone. Dengan ko
 Ini adalah langkah nyata menuju **drone otonom level 4–5** di medan konflik.
 ## [[Israel sedang kalah dalam perang kecepatan]]
 
-Next [[diagram arsitektur atau penjelasan software stack SITS]] ? >> [[Addition Addendum SITS]]
+Next [[Diagram arsitektur dan penjelasan software stack SITS]] ? >> [[Addition Addendum SITS]]
 
 <img width="max" height="max" alt="Copilot_20260705_131911" src="https://github.com/user-attachments/assets/e608ae93-5f89-4a93-9f8d-4238b083a9cb" />
