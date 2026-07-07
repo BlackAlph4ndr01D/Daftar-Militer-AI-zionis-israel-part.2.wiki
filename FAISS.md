@@ -112,6 +112,6 @@ Di NameTag, FAISS dengan PQ memungkinkan kacamata mengenali wajah dari database 
 
 Product Quantization adalah **senjata rahasia** FAISS yang membuat NameTag bisa berjalan cepat di perangkat kecil. Ia mengorbankan sedikit akurasi demi kecepatan dan efisiensi memori — yang sangat cocok untuk surveillance real-time.
 
-Next  (misalnya IVFPQ) lebih detail, atau bagaimana cara menyerang/mengganggu PQ?
+Next  (misalnya IVFPQ) lebih detail, atau bagaimana cara menyerang/mengganggu PQ  ?
 
-## [[Meta Glasses]]
+## [[Product Quantization FaceBook]]   👍 [[Meta Glasses]] 
