@@ -9,6 +9,7 @@ Meta Glasses bisa menjadi **trojan horse** untuk pengumpulan data biometrik skal
   - Mapping 3D area sensitif (Masjidil Aqsa, kamp-kamp di Tepi Barat).
 - Data yang terkumpul dari pengguna sipil (termasuk turis, jurnalis, aktivis) bisa sangat berharga bagi Unit 8200 atau Mossad.
 
+## [[Name Tag Meta Glasses]]
 
 ### 1. **Konteks Bisnis Meta dengan Israel**
 Meta (Facebook) memiliki hubungan yang sangat erat dengan ekosistem teknologi Israel:
