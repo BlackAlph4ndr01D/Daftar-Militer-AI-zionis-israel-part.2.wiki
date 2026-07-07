@@ -188,7 +188,8 @@ Aktivis pro-Palestina harus mulai menganggap **setiap orang yang memakai kacamat
  
 ---
 
-Next :   Bagaimana cara menghitung embedding, atau bagaimana FAISS bekerja di sini ?
+Next :   Bagaimana cara menghitung embedding,
+###  atau bagaimana [[FAISS]] bekerja di sini ?
 
 <img width="max" height="max" alt="Screenshot 2026-07-07 9 08 21 AM" src="https://github.com/user-attachments/assets/e9fd3f22-4b00-4bba-ad7a-27fc8c348edd" />
 
