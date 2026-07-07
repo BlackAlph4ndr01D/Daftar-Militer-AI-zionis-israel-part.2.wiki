@@ -13,7 +13,7 @@ Ini adalah bentuk surveillance capitalism yang langsung mendukung occupation dan
 - **Fungsi Utama**: Kacamata bisa mengenali wajah orang yang dilihat melalui kameranya, lalu menampilkan informasi tentang orang tersebut (nama, profil, hubungan dengan kamu, dll).
 - **Cara Kerja**:
   - Kamera mengambil gambar wajah.
-  - AI Muse Spark memprosesnya menjadi **biometric signature** (sidik jari wajah).
+  - [[AI Muse Spark]] memprosesnya menjadi **biometric signature** (sidik jari wajah).
   - Dibandingkan dengan database kontak kamu atau profil publik di Facebook/Instagram.
   - Jika cocok, muncul notifikasi seperti “Ini adalah [Nama]” atau info lain.
 
