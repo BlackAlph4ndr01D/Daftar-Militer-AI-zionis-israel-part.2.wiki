@@ -1,6 +1,6 @@
-**Product Quantization (PQ) di FAISS  **
+**Product Quantization (PQ) di FAISS**
 
-### **Apa Itu Product Quantization?**
+##  **Apa Itu Product Quantization?**
 
 Product Quantization adalah teknik **kompresi vektor** canggih yang dikembangkan Meta (Facebook) untuk melakukan pencarian similarity sangat cepat pada database vektor besar. Ini adalah salah satu inti dari FAISS.
 
