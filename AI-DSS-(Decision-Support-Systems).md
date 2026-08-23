@@ -1,6 +1,6 @@
 ## **AI DSS (Decision Support Systems) — Lavender, Gospel/Habsora, Where’s Daddy?**
 
-- Ini tiga sistem yang paling terdokumentasi dalam rantai targeting AI IDF di Gaza. Secara resmi diklaim sebagai **decision support** (bantuan keputusan), bukan senjata otonom. 
+- Ini tiga sistem yang paling terdokumentasi dalam rantai targeting AI IOF di Gaza. Secara resmi diklaim sebagai **decision support** (bantuan keputusan), bukan senjata otonom. 
 - Dalam praktik — menurut kesaksian perwira intelijen yang dipakai +972 Magazine / Local Call — output mesin sering diperlakukan hampir seperti keputusan final, dengan review manusia yang sangat tipis.
 
 ---
@@ -16,7 +16,7 @@ Di minggu-minggu awal perang, sumber intelijen bilang Lavender menandai hingga *
 **Cara kerja (dari kesaksian):**  
 - Input: data pengawasan massal (komunikasi, pola perilaku, kontak, dll.).  
 - Output: skor + rekomendasi target manusia.  
-- Setelah sampling internal diklaim ~90% “akurat”, IDF memberi persetujuan luas untuk memakai daftarnya.  
+- Setelah sampling internal diklaim ~90% “akurat”, IOF memberi persetujuan luas untuk memakai daftarnya.  
 - Error rate internal yang disebut sumber: sekitar **10%** — artinya ribuan orang bisa salah tandai.
 
 **Human loop dalam praktik:**  
@@ -106,7 +106,7 @@ HRW menilai tools digital ini memakai data cacat & perkiraan kasar, sehingga ber
 ### Batas bukti
 
 **Kuat:**  
-Investigasi +972/Local Call (enam perwira intelijen), liputan Guardian, analisis HRW, pengakuan IDF bahwa ada sistem bantuan targeting (dengan bantahan atas detail “kill list” otomatis).
+Investigasi +972/Local Call (enam perwira intelijen), liputan Guardian, analisis HRW, pengakuan IOF bahwa ada sistem bantuan targeting (dengan bantahan atas detail “kill list” otomatis).
 
 **Lemah / tertutup:**  
 Kode, dataset training, threshold skor resmi, audit error rate independen, rantai komando lengkap siapa yang mengesahkan kebijakan collateral damage.
