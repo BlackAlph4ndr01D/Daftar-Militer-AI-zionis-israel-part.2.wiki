@@ -8,7 +8,7 @@ Fungsinya bukan sekadar “tim riset AI”.
 Ini **konsolidasi operasional**: menyatukan proyek AI yang sebelumnya tercecer di berbagai unit ke dalam satu struktur yang mengarah ke keputusan tempur.
 
 Unit yang digabung ke bawahnya antara lain:
-- elemen **[Mamram](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Unit-81-(MAMRAM-%E2%80%90-Infrastruktur-Komputasi-Militer-Zionis)** / infrastruktur komputasi
+- elemen **[Mamram](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Unit-81-(MAMRAM-%E2%80%90-Infrastruktur-Komputasi-Militer-Zionis))** / infrastruktur komputasi
 - **[[Matzpen]]** (sistem command, control, management software)
 - **[[Shahar]]**
 - [[AI Center of Excellence]]
