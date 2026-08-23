@@ -22,10 +22,10 @@ Mereka bilang skala operasi di Iran dan Lebanon **tidak mungkin** tanpa integras
 
 | Nama | Fungsi | Teater |
 |------|--------|--------|
-| **Tashan** | Identifikasi peluncur misil segera setelah peluncuran, agar sumber bisa dilacak & dihancurkan cepat | Iran, Lebanon, Yaman |
-| **Rom** | Gabungan sensor/radar untuk gambaran udara real-time; deteksi cepat drone/UAV musuh | Multi-teater |
-| **SITS (Server in the Sky)** | AI onboard di Hermes 450/900: analisis sensor, deteksi & klasifikasi target, putuskan apakah dilacak/dikirim ke komando/ground | Gaza → Lebanon → Iran |
-| **Operational Data & AI Factory** | Infrastruktur data yang menyatukan aliran intel, memproses rencana serangan & target | Dibangun di Gaza, aktif di Lebanon & Iran |
+| **[[Tashan]]** | Identifikasi peluncur misil segera setelah peluncuran, agar sumber bisa dilacak & dihancurkan cepat | Iran, Lebanon, Yaman |
+| **[[Rom]]** | Gabungan sensor/radar untuk gambaran udara real-time; deteksi cepat drone/UAV musuh | Multi-teater |
+| **[SITS (Server in the Sky)](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Server-in-the-Sky-(SITS))** | AI onboard di Hermes 450/900: analisis sensor, deteksi & klasifikasi target, putuskan apakah dilacak/dikirim ke komando/ground | Gaza → Lebanon → Iran |
+| **[[Operational Data & AI Factory]]** | Infrastruktur data yang menyatukan aliran intel, memproses rencana serangan & target | Dibangun di Gaza, aktif di Lebanon & Iran |
 | **Lohem / LOCHEM** | Perencanaan & sinkronisasi gelombang serangan (prioritas, aset, timing) | Iran, Lebanon |
 
 Haaretz mengonfirmasi IOF juga memakai aplikasi **“[[agentic” AI]]**: sistem yang memecah tugas, mengumpulkan data dari banyak sumber, lalu mengeluarkan output operasional.
