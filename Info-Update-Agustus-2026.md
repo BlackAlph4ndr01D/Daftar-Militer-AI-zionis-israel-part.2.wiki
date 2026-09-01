@@ -92,6 +92,7 @@ Uji coba yang sesungguhnya sudah terjadi lebih awal — di medan perang itu send
 # ADDENDUM
 
 >> Copilot 
+
 .
 .
 **Per Agustus 2026, Israel resmi meluncurkan cabang militer baru bernama *[[Robotics Corps]]* dan unit operasional AI *Alumot*, menandai eskalasi besar dalam penggunaan sistem otonom dan AI di Palestina. Sistem terbaru mencakup drone swarm, kendaraan darat otonom bersenjata, serta integrasi penuh AI dalam koordinasi serangan.**  
