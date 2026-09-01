@@ -24,7 +24,7 @@ Robotika sebelumnya tersebar (engineering, ground forces tech division, special 
 
 Yang paling sering disebut:
 
-- **[[D9 “Panda”]]** — bulldozer robotik/remote (IAI/Elta). Dipakai massif di Gaza untuk buka jalur, hancurkan struktur, kurangi risiko IED. Jarak kendali diperpanjang (dari ~3–5 km ke puluhan km).
+- **[D9 “Panda”](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/The-D9-%22Panda%22)** — bulldozer robotik/remote (IAI/Elta). Dipakai massif di Gaza untuk buka jalur, hancurkan struktur, kurangi risiko IED. Jarak kendali diperpanjang (dari ~3–5 km ke puluhan km).
 - **[[RONI / MTGR (Roboteam)]]** — robot portabel untuk terowongan, bangunan, EOD, observasi di ruang sempit.
 - **[[Talon]]** dan platform sejenis — engineering/observasi jarak jauh.
 - **[[IAI Jaguar / Rex MK II / RobDozer]]** — UGV patroli, pemetaan terowongan, logistik, clearance.
