@@ -15,3 +15,34 @@
 | **Game & Simulasi** | **AI NPC & Game Engine:** Karakter non‑player cerdas, simulasi interaktif. | **Military Simulation AI:** Simulasi perang urban & algoritma targeting di Gaza. | AI game sipil → jadi simulasi perang nyata untuk uji coba algoritma. |
 | **Lingkungan & Energi** | **AI Climate Modeling:** Prediksi cuaca & mitigasi bencana. | **Targeting Infrastructure AI:** Serangan ke fasilitas air & listrik Gaza. | Teknologi mitigasi iklim → jadi alat penghancuran ekosistem hidup. |
 | **Hukum & Administrasi** | **Legal AI:** Analisis dokumen hukum untuk efisiensi administrasi. | **Automated Profiling:** Sistem hukum militer berbasis AI untuk kriminalisasi massal. | AI hukum sipil → jadi legitimasi represi administratif. |
+
+## ADDENDUM
+
+ 
+---
+
+## 📊 **AI Sipil vs AI Militer Israel (Ekstra Sektor Tambahan)**
+
+| **Sektor AI** | **AI Sipil** | **AI Militer Israel** | **Korelasi / Dampak Transformasi** |
+|---------------|---------------------------------|---------------------------------|---------------------------------|
+| **Komunikasi & Sosial Media** | **Chatbot, NLP, Moderasi Konten:** dipakai untuk customer service, filter spam, dan interaksi publik. | **SIGINT AI (Unit 8200):** analisis metadata WhatsApp, Telegram, panggilan warga Palestina. | AI komunikasi sipil → jadi alat penyadapan massal & kontrol populasi. |
+| **Hiburan & Streaming** | **Content Recommendation Netflix/Spotify:** rekomendasi film, musik, video. | **Cognitive Warfare AI:** manipulasi narasi, sensor konten Palestina, propaganda digital. | Algoritma hiburan → jadi mesin propaganda & kontrol opini. |
+| **Game & Simulasi** | **AI NPC & Game Engine:** karakter non‑player cerdas, simulasi interaktif. | **Military Simulation AI:** simulasi perang urban, algoritma targeting di Gaza. | AI game sipil → jadi simulasi perang nyata untuk uji coba algoritma. |
+| **Media & Informasi** | **News Aggregator AI:** kurasi berita sesuai minat pembaca. | **Narrative Control AI:** sensor berita Palestina, framing narasi konflik. | AI media sipil → jadi alat framing politik & disinformasi. |
+| **Lingkungan & Energi** | **AI Climate Modeling:** prediksi cuaca, mitigasi bencana. | **Targeting Infrastructure AI:** serangan ke fasilitas air & listrik Gaza. | Teknologi mitigasi iklim → jadi alat penghancuran ekosistem hidup. |
+| **Hukum & Administrasi** | **Legal AI:** analisis dokumen hukum, efisiensi administrasi. | **Automated Profiling:** sistem hukum militer berbasis AI untuk kriminalisasi massal. | AI hukum sipil → jadi legitimasi represi administratif. |
+| **Pertahanan Sipil & Bencana** | **AI Early Warning System:** deteksi gempa, tsunami, banjir. | **AI Strike Prediction:** sistem prediksi serangan untuk memaksimalkan korban sipil. | AI mitigasi bencana → jadi algoritma serangan terkoordinasi. |
+| **Perbankan & Asuransi** | **Risk Scoring AI:** analisis risiko kredit & klaim asuransi. | **Economic Warfare AI:** profiling ekonomi warga Palestina untuk blokade finansial. | AI finansial sipil → jadi senjata ekonomi. |
+| **Transportasi Udara & Maritim** | **AI Air Traffic Control:** optimasi penerbangan sipil. | **Drone Swarm AI:** koordinasi UAV untuk serangan massal. | AI navigasi sipil → jadi swarm drone tempur. |
+| **Agritech & Supply Chain Pangan** | **AI Food Distribution:** optimasi rantai pasok pangan. | **Food Blockade Algorithms:** kontrol distribusi pangan di Gaza. | AI pangan sipil → jadi algoritma rekayasa kelaparan sistematis. |
+
+---
+
+## ⚠️ Inti Tambahan
+- **Komunikasi, hiburan, game, media** → dari interaksi publik → jadi alat propaganda & kontrol.  
+- **Lingkungan, hukum, bencana** → dari mitigasi sipil → jadi algoritma penghancuran & represi.  
+- **Ekonomi & pangan** → dari kesejahteraan → jadi blokade sistematis.  
+
+---
+
+ 
