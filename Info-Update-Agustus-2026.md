@@ -1,4 +1,4 @@
-**Status per Agustus 2026 — fakta terbuka, tanpa sugar coating**
+**Status per Agustus 2026 — fakta terbuka **
 
 Tidak ada laporan publik yang kuat tentang **satu algoritma targeting baru yang baru pertama kali diuji di Palestina pada Agustus 2026** sebagai event terpisah. Yang terdokumentasi adalah:
 
@@ -88,3 +88,48 @@ Bukan “satu algoritma baru diuji coba”.
 Melainkan: sistem targeting AI yang sudah dikenal (Lavender/Gospel dkk.) **tetap berjalan**, sementara IDF **melembagakan** AI lewat Bina + Alumot, dan infrastruktur yang diasah di Gaza (SITS, data factory) diperluas.  
 
 Uji coba yang sesungguhnya sudah terjadi lebih awal — di medan perang itu sendiri, dengan skala yang membuat Gaza disebut laboratorium operasional AI militer paling intens yang terdokumentasi publik.
+
+# ADDENDUM
+
+**Per Agustus 2026, Israel resmi meluncurkan cabang militer baru bernama *[[Robotics Corps]]* dan unit operasional AI *Alumot*, menandai eskalasi besar dalam penggunaan sistem otonom dan AI di Palestina. Sistem terbaru mencakup drone swarm, kendaraan darat otonom bersenjata, serta integrasi penuh AI dalam koordinasi serangan.**  
+
+---
+
+## 📌 Sistem Militer AI Terbaru Israel (Update 2026)
+
+### 1. **Robotics Corps**
+- Cabang militer permanen khusus robotik, diumumkan Agustus 2026.  
+- Fokus: **autonomous ground vehicles, drone swarm, unmanned fighter jets**.  
+- Bagian dari program restrukturisasi IDF “Hoshen” (2026–2030).  
+- Tujuan: membangun “army of robots” dengan integrasi penuh AI di darat, laut, udara.  [osint613.com](https://www.osint613.com/article/israel-introduces-its-roborics-corps)  
+
+### 2. **Alumot Unit**
+- Diluncurkan Mei 2026, di bawah C4I & Cyber Defense Directorate.  
+- Fungsi: **real-time battlefield intelligence & decision support** langsung ke pasukan garis depan.  
+- Bedanya dengan riset biasa: ini unit operasional aktif, bukan sekadar proyek.  
+- Memberi kecepatan transisi dari riset ke deployment hanya dalam 6 bulan.  [whats-ai.com](https://www.whats-ai.com/the-u-s-can-debate-ai-integration-israel-has-already-operationalized-it/)  
+
+### 3. **AI Targeting Systems**
+- **Lavender** → AI targeting manusia, menghasilkan daftar ribuan target dengan oversight minim.  
+- **Gospel** → target infrastruktur, mempercepat proses dari bulan ke hari.  
+- **Fire Factory** → koordinasi serangan otomatis, menghitung muatan senjata & jadwal sortie.  
+- **IAI Harop/Harpy** → loitering munition (suicide drone) dengan guidance AI.  
+- **Elbit Hermes 900** → UAV dengan battle management AI.  
+- **Spike NLOS** → misil presisi dengan terminal guidance otonom.  [artificialweapons.com](https://artificialweapons.com/countries/israel)  
+
+### 4. **Ground Robotics**
+- **Rex MK II & RobDozer** → kendaraan darat otonom untuk pemetaan terowongan & clearance jalur.  
+- **Remote-piloted D9 “Panda” bulldozers** → clearing bahan peledak tanpa awak.  [osint613.com](https://www.osint613.com/article/israel-introduces-its-roborics-corps)  
+
+---
+
+## ⚠️ Implikasi di Palestina
+- **Operationalized AI**: Gaza jadi laboratorium perang algoritmik, dengan ribuan sistem otonom aktif sejak 2023–2026.  
+- **Minim oversight manusia**: banyak sistem bekerja hampir otomatis, meningkatkan risiko korban sipil.  
+- **Strategi jangka panjang**: IDF menggeser AI dari sekadar alat bantu → jadi inti struktur komando.  
+
+---
+
+## 🎯 Kesimpulan
+Israel kini bukan sekadar uji coba, tapi sudah **mengoperasikan penuh ekosistem AI militer**: dari *Lavender* (target manusia) hingga *Robotics Corps* (cabang robotik permanen). Per Agustus 2026, Gaza menghadapi **eskalasi perang berbasis algoritma** dengan oversight manusia yang semakin tipis.  
+ 
