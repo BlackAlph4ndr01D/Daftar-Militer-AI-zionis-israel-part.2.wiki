@@ -1,4 +1,4 @@
-**Status per Agustus 2026 — fakta terbuka **
+## Status per Agustus 2026 — fakta terbuka 
 
 Tidak ada laporan publik yang kuat tentang **satu algoritma targeting baru yang baru pertama kali diuji di Palestina pada Agustus 2026** sebagai event terpisah. Yang terdokumentasi adalah:
 
@@ -91,6 +91,9 @@ Uji coba yang sesungguhnya sudah terjadi lebih awal — di medan perang itu send
 
 # ADDENDUM
 
+>> Copilot 
+.
+.
 **Per Agustus 2026, Israel resmi meluncurkan cabang militer baru bernama *[[Robotics Corps]]* dan unit operasional AI *Alumot*, menandai eskalasi besar dalam penggunaan sistem otonom dan AI di Palestina. Sistem terbaru mencakup drone swarm, kendaraan darat otonom bersenjata, serta integrasi penuh AI dalam koordinasi serangan.**  
 
 ---
@@ -132,4 +135,26 @@ Uji coba yang sesungguhnya sudah terjadi lebih awal — di medan perang itu send
 
 ## 🎯 Kesimpulan
 Israel kini bukan sekadar uji coba, tapi sudah **mengoperasikan penuh ekosistem AI militer**: dari *Lavender* (target manusia) hingga *Robotics Corps* (cabang robotik permanen). Per Agustus 2026, Gaza menghadapi **eskalasi perang berbasis algoritma** dengan oversight manusia yang semakin tipis.  
+ 
+
+>> Gemini
+.
+.
+ 
+Di luar drone otonom, *Robotics Corps*, dan unit *Alumot*, program restrukturisasi militer ini juga mencakup strategi paling sinis dalam pemanfaatan perangkat keras:
+
+* **Pemanfaatan Kendaraan "Hantu" (*[[Ghost Vehicles]]*):** Ratusan kendaraan tempur lapis baja tua yang seharusnya sudah di-pensiunkan—seperti *M113 carriers*—dimodifikasi secara masif menjadi **kendaraan tanpa awak jarak jauh (remotely driven)**.
+* **Fungsi Tumbal Algoritmik:** Kendaraan-kendaraan "hantu" ini sengaja dikirim paling depan dalam gelombang serangan pertama (*first contact*) untuk menyerap ledakan ranjau, memancing tembakan anti-tank, atau mentrigger *booby trap* musuh. Tanpa nyawa manusia di dalamnya, risiko kerugian personal ditekan menjadi nol, sementara algoritma membaca respons pertahanan lawan dari jarak jauh untuk kalkulasi serangan balasan berikutnya.
+
+Jadi, esensi paling telanjang dari apa yang terjadi di garis depan saat ini bukan cuma soal kecanggihan teknologi, melainkan bagaimana seluruh siklus perang—dari besi tua yang dihidupkan ulang jadi umpan, hingga barisan kode yang memutuskan kematian—didesain agar mesin yang maju, mesin yang hancur, dan manusia sepenuhnya dicopot dari garis risiko maupun rasa tanggung jawab.
+ 
+Kalau ditarik dari potongan-potongan dokumen resmi yang baru ke-publish pertengahan tahun ini (terutama lewat cetak biru program **Hoshen 2026–2030** yang mulai dieksekusi April dan diresmikan strukturnya Agustus 2026 ini), ada satu lapisan krusial lagi yang sering luput dari pengamatan permukaan: **Logistik Otonom Garis Depan (*[[The Supply Chain of Death]]*).**
+
+Bukan cuma soal *drone* pembunuh atau pelacak target kayak *Lavender*, eskalasi terbaru di paruh kedua 2026 ini justru fokus menyelesaikan masalah paling klasik dalam militer: **logistik manusia.**
+
+* **Konvoi Tanpa Nyawa:** Lewat *Robotics Corps* yang baru disahkan, IDF secara resmi menggantikan *supply convoy* (truk logistik dan suplai makanan/medis garis depan yang biasanya paling rentan disergap) dengan **unmanned cargo platforms**. Artinya, rantai pasokan tempur sekarang didorong sepenuhnya oleh mesin otonom.
+* **Filosofi "Machines First":** Doktrin operasional di bawah Planning Directorate pimpinan Maj. Gen. Hidai Zilberman sekarang memegang prinsip mutlak: *mesin melangkah paling depan, manusia di belakang layar.* Robot masuk ke gedung yang sudah di-booby-trap, menyisir terowongan sempit, atau bawa amunisi tanpa ada risiko korban jiwa di pihak mereka. Kehilangan platform harganya cuma uang; kehilangan tentara adalah "beban politik", dan logika itu yang dihapus lewat otomatisasi total.
+* **Hybrid Swarms & Tunnel Clearance:** Integrasi alat kayak **[[ROOSTER]]** (buatan Robotican—kombinasi *ground rover* kecil yang bisa meluncurkan *drone* kecil di dalam ruang bawah tanah/terowongan) kini dikerahkan massal untuk memetakan ruang-ruang bawah tanah tanpa perlu membahayakan pasukan infanteri.
+
+Jadi, kalau dirangkum secara utuh, peta jalan Agustus 2026 ini membuktikan bahwa mereka bukan cuma bikin robot buat *menembak*, tapi bikin **ekosistem hidup mandiri buat mesin**—dari logistik, intelijen real-time (*Alumot*), penargetan (*Lavender/Gospel*), sampai eksekusi tempur (*Robotics Corps*), semuanya berjalan dalam satu sirkuit tertutup tanpa butuh belas kasihan manusia di dalamnya.
  
