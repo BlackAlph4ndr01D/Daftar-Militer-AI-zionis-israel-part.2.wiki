@@ -62,4 +62,4 @@ Ini yang mengubah robot dari “alat individu” menjadi **elemen dalam force pa
 **Ringkas:**  
 Roboteam HUB = software C2 AI untuk kendali armada robot multi-platform dari satu interface. Diluncurkan 2025, terintegrasi ke MTGR/RONI dan konsep IRON WAVE, dipasarkan sebagai hasil pelajaran operasional (termasuk Gaza), dan dirancang agar bisa mengikat sistem Roboteam maupun pihak ketiga.
 
-## [[Robotic Corps]]
+## [[Robotics Corps]]
