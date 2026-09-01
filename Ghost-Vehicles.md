@@ -36,4 +36,4 @@
 “Ghost vehicles” bukan sekadar konsep, tapi sudah operasional: **APC tua dikonversi jadi robot tempur, robot dogs Vision 60 dipakai di Gaza, dan hybrid drone Rooster diuji untuk urban warfare.** Semua ini bagian dari strategi Israel membangun “army of robots” dengan integrasi penuh AI.  
  
 
-## [[Rooster]]
+## [[ROOSTER]]
