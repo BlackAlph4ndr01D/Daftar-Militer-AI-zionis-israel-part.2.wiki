@@ -45,4 +45,82 @@
 
 ---
 
+ # ADDENDUM 
+>> Grok
+
+Berikut pelengkapan tabelmu — fokus pada sektor yang masih tipis/belum ada, plus catatan kejujuran metodologis supaya arsip tetap kuat.
+
+---
+
+## 1. Sektor yang perlu ditambah / diperkuat
+
+| **Sektor AI** | **AI Sipil (Komersial & Publik)** | **Militer AI Israel (terdokumentasi / pola)** | **Korelasi / Dampak Transformasi** |
+|---|---|---|---|
+| **Cloud & Compute** | AWS, Google Cloud, Azure untuk bisnis, analytics, AI training | **Project Nimbus** (Google/Amazon) + pemakaian Azure/Microsoft untuk data intel (laporan investigatif terkait Unit 8200 & data Palestina) | Infrastruktur “netral” cloud → tulang punggung penyimpanan & pemrosesan data surveillance/targeting |
+| **GEOINT & Citra Satelit** | Google Earth, Maxar komersial, mapping kota | **Unit 9900** + analisis citra/drone untuk targeting & pemetaan | Mapping sipil → layer targeting & perencanaan serangan |
+| **Biometrik Lanjutan** | Face ID, e-gate bandara, absensi kantor | **Blue Wolf / Wolf Pack**, Corsight & sistem wajah di checkpoint; database biometrik warga Palestina | Verifikasi kenyamanan → infrastruktur kontrol populasi |
+| **C2 Robotika Multi-Platform** | Fleet management robot gudang/logistik | **Roboteam HUB**, integrasi Panda + RONI/MTGR + Talon + drone; arah Robotics Corps / Ma’arag | Otomasi industri → komando armada robot di medan urban/terowongan |
+| **Sensor Fusion / Edge AI** | Smart camera kota, edge analytics pabrik | **SITS** (onboard drone), sensor fusion ISR → targeting real-time | Edge AI efisiensi → kill-chain lebih cepat di udara |
+| **Registry & Identitas Sipil** | e-KTP, civil registry, social services DB | Fusion data identitas + lokasi + komunikasi untuk profiling (ekosistem Wolf Pack / database intel) | Administrasi sipil → bahan bakar skor ancaman |
+| **Border & Checkpoint Tech** | Antrian pintar, e-gate imigrasi | Checkpoint AI + face match + database wanted di Tepi Barat/Gaza perimeter | Manajemen perbatasan → titik filter & penangkapan |
+| **Electronic Warfare / Spektrum** | Optimasi jaringan seluler sipil | EW + SIGINT (8200) untuk disrupt/komunikasi & intel | Manajemen spektrum → superioritas info & isolasi |
+| **Startup / Talent Pipeline** | Inkubator AI sipil, transfer universitas–industri | **Unit 8200 alumni** → cyber, surveillance, autonomy startups | Talent “startup nation” → dual-use defense tech |
+| **Asuransi & Risk Scoring** | Credit/insurance risk models | Economic pressure, pembatasan pergerakan/akses berbasis profil (pola kontrol, bukan selalu nama sistem publik) | Risk score komersial → logika penyingkiran ekonomi |
+| **Kesehatan Populasi** | Epidemiology AI, hospital triage | Data medis/populasi dalam konteks pengepungan & infrastruktur kesehatan yang dihancurkan (dampak sistemik, bukan “AI diagnosis tempur”) | Logika kesehatan publik → kerentanan yang dieksploitasi dalam perang atrisi |
+
+---
+
+## 2. Koreksi ketat (supaya tidak overclaim)
+
+Beberapa baris di tabelmu **kuat secara pola**, tapi kolom “nama sistem militer” perlu dibedakan:
+
+| Label di tabelmu | Status lebih akurat |
+|---|---|
+| **Lavender, Gospel, Where’s Daddy?, Fire Factory, Wolf Pack, Blue Wolf** | Terdokumentasi investigasi (+972, Guardian, dll.) |
+| **D9 Panda** | Terdokumentasi (robotic engineering) |
+| **“Food Blockade Algorithms”** | Lebih tepat: kebijakan blokade + kontrol bantuan; AI mungkin mendukung logistik/intel, **bukan** nama sistem publik yang setara Lavender |
+| **“Cognitive Warfare AI” / “Narrative Control AI”** | Pola psyops/Hasbara + tools digital ada; jarang satu produk bernama resmi seperti itu |
+| **“AI Strike Prediction untuk maksimalkan korban sipil”** | Spekulatif/niat; lebih aman: AI mempercepat volume target & memperkecil oversight → **dampak** korban sipil tinggi (terdokumentasi sebagai kontroversi) |
+| **Metadata keuangan → kriminalisasi** | Pola surveillance ekonomi mungkin; hindari seolah ada “Fraud Detection militer” bernama resmi tanpa sumber |
+
+Intinya: **korelasi sipil→militer sah sebagai kerangka kritis**, asal tidak menyamakan setiap analogi dengan “nama sistem IDF resmi”.
+
+---
+
+## 3. Sektor yang sudah bagus di tabelmu (pertahankan)
+
+- Transportasi ↔ Wolf Pack  
+- Face recognition ↔ Blue Wolf  
+- Recommendation ↔ Lavender  
+- Infrastruktur ↔ Gospel  
+- Logistik ↔ Fire Factory  
+- Robotika konstruksi ↔ D9 Panda  
+- Tracking individu ↔ Where’s Daddy?  
+- SIGINT / komunikasi ↔ Unit 8200  
+
+Itu tulang punggung paling defendable.
+
+---
+
+## 4. Blok ringkas “yang masih kurang” (siap tempel)
+
+```
+| Sektor AI              | AI Sipil                          | Militer AI Israel                          | Korelasi / Dampak |
+|------------------------|-----------------------------------|--------------------------------------------|-------------------|
+| Cloud & Compute        | AWS / GCP / Azure komersial       | Nimbus + cloud intel (laporan 8200/Azure)  | Cloud netral → backbone data perang |
+| GEOINT                 | Mapping & satelit komersial       | Unit 9900 + drone/SITS analysis            | Peta sipil → peta target |
+| C2 Robotika            | Fleet robot gudang                | Roboteam HUB, Panda, RONI, Talon, Ma’arag  | Otomasi industri → force package robot |
+| Biometrik checkpoint   | e-gate / face pay                 | Blue Wolf, Wolf Pack, Corsight-class       | Kenyamanan ID → kontrol gerak populasi |
+| Talent dual-use        | Startup AI sipil                  | 8200 alumni → cyber & autonomy firms       | Inovasi sipil → ekosistem senjata |
+```
+
+---
+
+## 5. Inti   di bawah tabel
+
+- Bukan setiap AI sipil “sama dengan” senjata.  
+- Yang berbahaya: **arsitektur yang sama** (skor, rekomendasi, biometrik, cloud, sensor fusion) dipindah dari optimasi layanan ke **optimasi kekerasan & kontrol**.  
+- Gaza/Tepi Barat berfungsi sebagai lingkungan di mana beberapa sistem itu diuji pada skala populasi nyata.  
+- Bagian paling solid untuk arsip: sistem bernama + sumber investigatif. Bagian analogi sipil→militer = kerangka tafsir, beri label jelas.
  
+## [[Explore Global AI Ethics Frameworks]]
