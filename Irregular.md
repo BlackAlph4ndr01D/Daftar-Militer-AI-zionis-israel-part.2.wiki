@@ -97,4 +97,4 @@ Standar de facto evaluasi “seberapa berbahaya model ini di cyber”
 
  
 ---
- ## [AGI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/AGI--(Artificial-General-Intelligence)) >> [ASI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ASI-(Artificial-Super-Intelligence)) 
+ ## [AGI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/AGI--(Artificial-General-Intelligence)) >> [ASI](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ASI-(Artificial-Super-Intelligence))  >> [[Irregular ↔ Hugging Face ↔ Coxon Connection]]
