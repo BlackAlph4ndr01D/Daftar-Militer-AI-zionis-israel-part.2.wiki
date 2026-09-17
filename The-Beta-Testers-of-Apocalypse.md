@@ -54,4 +54,4 @@ Citations:
 [9] https://www.unocha.org/publications/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-july-2026
 [10] https://en.wikipedia.org/wiki/AI-assisted_targeting_in_the_Gaza_Strip
 
-## [[Irregular]]
+## [[Pengalihan Isu Strategis: Dari "Genosida Sekarang" ke "Ancaman Masa Depan]]
