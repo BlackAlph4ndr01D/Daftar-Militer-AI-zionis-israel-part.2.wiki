@@ -89,4 +89,4 @@ Citations:
 [9] https://livemint.com/ai/jailbreaklike-ais-unexpected-behaviour-mounts-concerns-openais-rogue-agents-probed-hugging-face-11789619846678.html
 [10] https://dailycaller.com/2026/08/27/openai-report-hugging-face-july-hacking/
 
-## [[Irregular]]
+## [[The Beta Testers of Apocalypse]]
