@@ -123,3 +123,5 @@ Satu platform yang **kadang tidak mau ledak di musuh** dan **kadang ledak di tan
 Mekanisme fuze/safe-arm **Atalef tidak dipublikasikan**. Dari perilaku insiden: desain atau implementasi yang diacu unit mengasumsikan **RC off = safe**, tetapi muatan tetap dapat meledak saat penanganan setelah crash. Ditambah riwayat dud dan ledakan saat inspeksi pada tipe yang sama, titik terlemah yang paling masuk akal secara teknis adalah **rantai safe-arm / fuze state**, diperparah penanganan UXO tanpa EOD. Putusan final menunggu laporan tim ahli IDF — sampai saat itu, analisis berhenti di **kegagalan fungsi keselamatan yang dijanjikan vs perilaku di lapangan**.
 
 Sumber perilaku: Times of Israel, Jerusalem Post, Israel National News, N12 — 25–27 Sep 2026.
+
+## [Friendly fire Atalef](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki/Friendly-fire-Drone-September-2026)
