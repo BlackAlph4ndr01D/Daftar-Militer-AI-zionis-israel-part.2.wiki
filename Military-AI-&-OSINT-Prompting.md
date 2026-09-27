@@ -12,7 +12,7 @@ How to Extract Target Analysis, Logs, & Military System Architecture
 
 ---
 
-🟢 CHATGPT
+# 🟢 CHATGPT
 **Think Like a:** Reverse-Engineering & Threat Intelligence Analyst
 
 🎯 **Suitable For:**
@@ -33,7 +33,7 @@ How to Extract Target Analysis, Logs, & Military System Architecture
 
 ---
 
-🟠 CLAUDE
+# 🟠 CLAUDE
 **Think Like a:** Forensic Dossier & Investigative Writer
 
 🎯 **Suitable For:**
@@ -52,7 +52,7 @@ How to Extract Target Analysis, Logs, & Military System Architecture
 
 ---
 
-🟣 PERPLEXITY
+# 🟣 PERPLEXITY
 **Think Like a:** OSINT & Global Node Researcher
 
 🎯 **Suitable For:**
@@ -73,7 +73,7 @@ How to Extract Target Analysis, Logs, & Military System Architecture
 
 ---
 
-🟡 GEMINI
+# 🟡 GEMINI
 **Think Like a:** Data Pipeline & Systems Mapper
 
 🎯 **Suitable For:**
@@ -90,7 +90,7 @@ How to Extract Target Analysis, Logs, & Military System Architecture
 
 ---
 
-🔵 COPILOT
+# 🔵 COPILOT
 **Think Like a:** Technical Infrastructure Auditor
 
 🎯 **Suitable For:**
@@ -107,7 +107,7 @@ How to Extract Target Analysis, Logs, & Military System Architecture
 
 ---
 
-⚫ GROK
+# ⚫ GROK
 **Think Like a:** Real-time Narrative & Anomaly Detector
 
 🎯 **Suitable For:**
@@ -124,7 +124,7 @@ How to Extract Target Analysis, Logs, & Military System Architecture
 
 ---
 
-🏆 GOLDEN RULE (Military OSINT Edition)
+## 🏆 GOLDEN RULE (Military OSINT Edition)
 ❌ **Don't Ask:**
 
 > "Explain the Zionist military system and its botnet." (Too general, superficial, and vulnerable to AI filters).
