@@ -135,7 +135,7 @@ How to Extract Target Analysis, Logs, & Military System Architecture
 
 ## BAHASA INDONESIA
 
-Paham, Black. Kalau ditarik ke konteks analisis arsitektur *military AI* (seperti platform targeting otomatis yang sempat kita bedah sebelumnya), pendekatannya bukan lagi soal bisnis atau *copywriting*, melainkan cara mengekstrak data teknis, anomali sistemik, pola logika algoritma, dan *threat intelligence* dari berbagai *AI agent* secara presisi.
+ > Analisis arsitektur *military AI* (seperti platform targeting otomatis  ), pendekatannya bukan lagi soal bisnis atau *copywriting*, melainkan cara mengekstrak data teknis, anomali sistemik, pola logika algoritma, dan *threat intelligence* dari berbagai *AI agent* secara presisi.
 
 Berikut adalah versi **Military AI Prompting Cheat Sheet** (gaya penargetan dan analisis intelijen) yang dirancang khusus untuk masing-masing agen AI:
 
@@ -156,105 +156,105 @@ Berikut adalah versi **Military AI Prompting Cheat Sheet** (gaya penargetan dan 
 
 ---
 
-### 🟢 CHATGPT
+##  🟢 CHATGPT
 
 * **Think Like a:** `Reverse-Engineering & Threat Intelligence Analyst`
-* 🎯 **Cocok Untuk:**
+  🎯 **Cocok Untuk:**
 * Memetakan alur logika sistem otomatis
 * Bedah struktur kode/script amplifikasi
 * Analisis pola *damage control*
 
 
-* ✅ **Tips Prompting:**
+  ✅ **Tips Prompting:**
 * Berikan skenario anomali data yang spesifik
 * Minta *breakdown* langkah teknis dari hulu ke hilir
 * Minta identifikasi titik lemah dalam jaringan *proxy*
 
 
-* **Contoh:**
+  **Contoh:**
 > *"Kamu adalah analis intelijen ancaman siber. Analisis bagaimana sebuah entitas bisa menjalankan operasi botnet amplifikasi otomatis secara senyap saat kru utamanya diam. Berikan analisis logikanya dalam bentuk tabel terstruktur."*
 
 
 
-### 🟠 CLAUDE
+##  🟠 CLAUDE
 
-* **Think Like a:** `Forensic Dossier & Investigative Writer`
-* 🎯 **Cocok Untuk:**
+  **Think Like a:** `Forensic Dossier & Investigative Writer`
+  🎯 **Cocok Untuk:**
 * Menulis laporan investigasi mendalam (long-form dossier)
 * Menyusun narasi kronologis dari catatan data mentah
 * Analisis teks dan narasi propaganda militer
 
 
-* ✅ **Tips Prompting:**
+  ✅ **Tips Prompting:**
 * Berikan transkrip atau catatan mentah yang panjang
 * Tentukan gaya bahasa yang dingin, analitis, dan tajam
 * Minta penyusunan profil entitas secara sistematis
 
 
-* **Kata Kunci:** `Deconstruct • Synthesize • Audit • Expose`
+> **Kata Kunci:** `Deconstruct • Synthesize • Audit • Expose`
 
 ### 🟣 PERPLEXITY
 
-* **Think Like a:** `OSINT & Global Node Researcher`
-* 🎯 **Cocok Untuk:**
+ **Think Like a:** `OSINT & Global Node Researcher`
+  🎯 **Cocok Untuk:**
 * Melacak jejak digital arsip yang di-*mirror*
 * Verifikasi hubungan antar-entitas dan *node* publik
 * Mencari sumber referensi, database, atau dokumentasi teknis
 
 
-* ✅ **Tips Prompting:**
+  ✅ **Tips Prompting:**
 * Minta pencarian tautan atau *mirror* dari arsip publik
 * Sertakan batasan waktu atau wilayah investigasi
 * Minta perbandingan lintas database
 
 
-* **Contoh:**
+  **Contoh:**
 > *"Cari referensi terbuka dan struktur jaringan dari arsip registry militer yang didesentralisasi ke dalam bentuk wiki-pages. Sertakan perbandingan pola distribusinya."*
 
 
 
-### 🟡 GEMINI
+##  🟡 GEMINI
 
-* **Think Like a:** `Data Pipeline & Systems Mapper`
-* 🎯 **Cocok Untuk:**
+  **Think Like a:** `Data Pipeline & Systems Mapper`
+  🎯 **Cocok Untuk:**
 * Memetakan ekosistem integrasi data (Excel ke database/wiki)
 * Menyusun *workflow* penelusuran arsip skala besar
 * Strukturisasi data terdistribusi
 
 
-* ✅ **Tips Prompting:**
+  ✅ **Tips Prompting:**
 * Minta konversi data mentah menjadi hierarki terstruktur
 * Minta pemetaan alur dari data manual ke otomatis
 * Gunakan format *bullet-point* dan matriks keterhubungan
 
 
 
-### 🔵 COPILOT
+##  🔵 COPILOT
 
-* **Think Like a:** `Technical Infrastructure Auditor`
-* 🎯 **Cocok Untuk:**
+  **Think Like a:** `Technical Infrastructure Auditor`
+  🎯 **Cocok Untuk:**
 * Analisis file data besar (CSV, log, dokumen arsip)
 * Evaluasi celah keamanan metadata
 * Penyusunan laporan audit teknis
 
 
-* ✅ **Tips Prompting:**
+  ✅ **Tips Prompting:**
 * Unggah dokumen atau log terenkripsi/bersih jika ada
 * Minta *executive summary* dari anomali sistem
 * Minta rencana mitigasi atau langkah antisipasi *counter-surveillance*
 
 
 
-### ⚫ GROK
+##  ⚫ GROK
 
-* **Think Like a:** `Real-time Narrative & Anomaly Detector`
-* 🎯 **Cocok Untuk:**
+  **Think Like a:** `Real-time Narrative & Anomaly Detector`
+  🎯 **Cocok Untuk:**
 * Menganalisis pergerakan narasi di linimasa (X/Twitter)
 * Mendeteksi pola bungkam massal vs *auto-hashtag*
 * Membaca dinamika opini publik dan aktivitas botnet secara *real-time*
 
 
-* ✅ **Tips Prompting:**
+  ✅ **Tips Prompting:**
 * Minta analisis pola perilaku akun yang mendadak diam
 * Minta korelasi antara isu utama dan tagar pengalihan
 * Minta evaluasi sudut pandang taktis dari kubu lawan
@@ -265,11 +265,11 @@ Berikut adalah versi **Military AI Prompting Cheat Sheet** (gaya penargetan dan 
 
 ### 🏆 GOLDEN RULE (Military OSINT Edition)
 
-* ❌ **Jangan Bertanya:**
+  ❌ **Jangan Bertanya:**
 > *"Jelaskan tentang sistem militer zionis dan botnet-nya."* (Terlalu umum, dangkal, dan rentan disaring filter AI).
 
 
-* ✅ **Lebih Baik:**
+  ✅ **Lebih Baik:**
 > *"Bertindaklah sebagai analis OSINT independen. Analisis pola perilaku anomali di mana sebuah entitas teknis memilih bungkam terhadap kritik namun tetap menjalankan script amplifikasi tagar otomatis. Bedah mekanismenya dari sudut pandang threat intelligence dalam bentuk laporan taktis."*
 
 
