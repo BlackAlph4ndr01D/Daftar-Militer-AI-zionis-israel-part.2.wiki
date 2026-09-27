@@ -52,3 +52,5 @@ Itu yang dimaksud **kill-list berbasis AI**: mesin mengisi daftar; manusia menge
 
 ### Satu kalimat arsip
 **AI kill-list** = daftar target letal yang diisi mesin (contoh Lavender) dalam skala massal, dengan review manusia dangkal; di Gaza menjadi tulang punggung targeting individu yang dilaporkan investigasi 2024 dan analisis lanjutan.
+
+## [Audit Protocol AI Kill List](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/XAI-Audit-Protocol-AI-kill%E2%80%90list)
