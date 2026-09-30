@@ -1,5 +1,7 @@
 zionist israel adalah pionir awal teknologi drone sejak 1968. Drone bersenjata resmi diizinkan digunakan di Tepi Barat sejak September 2022.
 
+## [[Ekosistem Penargetan Pejuang Tepi Barat]]
+
 ---
 **1. Lanius — Elbit Systems**
 
