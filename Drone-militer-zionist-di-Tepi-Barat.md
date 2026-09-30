@@ -1,35 +1,6 @@
 zionist israel adalah pionir awal teknologi drone sejak 1968. Drone bersenjata resmi diizinkan digunakan di Tepi Barat sejak September 2022.
 
 ---
-   
-</head><body><div style="font-family:'Segoe UI';font-size:14px;font-style:normal;font-weight:400;line-height:20px"><p>Berikut versi yang dirapikan dalam <strong>format tabel klasifikasi sistem drone, UAV, dan AI militer Israel</strong> berdasarkan spesifikasi yang dapat diverifikasi serta laporan media yang tersedia.</p>
- 
- No | Sistem | Perusahaan/Organisasi | Kategori | Fungsi Utama | Kemampuan AI/Otomasi | Status/Keterangan
--- | -- | -- | -- | -- | -- | --
-1 | [[Lanius-X]] | Elbit Systems | Drone kamikaze taktis | Operasi dalam gedung, pencarian dan serangan presisi | Image processing untuk deteksi dan klasifikasi ancaman; operator manusia menyetujui serangan (human-in-the-loop) [elbitsystems.com] | Dilaporkan digunakan di wilayah Tepi Barat menurut laporan media
-2 | [[Golden Eagle UAV]] | Tidak terverifikasi penuh | UAV ringan | Pengintaian dan akuisisi target | AI target tracking dan target lock terhadap target bergerak | Spesifikasi publik terbatas
-3 | [[ImiSight]] | Rafael | AI Geospatial Intelligence | Analisis citra satelit dan drone | Deteksi perubahan lahan dan objek menggunakan AI | Sistem pengawasan dan analitik, bukan drone tempur
-4 | [[Robotic Gun]] / AI Turret | Beragam pemasok | Senjata robotik statis | Pengendalian kerumunan dan pengamanan perimeter | Target tracking semi-otomatis | Dilaporkan digunakan di beberapa lokasi Tepi Barat
-5 | [[Heron TP (Eitan)]] | Israel Aerospace Industries (IAI) | MALE UAV | ISR, pengintaian strategis, akuisisi target | Pemrosesan data sensor dan dukungan identifikasi target [iai.co.il] | Salah satu UAV terbesar yang dioperasikan Israel
-  |   |   |   | Panjang: 14 m |   |  
-  |   |   |   | Rentang sayap: 26 m |   |  
-  |   |   |   | Payload: 2.700 kg |   |  
-  |   |   |   | Endurance: >30 jam [iai.co.il] |   |  
-6 | [[Hermes 450 (Zik)]] | Elbit Systems | UAV bersenjata | Pengawasan dan serangan presisi | Target generation dan surveillance berkelanjutan | Salah satu UAV tempur utama IDF
-7 | [[Hermes 900 (Kochav)]] | Elbit Systems | MALE UAV | ISR dan strike missions | Sensor multi-spektrum, tracking target, operasi semi-otomatis [elbitsystems.com], [elbitsystems.com] | Platform UAV generasi lebih besar dari Hermes 450
-  |   |   |   | Payload: 350 kg |   |  
-  |   |   |   | Endurance: hingga 36 jam [elbitsystems.com], [elbitsystems.com] |   |  
-8 | [[Skyrider Unit]] | IDF | Unit UAV taktis | Operasi drone tingkat batalyon | Mengoperasikan berbagai UAV kecil | Bukan nama drone tertentu
-9 | [[WASP]] | IAI | Sistem surveillance udara | Pemantauan area dan deteksi aktivitas | AI-assisted surveillance | Spesifikasi publik terbatas
-10 | [[Switchblade 300/600]] | AeroVironment (AS) | Loitering munition | Serangan kamikaze presisi | Navigasi dan pencarian target otomatis | Bukan produk Israel
-11 | [[SMASH Dragon]] | Smart Shooter | Sistem kendali tembak AI | Meningkatkan akurasi terhadap target bergerak dan drone | Computerized fire-control system | Bukan drone
-12 | [[Drone Crowd Control]] | Beragam platform | Drone non-lethal | Penyebaran gas air mata atau sponge rounds | Pelacakan target dan pemantauan massa | Nama sistem spesifik belum terverifikasi
-
-
-<p><strong>Catatan:</strong> Otorisasi penggunaan drone bersenjata oleh IDF di Tepi Barat mulai dilaporkan pada September 2022 oleh media Israel. <a href="https://www.timesofisrael.com/idf-preparing-to-use-armed-drones-in-west-bank-operations/">[timesofisrael.com]</a>, <a href="https://www.jpost.com/israel-news/article-718422">[jpost.com]</a></p></div></body></html>
- 
----
-
 **1. Lanius — Elbit Systems**
 
 Drone kamikaze otonom. Dirancang untuk masuk ke area, scan ruangan, deteksi objek seperti pintu dan jendela, masuk ke gedung. Bisa mendeteksi orang dan mengklasifikasikan sebagai friendly atau hostile, sipil atau militer, bersenjata atau tidak. Jika ancaman terdeteksi, menawarkan operator opsi untuk "strike." Elbit menyatakan drone tidak bisa membuat keputusan otonom untuk menetralkan target — human in the loop tetap ada. Terdokumentasi digunakan di Tepi Barat dekat Al-Arub refugee camp, Hebron.
@@ -143,3 +114,33 @@ Yang terdokumentasi adalah drone yang membawa gas air mata atau sponge bullets u
 
 
 Sumber: RUSI Drone Database, +972 Magazine, Jerusalem Post, Carnegie Endowment
+---
+   
+</head><body><div style="font-family:'Segoe UI';font-size:14px;font-style:normal;font-weight:400;line-height:20px"><p>Berikut versi yang dirapikan dalam <strong>format tabel klasifikasi sistem drone, UAV, dan AI militer Israel</strong> berdasarkan spesifikasi yang dapat diverifikasi serta laporan media yang tersedia.</p>
+ 
+ No | Sistem | Perusahaan/Organisasi | Kategori | Fungsi Utama | Kemampuan AI/Otomasi | Status/Keterangan
+-- | -- | -- | -- | -- | -- | --
+1 | [[Lanius-X]] | Elbit Systems | Drone kamikaze taktis | Operasi dalam gedung, pencarian dan serangan presisi | Image processing untuk deteksi dan klasifikasi ancaman; operator manusia menyetujui serangan (human-in-the-loop) [elbitsystems.com] | Dilaporkan digunakan di wilayah Tepi Barat menurut laporan media
+2 | [[Golden Eagle UAV]] | Tidak terverifikasi penuh | UAV ringan | Pengintaian dan akuisisi target | AI target tracking dan target lock terhadap target bergerak | Spesifikasi publik terbatas
+3 | [[ImiSight]] | Rafael | AI Geospatial Intelligence | Analisis citra satelit dan drone | Deteksi perubahan lahan dan objek menggunakan AI | Sistem pengawasan dan analitik, bukan drone tempur
+4 | [[Robotic Gun]] / AI Turret | Beragam pemasok | Senjata robotik statis | Pengendalian kerumunan dan pengamanan perimeter | Target tracking semi-otomatis | Dilaporkan digunakan di beberapa lokasi Tepi Barat
+5 | [[Heron TP (Eitan)]] | Israel Aerospace Industries (IAI) | MALE UAV | ISR, pengintaian strategis, akuisisi target | Pemrosesan data sensor dan dukungan identifikasi target [iai.co.il] | Salah satu UAV terbesar yang dioperasikan Israel
+  |   |   |   | Panjang: 14 m |   |  
+  |   |   |   | Rentang sayap: 26 m |   |  
+  |   |   |   | Payload: 2.700 kg |   |  
+  |   |   |   | Endurance: >30 jam [iai.co.il] |   |  
+6 | [[Hermes 450 (Zik)]] | Elbit Systems | UAV bersenjata | Pengawasan dan serangan presisi | Target generation dan surveillance berkelanjutan | Salah satu UAV tempur utama IDF
+7 | [[Hermes 900 (Kochav)]] | Elbit Systems | MALE UAV | ISR dan strike missions | Sensor multi-spektrum, tracking target, operasi semi-otomatis [elbitsystems.com], [elbitsystems.com] | Platform UAV generasi lebih besar dari Hermes 450
+  |   |   |   | Payload: 350 kg |   |  
+  |   |   |   | Endurance: hingga 36 jam [elbitsystems.com], [elbitsystems.com] |   |  
+8 | [[Skyrider Unit]] | IDF | Unit UAV taktis | Operasi drone tingkat batalyon | Mengoperasikan berbagai UAV kecil | Bukan nama drone tertentu
+9 | [[WASP]] | IAI | Sistem surveillance udara | Pemantauan area dan deteksi aktivitas | AI-assisted surveillance | Spesifikasi publik terbatas
+10 | [[Switchblade 300/600]] | AeroVironment (AS) | Loitering munition | Serangan kamikaze presisi | Navigasi dan pencarian target otomatis | Bukan produk Israel
+11 | [[SMASH Dragon]] | Smart Shooter | Sistem kendali tembak AI | Meningkatkan akurasi terhadap target bergerak dan drone | Computerized fire-control system | Bukan drone
+12 | [[Drone Crowd Control]] | Beragam platform | Drone non-lethal | Penyebaran gas air mata atau sponge rounds | Pelacakan target dan pemantauan massa | Nama sistem spesifik belum terverifikasi
+
+
+<p><strong>Catatan:</strong> Otorisasi penggunaan drone bersenjata oleh IDF di Tepi Barat mulai dilaporkan pada September 2022 oleh media Israel. <a href="https://www.timesofisrael.com/idf-preparing-to-use-armed-drones-in-west-bank-operations/">[timesofisrael.com]</a>, <a href="https://www.jpost.com/israel-news/article-718422">[jpost.com]</a></p></div></body></html>
+ 
+---
+
