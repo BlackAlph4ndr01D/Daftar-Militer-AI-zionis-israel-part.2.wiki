@@ -40,3 +40,5 @@ Berikut adalah rangkuman lengkap dan komprehensif mengenai ekosistem sistem mili
 
 **Kesimpulan Ekosistem:**
 Seluruh komponen di atas—mulai dari **database biometrik Wolf Pack**, **penyadapan sinyal (SIGINT)**, **bocoran informasi dari kolaborator lokal (HUMINT)**, **algoritma pembunuh otomatis (Lavender, Where's Daddy)**, hingga **jaringan drone otonom dan senjata robotik**—berintegrasi menjadi satu kesatuan sistem tertutup yang mengubah Tepi Barat menjadi zona pengawasan total, di mana setiap aspek kehidupan, sinyal digital, dan pergerakan fisik diawasi secara algoritmik untuk memburu perlawanan secara sistematis.
+
+## [[HUMINT terintegrasi militer AI israel di Tepi Barat]]
