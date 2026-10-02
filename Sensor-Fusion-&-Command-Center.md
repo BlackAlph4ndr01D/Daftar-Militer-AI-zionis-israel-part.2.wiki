@@ -2,7 +2,7 @@
 
 **Kategori:** Lapisan fusi & pengambilan keputusan operasional  
 **Posisi di stack:** Di antara sensor mentah dan aksi lapangan  
-**Kaitan:** [[YANAI]] · [[ImiSight]] · [[Corsight]] · satelit/drone · cloud Big Tech · agen AI
+**Kaitan:** [[YANAI]] · [[ImiSight]] · [Corsight](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Corsight-Facial) · satelit/drone · cloud Big Tech · agen AI
 
 ---
 
