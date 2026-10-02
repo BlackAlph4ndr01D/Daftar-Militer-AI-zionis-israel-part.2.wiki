@@ -188,14 +188,14 @@ Bukan mata Tuhan — melainkan **mata kekuasaan yang disimulasikan lewat AI**: l
 
 - [[YANAI]]  
 - [[ImiSight]]  
-- [[Corsight]]  
-- [[Project Nimbus]]  
-- [[Lavender]]  
-- [[Dual-Use Technology & Ekspor]]  
+-  [Corsight](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Corsight-AI)  
+-  [Project Nimbus](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Project-Nimbus)  
+-  [Lavender](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Lavender)  
+-  [Dual-Use Technology & Ekspor](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Big-Tech-dan-Negara-komplisitas-genocide)  
 - [[Sensor Fusion & Command Center]]  
-- [[Biometrik Checkpoint]]  
-- [[Kanibalisme Algoritma]] (batas & kegagalan)  
-- [[Explainable AI / Audit]]  
+-  [Biometrik Checkpoint](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Wolf-Pack)  
+-  [Kanibalisme Algoritma](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki) (batas & kegagalan)  
+-  [Explainable AI / Audit](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki)  
 
 ---
 
