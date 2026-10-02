@@ -1,4 +1,4 @@
-# Sensor Fusion & Command Center
+### Sensor Fusion & Command Center
 
 **Kategori:** Lapisan fusi & pengambilan keputusan operasional  
 **Posisi di stack:** Di antara sensor mentah dan aksi lapangan  
