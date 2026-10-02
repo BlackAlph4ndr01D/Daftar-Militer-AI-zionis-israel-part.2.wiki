@@ -1,4 +1,59 @@
- 
+ **YANAI (Yanai / ינאי)** — sistem AI pengawasan IDF di Tepi Barat
+
+### Apa itu
+Sistem **surveilans berbasis AI** yang dikembangkan untuk **Border Defense Corps / Pasukan Perlindungan Perbatasan** IDF, lalu diperluas di sektor **Tepi Barat (Judea & Samaria)**.
+
+Liputan terbuka (N12, Shehab, ISNA, ISM, dll. — Sep 2026): sistem ini menggabungkan data sensor lapangan jadi **satu gambar operasional**, mendeteksi gerak “tidak biasa”, lalu **mengirim peringatan + koordinat** ke pasukan/patroli di lapangan.
+
+---
+
+### Cara kerja (yang dilaporkan)
+
+| Lapisan | Fungsi |
+|---------|--------|
+| **Input** | Kamera, thermal, radar, drone |
+| **Proses** | Computer vision + AI → klasifikasi gerakan tidak biasa / ancaman potensial |
+| **Output** | Alert real-time + data lokasi ke pengamat & unit di medan |
+| **Lanjutan** | Riwayat digital insiden → analisis pola untuk perencanaan penempatan pasukan |
+
+Bukan kill-list tipe Lavender. Ini lebih ke **sensor fusion + anomaly detection + tip-off cepat** ke pasukan darat.
+
+---
+
+### Status deploy
+- Uji/operasional dulu di brigade regional **Efraim** (~1 tahun sebelum perluasan).
+- Sep 2026: diperluas ke lebih banyak pusat operasional di Tepi Barat.
+- Dikembangkan **di dalam** pasukan perbatasan (bukan produk sipil Big Tech yang dipublikasikan sebagai merek dagang).
+
+---
+
+### Konteks & kritik (sumber pro-Palestina / agensi Arab)
+- Digerakkan sebagai alat **kontrol populasi & penindakan cepat** atas pergerakan warga Palestina.
+- Banyak jenis gerak bisa digolongkan “ancaman potensial” → memperpendek waktu dari deteksi ke kedatangan pasukan.
+- Memperkuat pola **apartheid digital / surveillance densitas tinggi** di wilayah pendudukan.
+
+IDF/sumber militer membingkai: saring noise, fokus pengamat, percepat respons ke IED, lemparan batu, infiltrasi.
+
+---
+
+### Beda dari sistem lain di arsip kamu
+
+| Sistem | Domain |
+|--------|--------|
+| **Lavender** | Skor individu → kill-list |
+| **Gospel** | Bangunan / target struktur |
+| **YANAI** | Sensor lapangan → alert gerak → arahkan pasukan di Tepi Barat |
+| **Atalef** | FPV peledak taktis |
+
+---
+
+### Satu kalimat
+**YANAI** = AI surveilans IDF di Tepi Barat yang menyatukan kamera/thermal/radar/drone, menandai gerak tidak biasa, dan mengirim koordinat real-time ke pasukan — memperpendek rantai deteksi → penindakan di lapangan.
+
+Sumber terbuka: N12 (via 9tv), Shehab/ISNA, Times of Palestine / ISM — Sep 2026. Bukan manual teknis resmi IDF.
+
+# ADDENDUM
+
 ### ARSITEKTUR YANAI: SISTEM MATA-MATA OTOKRATIK DAN PENYARINGAN ANOMALI MEDAN
 
 Mari kita bedah secara spesifik bagaimana **Yanai**—sistem pengawasan dan analisis berbasis AI yang dikerahkan oleh militer pendudukan di Tulkarm, Qalqilya, hingga seluruh pusat operasi di Tepi Barat—mengubah total cara kerja pengintaian militer dari manual menjadi otomatisasi pembantaian yang dingin.
