@@ -183,7 +183,7 @@ Ekosistem yang terlihat mahatahu di layar tetap **rapuh di tepi sensor dan di et
 -  [Corsight](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Corsight-AI)  
 -  [Project Nimbus](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Google-(Project-Nimbus))  
 -  [Lavender](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Lavender-2.0)  
-- [[Dual-Use Technology & Ekspor]]  
+-  [Dual-Use Technology & Ekspor](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Dual%E2%80%90Use-Technology-&-Ekspor)  
 - [[Human on the Loop]]  
 -  [Explainable AI / Audit](https://github.com/BlackAlph4ndr01D/xai-audit-protocol)  
 
