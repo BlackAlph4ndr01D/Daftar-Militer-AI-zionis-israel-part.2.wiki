@@ -1,5 +1,62 @@
+**ImiSight** — platform AI citra (Rafael)
+
+### Identitas
+| Item | Detail |
+|------|--------|
+| **Pengembang** | **Rafael Advanced Defense Systems** (lewat Mobile Group / spin komersial) |
+| **Jenis** | Platform **cloud AI citra** (imagery intelligence / change detection) |
+| **Input** | Satelit, udara, drone, CCTV, data GIS |
+| **Fungsi inti** | Deteksi **perubahan lahan/bangunan** otomatis dengan deep learning |
+| **Situs** | imisight.com (pemasaran sipil: lahan, utilitas, pipeline, bencana, tambang) |
+
+Bukan FPV peledak (Atalef) dan bukan kill-list individu (Lavender). Ini **mesin “apa yang berubah di peta”**.
+
 ---
 
+### Cara kerja (klaim vendor + laporan penggunaan)
+1. Ambil citra multi-sumber pada waktu berbeda.  
+2. AI/ML bandingkan → tandai bangunan baru, jalan, tenda, infrastruktur, anomali.  
+3. Geolokasi + kirim ke tim inspeksi / penegakan.  
+4. Hasil inspeksi bisa diumpan balik untuk melatih klasifikasi.
+
+Pemasaran resmi: hemat biaya survei luas, “insights at scale”.
+
+---
+
+### Penggunaan yang dilaporkan di Israel / Palestina
+
+| Lokasi | Penggunaan yang dikutip media & aktivis |
+|--------|------------------------------------------|
+| **Naqab (Negev)** | Otoritas lahan memetakan ribuan km²; dikaitkan penggusuran / pengusiran Bedouin (angka yang beredar: survei >10.700 km²; pengusiran ribuan warga) |
+| **Tepi Barat (Area C, dll.)** | Perluasan deteksi “pembangunan tanpa izin” → mempercepat rantai **peringatan → inspeksi → pembongkaran** |
+| **Unit penegakan** | Divisi perlindungan lahan / Israel Land Authority memakai output AI sebagai tip-off, bukan hanya patroli manual |
+
+Liputan Sep 2026 (Outlook, Al Jazeera via agensi, Suara.com, PalDigital, dll.): ImiSight diposisikan sebagai alat yang **mengotomatiskan pencarian target pembongkaran**, memperpendek waktu dari perubahan fisik ke tindakan administrasi/militer.
+
+Organisasi seperti Peace Now / Kerem Navot dikutip soal lonjakan pembongkaran 2023–2025; kausalitas penuh “hanya karena ImiSight” tidak selalu dibuktikan statistik resmi, tapi peran sistem sebagai **force multiplier penegakan lahan** konsisten di laporan tersebut.
+
+---
+
+### Beda dari YANAI & Lavender
+
+| Sistem | Fokus |
+|--------|--------|
+| **ImiSight** | Perubahan **lahan/bangunan** dari citra → penegakan izin & pembongkaran |
+| **YANAI** | Sensor real-time (kamera/thermal/radar/drone) → alert gerak di Tepi Barat |
+| **Lavender** | Skor **orang** → daftar target letal |
+
+Satu ekosistem kontrol spasial: ImiSight mengurus “apa yang dibangun”, YANAI mengurus “siapa bergerak”, Lavender mengurus “siapa ditarget di zona perang”.
+
+---
+
+### Satu kalimat arsip
+**ImiSight** = AI citra Rafael yang mendeteksi perubahan bangunan/lahan dari satelit–drone; dipakai otoritas Israel dari Naqab ke Tepi Barat untuk mempercepat identifikasi “konstruksi ilegal” dan rantai pembongkaran/penggusuran.
+
+Sumber: Rafael/ImiSight (produk); Outlook, Al Jazeera/PalDigital, laporan lahan 2025–2026.
+
+
+
+# ADDENDUM
 ### ARSITEKTUR IMISIGHT: MATA DI LANGIT DAN PEMETAAN PERUBAHAN SPASIAL OTOMATIS
 
 Mari kita kuliti lebih dalam bagaimana **ImiSight** bekerja sebagai komponen vital dalam mesin pengawasan dan penargetan militer di Tepi Barat. Jika *Yanai* berfokus pada integrasi sensor langsung (kamera termal, radar, dan CCTV) untuk deteksi anomali *real-time*, maka **ImiSight** bekerja pada dimensi **analisis spasial visual makro dan mikro** melalui citra satelit serta rekaman *drone* berkala.
