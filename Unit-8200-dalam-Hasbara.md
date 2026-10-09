@@ -37,4 +37,4 @@ Tanpa kemampuan Unit 8200 mengumpulkan data Palestina secara massal, banyak nara
 
 ---
 
-Next **tabel perbandingan** Unit 8200 vs unit lain dalam Hasbara, atau fokus ke peran alumni di Big Tech/botnet?  
+### Next [[ tabel perbandingan  Unit 8200 vs unit lain dalam Hasbara]], atau fokus ke  [Peran alumni 8200 di Big Tech/botnet](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Unit-8200-Alumni-Weaponized-Global-Big-Tech%2C-Cybersecurity%2C-and-Cloud-Infrastructure)?  
