@@ -44,4 +44,4 @@ Sumber: LinkedIn Or Epstein (Wonder Robotics), Globes
 -  **Prodigy** adalah satu-satunya nama drone spesifik yang disebutkan secara eksplisit. OptiPilot sendiri dideskripsikan sebagai **"autonomy kit"** — artinya sistem ini dirancang untuk bisa dipasang ("plug-and-fight") ke berbagai jenis drone FPV yang sudah ada, bukan terbatas pada satu model drone saja.
 - OptiPilot disebut sebagai kit yang mengaktifkan "FPV 2.0" secara umum — mengimplikasikan kompatibilitas dengan drone FPV komersial/militer yang sudah ada di pasaran, bukan hanya satu produk drone eksklusif.
  
-## [[Prodigy]]  
+## [[Prodigy]] >> [[Gauntlet III]] 
