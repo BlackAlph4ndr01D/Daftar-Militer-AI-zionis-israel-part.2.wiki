@@ -159,3 +159,4 @@ Bukan cuma soal *drone* pembunuh atau pelacak target kayak *Lavender*, eskalasi 
 
 Jadi, kalau dirangkum secara utuh, peta jalan Agustus 2026 ini membuktikan bahwa mereka bukan cuma bikin robot buat *menembak*, tapi bikin **ekosistem hidup mandiri buat mesin**—dari logistik, intelijen real-time (*Alumot*), penargetan (*Lavender/Gospel*), sampai eksekusi tempur (*Robotics Corps*), semuanya berjalan dalam satu sirkuit tertutup tanpa butuh belas kasihan manusia di dalamnya.
  
+[[Info Update September 2026]]
