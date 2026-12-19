@@ -648,4 +648,115 @@ Perkembangan hukum dan kontrak: Status perkara NSO Group, Paragon di Italia, dan
 
 Referensi pada materi awal juga belum mencantumkan tautan artikel spesifik untuk setiap klaim.
 
- 
+  
+<hr>
+<h1>8. Hubungan Pegasus, Paragon, dan Cellebrite dengan Palestina</h1>
+<h2>8.1. Pegasus: Penyadapan terhadap Aktivis HAM Palestina</h2>
+<p>Pada <strong>8 November 2021</strong>, Amnesty International dan Citizen Lab mengonfirmasi bahwa enam pembela hak asasi manusia Palestina mengalami peretasan perangkat menggunakan Pegasus, spyware buatan NSO Group.</p>
+<p>Temuan awal berasal dari Front Line Defenders, kemudian diverifikasi secara independen oleh kedua organisasi tersebut. <a href="https://www.amnesty.org/en/latest/research/2021/11/devices-of-palestinian-human-rights-defenders-hacked-with-nso-groups-pegasus-spyware-2/">[amnesty.org]</a></p>
+<p>Tiga korban yang bersedia diidentifikasi adalah:</p>
+<ol>
+<li><strong><a href="https://outlook.live.com/people/0/Ghassan+Halaika?EntityRepresentationId=0d4564f0-26f2-8946-9a42-af2fb7a6866e">Ghassan Halaika</a></strong>, peneliti organisasi HAM Al-Haq.</li>
+<li><strong><a href="https://outlook.live.com/people/0/Salah+Hammouri?EntityRepresentationId=85db14de-fede-867b-a5e7-27f718edb938">Salah Hammouri</a></strong>, pengacara yang berkaitan dengan organisasi Addameer.</li>
+<li><strong><a href="https://outlook.live.com/people/0/Ubai+Aboudi?EntityRepresentationId=9f773454-9cc5-8b34-936a-43799427ac41">Ubai Aboudi</a></strong>, direktur Bisan Center for Research and Development. <a href="https://www.aljazeera.com/news/2021/11/8/palestinian-rights-activists-hacked-by-israeli-firm-nso-group">[aljazeera.com]</a></li>
+</ol>
+<p>Ketiga organisasi tersebut termasuk dalam kelompok masyarakat sipil Palestina yang ditetapkan sebagai organisasi teroris oleh pemerintah Israel pada Oktober 2021. Penetapan tersebut mendapat kecaman dari berbagai organisasi HAM internasional. <a href="https://www.hrw.org/news/2021/11/08/spyware-used-hack-palestinian-rights-defenders">[hrw.org]</a></p>
+<p><strong>Hal yang perlu diperhatikan:</strong></p>
+<ul>
+<li>Infeksi Pegasus telah dikonfirmasi melalui pemeriksaan forensik.</li>
+<li>Korbannya merupakan pembela HAM Palestina.</li>
+<li>Identitas pihak yang mengoperasikan spyware dalam serangan tersebut belum dapat dipastikan secara independen.</li>
+</ul>
+<p>Dengan demikian, terdapat bukti teknis penyadapan terhadap aktivis Palestina menggunakan Pegasus, tetapi bukti tersebut tidak otomatis menetapkan siapa operator serangannya. <a href="https://www.reuters.com/world/amnesty-says-nsos-pegasus-used-hack-phones-palestinian-rights-workers-2021-11-08/">[reuters.com]</a></p>
+<h2>8.2. Cellebrite: Pengawasan terhadap Aktivis Pro-Palestina di Yordania</h2>
+<p>Ini merupakan temuan yang sangat relevan.</p>
+<p>Pada <strong>22 Januari 2026</strong>, Citizen Lab menerbitkan penelitian berjudul:</p>
+<p><strong>From Protest to Peril: Cellebrite Used Against Jordanian Civil Society</strong></p>
+<p>Penelitian tersebut mengungkap penggunaan teknologi forensik Cellebrite oleh otoritas Yordania untuk mengekstraksi data dari perangkat aktivis dan anggota masyarakat sipil.</p>
+<p>Kasus-kasus yang diselidiki berlangsung dalam konteks demonstrasi solidaritas terhadap Palestina di Gaza, antara akhir 2023 hingga pertengahan 2025. <a href="https://citizenlab.ca/research/from-protest-to-peril-cellebrite-used-against-jordanian-civil-society/">[citizenlab.ca]</a></p>
+<h3>Temuan Utama</h3>
+<p>Citizen Lab:</p>
+<ul>
+<li>Memeriksa empat perangkat milik aktivis dan pembela HAM.</li>
+<li>Menganalisis tiga dokumen pengadilan tambahan.</li>
+<li>Mengidentifikasi bukti penggunaan teknologi ekstraksi Cellebrite.</li>
+<li>Mendokumentasikan tujuh kasus yang berkaitan dengan pemeriksaan perangkat digital.</li>
+</ul>
+<p>Pemeriksaan tersebut menunjukkan penggunaan teknologi forensik terhadap perangkat yang sebelumnya disita oleh otoritas Yordania. <a href="https://citizenlab.ca/research/from-protest-to-peril-cellebrite-used-against-jordanian-civil-society/">[citizenlab.ca]</a></p>
+<p><strong>Mengapa ini penting?</strong></p>
+<p>Kasus Yordania memperlihatkan bahwa teknologi forensik yang dipasarkan untuk investigasi kriminal juga dapat digunakan dalam tindakan represif terhadap aktivitas masyarakat sipil.</p>
+<p>Dalam kasus ini, targetnya berkaitan dengan gerakan solidaritas Palestina.</p>
+<p>Penelitian Citizen Lab menyimpulkan bahwa penggunaan teknologi tersebut menimbulkan persoalan serius terhadap kewajiban HAM internasional Yordania. <a href="https://citizenlab.ca/research/from-protest-to-peril-cellebrite-used-against-jordanian-civil-society/">[citizenlab.ca]</a></p>
+<h2>8.3. Paragon Solutions: Apa Kaitannya dengan Palestina?</h2>
+<p>Hubungan Paragon dengan Palestina perlu dijelaskan lebih hati-hati.</p>
+<p>Paragon Solutions merupakan perusahaan Israel yang didirikan pada 2019 dan mengembangkan spyware Graphite.</p>
+<p>Citizen Lab telah mendokumentasikan infrastruktur Graphite serta kasus penargetan terhadap masyarakat sipil, termasuk di Italia. <a href="https://citizenlab.ca/research/a-first-look-at-paragons-proliferating-spyware-operations/">[citizenlab.ca]</a></p>
+<p>Namun, <strong>belum ditemukan bukti forensik terverifikasi dalam sumber yang diperiksa bahwa Graphite digunakan secara langsung untuk menyadap aktivis Palestina.</strong></p>
+<p>Artinya, hubungan yang dapat dijelaskan saat ini adalah:</p>
+<ol>
+<li>Paragon berasal dari industri spyware Israel.</li>
+<li>Graphite memiliki kemampuan pengawasan perangkat.</li>
+<li>Penyalahgunaan Graphite terhadap masyarakat sipil telah didokumentasikan.</li>
+<li>Penggunaan Graphite untuk menargetkan aktivis Palestina belum dapat dinyatakan sebagai fakta.</li>
+</ol>
+<p>Perbedaan antara kemampuan teknis dan bukti penggunaan aktual harus tetap dijaga.</p>
+<hr>
+<h2>8.4. Perbandingan Bukti Keterkaitan dengan Palestina</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Teknologi | Hubungan dengan Palestina | Status bukti
+-- | -- | --
+Pegasus | Peretasan enam pembela HAM Palestina pada 2021 | Terkonfirmasi secara forensik
+Cellebrite | Ekstraksi data dari perangkat aktivis di Yordania dalam konteks demonstrasi pro-Palestina | Terkonfirmasi secara forensik
+Graphite | Berasal dari industri spyware Israel, tetapi belum ditemukan bukti langsung penargetan aktivis Palestina | Belum terverifikasi
+
+
+<p>Sumber: Amnesty International, Citizen Lab, dan OCCRP. <a href="https://www.amnesty.org/en/latest/research/2021/11/devices-of-palestinian-human-rights-defenders-hacked-with-nso-groups-pegasus-spyware-2/">[amnesty.org]</a>, <a href="https://citizenlab.ca/research/from-protest-to-peril-cellebrite-used-against-jordanian-civil-society/">[citizenlab.ca]</a>, <a href="https://www.occrp.org/en/news/jordan-used-israeli-tech-to-crack-phones-of-gaza-war-protestors-report">[occrp.org]</a></p>
+<hr>
+<h2>8.5. Implikasi terhadap Pengawasan Digital dan Hak Palestina</h2>
+<p>Dari ketiga kasus tersebut, terdapat tiga persoalan yang patut dianalisis.</p>
+<p><strong>Pertama, pengawasan terhadap pembela HAM Palestina.</strong></p>
+<p>Kasus Pegasus menunjukkan bahwa pembela HAM Palestina telah menjadi korban infiltrasi perangkat menggunakan spyware komersial. <a href="https://www.amnesty.org/en/latest/research/2021/11/devices-of-palestinian-human-rights-defenders-hacked-with-nso-groups-pegasus-spyware-2/">[amnesty.org]</a></p>
+<p><strong>Kedua, pengawasan terhadap solidaritas internasional.</strong></p>
+<p>Kasus Cellebrite di Yordania menunjukkan bahwa pengawasan digital juga berdampak pada masyarakat sipil yang terlibat demonstrasi mendukung Palestina. <a href="https://citizenlab.ca/research/from-protest-to-peril-cellebrite-used-against-jordanian-civil-society/">[citizenlab.ca]</a></p>
+<p><strong>Ketiga, akuntabilitas industri teknologi pengawasan.</strong></p>
+<p>Kasus-kasus tersebut menimbulkan pertanyaan mengenai tanggung jawab vendor, pengawasan pemerintah, dan perlindungan terhadap masyarakat sipil.</p>
+<p>Namun, perlu dibedakan antara tanggung jawab produsen teknologi, pemerintah yang membeli teknologi, dan operator yang benar-benar menggunakannya.</p>
+<hr>
+<h3>Kesimpulan Tambahan</h3>
+<blockquote>
+<p><strong>Palestina bukan sekadar konteks geopolitik dalam pembahasan Pegasus dan Cellebrite. Terdapat bukti forensik bahwa pembela HAM Palestina dan aktivis solidaritas Palestina menjadi sasaran penggunaan teknologi pengawasan digital.</strong></p>
+<p>Pegasus telah ditemukan pada perangkat pembela HAM Palestina, sementara Cellebrite telah diidentifikasi dalam pemeriksaan perangkat aktivis pro-Palestina di Yordania.</p>
+<p>Untuk Graphite, hubungan langsung dengan penargetan warga atau aktivis Palestina masih memerlukan pembuktian.</p>
+</blockquote>
+<h3>Referensi Utama</h3>
+<ol>
+<li><a href="https://www.amnesty.org/en/latest/research/2021/11/devices-of-palestinian-human-rights-defenders-hacked-with-nso-groups-pegasus-spyware-2/">Amnesty International, Devices of Palestinian Human Rights Defenders Hacked with NSO Group's Pegasus Spyware</a></li>
+<li><a href="https://citizenlab.ca/research/from-protest-to-peril-cellebrite-used-against-jordanian-civil-society/">Citizen Lab, From Protest to Peril: Cellebrite Used Against Jordanian Civil Society</a></li>
+<li><a href="https://citizenlab.ca/research/a-first-look-at-paragons-proliferating-spyware-operations/">Citizen Lab, Virtue or Vice? A First Look at Paragon's Proliferating Spyware Operations</a></li>
+</ol>
+<p><strong>Catatan untuk arsip:</strong> Saya menyarankan bab Palestina ini ditempatkan sebelum kesimpulan utama. Alasannya, kasus Palestina dan Yordania memberikan contoh konkret tentang dampak teknologi pengawasan terhadap hak asasi manusia, sekaligus memperlihatkan perbedaan penting antara spyware jarak jauh dan ekstraksi forensik perangkat.</p></div></body></html>
