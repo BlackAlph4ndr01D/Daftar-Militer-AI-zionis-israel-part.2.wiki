@@ -61,4 +61,4 @@ Bukan “AI yang menembak sendiri” secara penuh, tapi bagian dari rantai di ma
 **Ringkas:**  
 “Twin Turrets” = stasiun senjata remote (sering tampil sebagai sepasang turret beroptik) di menara/pagar Israel, terutama terkait Rafael Sentry Tech (Gaza) dan Smart Shooter (Tepi Barat). Fungsi utamanya memperpanjang jangkauan tembakan dan mengurangi paparan prajurit sambil mempertahankan kontrol manusia atas pelatuk.
 
-## [[CHatGPT-Like]]
+## [[chatGPT-Like]]
