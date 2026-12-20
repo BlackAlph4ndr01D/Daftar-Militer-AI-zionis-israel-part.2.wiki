@@ -1,0 +1,2 @@
+Alat Intelijen Bergaya LLM (ChatGPT-like): Laporan investigasi pada Maret 2025 mengungkap bahwa militer Israel sedang mengembangkan alat kecerdasan buatan generatif internal yang dilatih menggunakan koleksi data pengawasan massal komunikasi warga Palestina untuk menjawab pertanyaan intelijen tentang individu yang diawasi. Hingga dokumentasi tersebut dirilis, status kesiapan operasional penuhnya di lapangan belum dikonfirmasi secara publik.
+
