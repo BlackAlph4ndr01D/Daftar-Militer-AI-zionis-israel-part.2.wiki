@@ -7,7 +7,7 @@ Cellebrite (perusahaan Israel) memproduksi **Universal Forensic Extraction Devic
 
 Laporan (AFSC Investigate mengutip *Haaretz*, Al Jazeera, dan profil investigasi lainnya) menyatakan bahwa pasukan Israel menggunakan alat Cellebrite untuk memanen data dari **ribuan ponsel** warga Palestina yang ditahan dari Gaza (Oktober 2023 ke depan). Banyak di antara mereka kemudian diakui sebagai sipil, bukan anggota kelompok bersenjata. Data yang diambil mencakup jaringan sosial pribadi, foto keluarga, dan komunikasi terakhir.
 
-[[Cellebrite]] memiliki hubungan kuat dengan ekosistem keamanan Israel, termasuk rekrutmen dari Unit 8200.
+ [Cellebrite](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Cellebrite-(UFED)) memiliki hubungan kuat dengan ekosistem keamanan Israel, termasuk rekrutmen dari Unit 8200.
 
 ### 2. Metadata yang dihasilkan
 Hasil ekstraksi menghasilkan metadata bernilai tinggi:
