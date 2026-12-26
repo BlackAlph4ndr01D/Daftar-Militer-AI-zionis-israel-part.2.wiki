@@ -1,4 +1,6 @@
-# Infrastruktur Latihan Militer: Urban Warfare Training Center (Tze'elim / "Mini Gaza")
+# Infrastruktur Latihan Militer:
+
+### Urban Warfare Training Center (Tze'elim / "Mini Gaza")
 
 > **Catatan Audit (OSINT):** Belum deep drilling, masih perlu investigasi lebih lanjut.  
 ## Ringkasan
@@ -37,8 +39,13 @@
 | **Mekanisme Transfer** | Doktrin lapangan dan SOP taktis | *Revolving door* karier dan adopsi teknologi hilir |
 | **Sumber Verifikasi** | Citra satelit, laporan latihan, dokumentasi militer | Profil karier pendiri, akuisisi, kebijakan privasi/data |
 
-## Lihat Juga
+##  Ketika   **Tze'elim / "Mini Gaza"** *bisa* dipakai sebagai *testbed* latihan senjata otonom dalam kerangka doktrin modern:
 
-* Gruchka Games dan *Talent Pipeline* Ekosistem Siber-AI Israel
-* Daftar Alumni Unit 8200 di Sektor Cybersecurity dan Digital
-* *Revolving door* industri pertahanan dan teknologi
+> Disclaimer : Diperlukan investigasi menyeluruh
+
+* **Kalibrasi *computer vision* di *edge case*:** Kota tiruan dengan bayangan tajam, debu, reruntuhan, dan fasad berulang adalah tempat ideal untuk menguji apakah model deteksi objek gampang *false positive* atau *false negative*—misalnya membedakan siluet kombatan, warga sipil, manekin, dan puing.
+* **Uji *swarm* & *handoff* antar-node:** Skenario latihan bisa mensimulasikan drone intai yang melepas *telemetry* ke *loitering munition* atau *UGV* (kendaraan darat tanpa awak) saat sinyal GPS terputus atau terganggu *jamming*.
+* **Pengujian *human-on-the-loop* vs *human-out-of-the-loop*:** Di lorong sempit dengan latensi radio tinggi, simulasi dipakai untuk mengukur batas waktu respons operator—di titik mana sistem dianggap "cukup aman" untuk mengeksekusi profil serangan secara semi-otonom.
+* **Stres-tes aturan pelibatan (*ROE* digital):** Menguji bagaimana *geofencing*, klasifikasi ancaman, dan *kill-switch* bereaksi ketika komunikasi terputus total di zona bawah tanah atau antarblok beton.
+
+ 
