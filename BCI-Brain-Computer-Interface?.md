@@ -13,7 +13,7 @@ Kode open-source-nya ada di GitHub: `adamcohenhillel/ultrasound-brain-sensing-si
 
 ### 2. Siapa Adam Cohen Hillel?
 Dari situs pribadinya dan profil publik:
-- Pendiri Gruchka Games (perusahaan game mobile Israel yang cukup besar di pasar lokal).
+- Pendiri [[Gruchka Games]] (perusahaan game mobile Israel yang cukup besar di pasar lokal).
 - Menjalani wajib militer IDF dan bertugas di **salah satu unit cyber keamanan elit** sebagai system & security engineer (dia sendiri tidak menyebutkan nama unit secara spesifik, tapi latar belakang cyber elite IDF biasanya mengarah ke Unit 8200 atau unit sejenis).
 - Setelah dinas, pindah ke London, jadi founding member Cado Security (kemudian diakuisisi Darktrace), lalu aktif di proyek open-source AI/hardware (Omi, Adeus, Suna, dll.).
 
