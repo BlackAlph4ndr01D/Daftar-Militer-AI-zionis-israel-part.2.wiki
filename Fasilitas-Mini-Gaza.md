@@ -1,7 +1,6 @@
 # Infrastruktur Latihan Militer: Urban Warfare Training Center (Tze'elim / "Mini Gaza")
 
-> **Catatan Audit (OSINT):** Belum deep drilling, masih perlu investigasi lebih lanjut. ANGGAP AJA HEADLINE .
-
+> **Catatan Audit (OSINT):** Belum deep drilling, masih perlu investigasi lebih lanjut.  
 ## Ringkasan
 
 **Urban Warfare Training Center** di kompleks pangkalan **Tze'elim**, Gurun Negev, Israel—sering dijuluki **"Mini Gaza"** atau **"Baladia City"**—adalah fasilitas latihan pertempuran perkotaan (*urban warfare*) milik Pasukan Pertahanan Israel (IDF). Kompleks ini dirancang sebagai replika fisik kawasan perkotaan padat untuk melatih kesiapan taktis, koordinasi antar-matra, serta penggunaan sensor dan komunikasi di lingkungan terbatas.
