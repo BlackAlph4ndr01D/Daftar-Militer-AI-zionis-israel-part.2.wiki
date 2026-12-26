@@ -195,4 +195,4 @@ Tujuannya adalah mendekati “plug-and-play” BCI, di mana sistem bisa langsung
 **Kesimpulan singkat**:  
 Kalibrasi BCI pada dasarnya adalah proses “mengenalkan” pola otak unik seseorang kepada sistem melalui data berlabel, lalu melatih model agar bisa membedakan niat atau keadaan mental tersebut. Semakin invasif dan bersih sinyalnya, semakin mudah dan cepat kalibrasinya. Pada BCI non-invasif (termasuk ultrasound), kalibrasi tetap menjadi salah satu bottleneck terbesar.
 
-## [[Gruchka Games]]
+## [[Fasilitas Mini Gaza]]
